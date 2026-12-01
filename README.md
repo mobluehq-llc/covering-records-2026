@@ -6,7 +6,7 @@ A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 
 |---|---|---|
 | C(26,8,3) | 64 | **63** |
 | C(41,7,2) | 43 | **42** |
-| C(89,22,6) | 36,706 | **36,693** |
+| C(89,22,6) | 36,706 | **36,455** |
 
 "Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 1 December 2026.
 
@@ -14,7 +14,9 @@ A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 
 
 The first two were found by computer search (local search over sets of blocks).
 
-The third is Wynand van Staden's product construction for C(89,22,6) (github.com/WynandVStaden/covering-design-records), with our 42-block C(41,7,2) in place of the 43-block one. The construction is his; we only swapped in one ingredient. Every other ingredient comes from Dan Gordon's La Jolla Covering Repository archive (doi:10.5281/zenodo.19735294, CC-BY-4.0). Using van Staden's smaller 338-block C(48,19,5) in place of the archive's 355-block one would reduce the total further, to 36,455.
+The third is Wynand van Staden's product construction for C(89,22,6) (github.com/WynandVStaden/covering-design-records, doi:10.20944/preprints202610.2905.v1). The construction is his, and so is one of its ingredients: he provided his 338-block C(48,19,5), which is smaller than the 355-block one in the public archive, and gave permission to publish the result with credit to both of us. Our contribution is the 42-block C(41,7,2) above, in place of the 43-block one. Every other ingredient comes from Dan Gordon's La Jolla Covering Repository archive (doi:10.5281/zenodo.19735294, CC-BY-4.0).
+
+The first version of this record gave 36,693, using the archive's 355-block C(48,19,5). The earlier design is kept in `designs/C_89_22_6_36693.txt` so the improvement can be checked against it.
 
 ## Check it yourself
 
@@ -23,9 +25,9 @@ Each file in `designs/` has one block per line. `verify.c` checks every t-elemen
     cc -O2 -o verify verify.c
     ./verify 26 8 3 designs/C_26_8_3_63.txt
     ./verify 41 7 2 designs/C_41_7_2_42.txt
-    ./verify 89 22 6 designs/C_89_22_6_36693.txt
+    ./verify 89 22 6 designs/C_89_22_6_36455.txt
 
-The last one checks all 581,106,988 six-point sets and takes about a minute. The first two designs were also checked by two other, independently written programs.
+The last one checks all 581,106,988 six-point sets and takes about a minute. Every design here was also checked by a second, independently written program using a different method: rather than searching for a block covering each t-set in turn, it marks every t-set that each block covers and counts the distinct total. No block in the C(89,22,6) design is redundant; each one uniquely covers at least eight six-point sets.
 
 ## Author and licence
 
