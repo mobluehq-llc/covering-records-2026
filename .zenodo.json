@@ -1,0 +1,12 @@
+{
+  "title": "New upper bounds for three covering designs: C(26,8,3) <= 63, C(41,7,2) <= 42, C(89,22,6) <= 36,693",
+  "upload_type": "dataset",
+  "description": "<p>Three covering designs with fewer blocks than the best previously listed: C(26,8,3) &le; 63 (was 64), C(41,7,2) &le; 42 (was 43) and C(89,22,6) &le; 36,693 (was 36,706). The first two were found by computer search. The third is W. van Staden's product construction with the new C(41,7,2) as one ingredient; the other ingredients come from D. Gordon's La Jolla Covering Repository archive (doi:10.5281/zenodo.19735294). The block lists and a short program that checks every t-subset are included.</p>",
+  "creators": [{"name": "Faust, Adam", "affiliation": "MOBLUEHQ, Inc."}],
+  "license": "cc-by-4.0",
+  "keywords": ["covering design", "covering number", "combinatorial design"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.19735294", "relation": "isDerivedFrom", "resource_type": "dataset"},
+    {"identifier": "https://github.com/WynandVStaden/covering-design-records", "relation": "isDerivedFrom"}
+  ]
+}
