@@ -1,7 +1,7 @@
 {
-  "title": "New upper bounds for seven covering designs: C(26,8,3) <= 63, C(36,15,3) <= 25, C(41,7,2) <= 42, C(52,10,2) <= 35, C(58,10,2) <= 42, C(63,11,2) <= 41, C(89,22,6) <= 36,455",
+  "title": "New upper bounds for nine covering designs: C(23,10,4) <= 73, C(24,10,4) <= 86, C(26,8,3) <= 63, C(36,15,3) <= 25, C(41,7,2) <= 42, C(52,10,2) <= 35, C(58,10,2) <= 42, C(63,11,2) <= 41, C(89,22,6) <= 36,455",
   "upload_type": "dataset",
-  "description": "<p>Seven covering designs with fewer blocks than the best previously listed: C(26,8,3) &le; 63 (was 64), C(36,15,3) &le; 25 (was 26), C(41,7,2) &le; 42 (was 43), C(52,10,2) &le; 35 (was 36), C(58,10,2) &le; 42 (was 43), C(63,11,2) &le; 41 (was 42) and C(89,22,6) &le; 36,455 (was 36,706). All but C(89,22,6) were found by computer search. C(89,22,6) is W. van Staden's product construction: both the construction and its 338-block C(48,19,5) ingredient are his, provided by him and published here with his permission and with credit to both parties; our contribution is the new 42-block C(41,7,2). The other ingredients come from D. Gordon's La Jolla Covering Repository archive (doi:10.5281/zenodo.19735294). Every design was checked exhaustively by two independently written programs using different methods. The block lists and one of those checkers are included.</p>",
+  "description": "<p>Nine covering designs with fewer blocks than the best previously listed: C(23,10,4) &le; 73 (was 74), C(24,10,4) &le; 86 (was 87), C(26,8,3) &le; 63 (was 64), C(36,15,3) &le; 25 (was 26), C(41,7,2) &le; 42 (was 43), C(52,10,2) &le; 35 (was 36), C(58,10,2) &le; 42 (was 43), C(63,11,2) &le; 41 (was 42) and C(89,22,6) &le; 36,455 (was 36,706). All but C(89,22,6) were found by computer search with AL, the automated learning software developed by MOBLUEHQ. C(89,22,6) is W. van Staden's product construction: both the construction and its 338-block C(48,19,5) ingredient are his, provided by him and published here with his permission and with credit to both parties; our contribution is the new 42-block C(41,7,2). The other ingredients come from D. Gordon's La Jolla Covering Repository archive (doi:10.5281/zenodo.19735294). Every design was checked exhaustively by two independently written programs using different methods. The block lists and one of those checkers are included.</p>",
   "creators": [
     {
       "name": "Faust, Adam",
@@ -30,5 +30,5 @@
       "relation": "isDerivedFrom"
     }
   ],
-  "version": "v1.2"
+  "version": "v1.3"
 }
