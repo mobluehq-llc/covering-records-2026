@@ -1,6 +1,6 @@
-# New upper bounds for nine covering designs
+# New upper bounds for eleven covering designs
 
-A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 to v, such that every t-element set of points lies inside at least one block. C(v,k,t) is the smallest number of blocks that can do this. This record gives nine designs with fewer blocks than the best previously listed.
+A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 to v, such that every t-element set of points lies inside at least one block. C(v,k,t) is the smallest number of blocks that can do this. This record gives eleven designs with fewer blocks than the best previously listed.
 
 | Design | Previous best | This record |
 |---|---|---|
@@ -10,11 +10,13 @@ A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 
 | C(36,15,3) | 26 | **25** |
 | C(41,7,2) | 43 | **42** |
 | C(52,10,2) | 36 | **35** |
+| C(56,23,3) | 28 | **27** |
 | C(58,10,2) | 43 | **42** |
 | C(63,11,2) | 42 | **41** |
+| C(70,23,3) | 45 | **44** |
 | C(89,22,6) | 36,706 | **36,455** |
 
-"Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 2 December 2026, or for C(23,10,4) and C(24,10,4) on 4 December 2026.
+"Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 2 December 2026, for C(23,10,4) and C(24,10,4) on 4 December 2026, and for C(56,23,3) and C(70,23,3) on 17 December 2026.
 
 ## How they were found
 
@@ -36,7 +38,9 @@ Each file in `designs/` has one block per line. `verify.c` checks every t-elemen
     ./verify 41 7 2 designs/C_41_7_2_42.txt
     ./verify 52 10 2 designs/C_52_10_2_35.txt
     ./verify 58 10 2 designs/C_58_10_2_42.txt
+    ./verify 56 23 3 designs/C_56_23_3_27.txt
     ./verify 63 11 2 designs/C_63_11_2_41.txt
+    ./verify 70 23 3 designs/C_70_23_3_44.txt
     ./verify 89 22 6 designs/C_89_22_6_36455.txt
 
 The last one checks all 581,106,988 six-point sets and takes about a minute. Every design here was also checked by a second, independently written program using a different method: rather than searching for a block covering each t-set in turn, it marks every t-set that each block covers and counts the distinct total. No block in the C(89,22,6) design is redundant; each one uniquely covers at least eight six-point sets.
