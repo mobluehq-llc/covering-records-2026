@@ -27,7 +27,7 @@ A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 
 
 ## How they were found
 
-All but C(89,22,6) were found by computer search (local search over sets of blocks) with AL, the automated learning software developed by MOBLUEHQ.
+All but C(89,22,6) were found by computer search with AL, the automated learning software developed by MOBLUEHQ.
 
 C(89,22,6) comes from Wynand van Staden's product construction (github.com/WynandVStaden/covering-design-records, doi:10.20944/preprints202610.2905.v1). The construction is his, and so is one of its ingredients: he provided his 338-block C(48,19,5), which is smaller than the 355-block one in the public archive, and gave permission to publish the result with credit to both of us. Our contribution is the 42-block C(41,7,2) above, in place of the 43-block one. Every other ingredient comes from Dan Gordon's La Jolla Covering Repository archive (doi:10.5281/zenodo.19735294, CC-BY-4.0).
 
@@ -47,6 +47,7 @@ Each file in `designs/` has one block per line. `verify.c` checks every t-elemen
     ./verify 52 10 2 designs/C_52_10_2_35.txt
     ./verify 58 10 2 designs/C_58_10_2_42.txt
     ./verify 56 23 3 designs/C_56_23_3_27.txt
+    ./verify 58 24 3 designs/C_58_24_3_26.txt
     ./verify 63 11 2 designs/C_63_11_2_41.txt
     ./verify 70 23 3 designs/C_70_23_3_44.txt
     ./verify 33 9 3 designs/C_33_9_3_79.txt
