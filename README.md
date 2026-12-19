@@ -1,12 +1,13 @@
-# New upper bounds for twelve covering designs
+# New upper bounds for seventeen covering designs
 
-A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 to v, such that every t-element set of points lies inside at least one block. C(v,k,t) is the smallest number of blocks that can do this. This record gives twelve designs with fewer blocks than the best previously listed.
+A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 to v, such that every t-element set of points lies inside at least one block. C(v,k,t) is the smallest number of blocks that can do this. This record gives seventeen designs with fewer blocks than the best previously listed.
 
 | Design | Previous best | This record |
 |---|---|---|
 | C(23,10,4) | 74 | **73** |
 | C(24,10,4) | 87 | **86** |
 | C(26,8,3) | 64 | **63** |
+| C(33,9,3) | 80 | **79** |
 | C(36,15,3) | 26 | **25** |
 | C(41,7,2) | 43 | **42** |
 | C(52,10,2) | 36 | **35** |
@@ -15,9 +16,13 @@ A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 
 | C(58,24,3) | 27 | **26** |
 | C(63,11,2) | 42 | **41** |
 | C(70,23,3) | 45 | **44** |
+| C(73,12,2) | 49 | **48** |
 | C(89,22,6) | 36,706 | **36,455** |
+| C(97,15,2) | 53 | **52** |
+| C(98,15,2) | 53 | **52** |
+| C(99,15,2) | 54 | **53** |
 
-"Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 2 December 2026, for C(23,10,4) and C(24,10,4) on 4 December 2026, for C(56,23,3) and C(70,23,3) on 17 December 2026, and for C(58,24,3) on 18 December 2026.
+"Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 2 December 2026, for C(23,10,4) and C(24,10,4) on 4 December 2026, for C(56,23,3) and C(70,23,3) on 17 December 2026, for C(58,24,3) on 18 December 2026, and for C(33,9,3), C(73,12,2), C(97,15,2), C(98,15,2) and C(99,15,2) on 19 December 2026.
 
 ## How they were found
 
@@ -42,6 +47,11 @@ Each file in `designs/` has one block per line. `verify.c` checks every t-elemen
     ./verify 56 23 3 designs/C_56_23_3_27.txt
     ./verify 63 11 2 designs/C_63_11_2_41.txt
     ./verify 70 23 3 designs/C_70_23_3_44.txt
+    ./verify 33 9 3 designs/C_33_9_3_79.txt
+    ./verify 73 12 2 designs/C_73_12_2_48.txt
+    ./verify 97 15 2 designs/C_97_15_2_52.txt
+    ./verify 98 15 2 designs/C_98_15_2_52.txt
+    ./verify 99 15 2 designs/C_99_15_2_53.txt
     ./verify 89 22 6 designs/C_89_22_6_36455.txt
 
 The last one checks all 581,106,988 six-point sets and takes about a minute. Every design here was also checked by a second, independently written program using a different method: rather than searching for a block covering each t-set in turn, it marks every t-set that each block covers and counts the distinct total. No block in the C(89,22,6) design is redundant; each one uniquely covers at least eight six-point sets.
