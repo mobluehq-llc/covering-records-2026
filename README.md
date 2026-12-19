@@ -1,6 +1,6 @@
-# New upper bounds for eleven covering designs
+# New upper bounds for twelve covering designs
 
-A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 to v, such that every t-element set of points lies inside at least one block. C(v,k,t) is the smallest number of blocks that can do this. This record gives eleven designs with fewer blocks than the best previously listed.
+A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 to v, such that every t-element set of points lies inside at least one block. C(v,k,t) is the smallest number of blocks that can do this. This record gives twelve designs with fewer blocks than the best previously listed.
 
 | Design | Previous best | This record |
 |---|---|---|
@@ -12,11 +12,12 @@ A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 
 | C(52,10,2) | 36 | **35** |
 | C(56,23,3) | 28 | **27** |
 | C(58,10,2) | 43 | **42** |
+| C(58,24,3) | 27 | **26** |
 | C(63,11,2) | 42 | **41** |
 | C(70,23,3) | 45 | **44** |
 | C(89,22,6) | 36,706 | **36,455** |
 
-"Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 2 December 2026, for C(23,10,4) and C(24,10,4) on 4 December 2026, and for C(56,23,3) and C(70,23,3) on 17 December 2026.
+"Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 2 December 2026, for C(23,10,4) and C(24,10,4) on 4 December 2026, for C(56,23,3) and C(70,23,3) on 17 December 2026, and for C(58,24,3) on 18 December 2026.
 
 ## How they were found
 
