@@ -1,6 +1,6 @@
-# New upper bounds for eighteen covering designs
+# New upper bounds for nineteen covering designs
 
-A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 to v, such that every t-element set of points lies inside at least one block. C(v,k,t) is the smallest number of blocks that can do this. This record gives eighteen designs with fewer blocks than the best previously listed.
+A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 to v, such that every t-element set of points lies inside at least one block. C(v,k,t) is the smallest number of blocks that can do this. This record gives nineteen designs with fewer blocks than the best previously listed.
 
 | Design | Previous best | This record |
 |---|---|---|
@@ -12,6 +12,7 @@ A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 
 | C(36,15,3) | 26 | **25** |
 | C(41,7,2) | 43 | **42** |
 | C(52,10,2) | 36 | **35** |
+| C(54,10,2) | 38 | **37** |
 | C(56,23,3) | 28 | **27** |
 | C(58,10,2) | 43 | **42** |
 | C(58,24,3) | 27 | **26** |
@@ -23,7 +24,7 @@ A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 
 | C(98,15,2) | 53 | **52** |
 | C(99,15,2) | 54 | **53** |
 
-"Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 2 December 2026, for C(23,10,4) and C(24,10,4) on 4 December 2026, for C(56,23,3) and C(70,23,3) on 17 December 2026, for C(58,24,3) on 18 December 2026, and for C(33,9,3), C(73,12,2), C(97,15,2), C(98,15,2), C(99,15,2) and C(25,8,3) on 19 December 2026.
+"Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 2 December 2026, for C(23,10,4) and C(24,10,4) on 4 December 2026, for C(56,23,3) and C(70,23,3) on 17 December 2026, for C(58,24,3) on 18 December 2026, and for C(33,9,3), C(73,12,2), C(97,15,2), C(98,15,2), C(99,15,2), C(25,8,3) and C(54,10,2) on 19 December 2026.
 
 ## How they were found
 
@@ -45,6 +46,7 @@ Each file in `designs/` has one block per line. `verify.c` checks every t-elemen
     ./verify 36 15 3 designs/C_36_15_3_25.txt
     ./verify 41 7 2 designs/C_41_7_2_42.txt
     ./verify 52 10 2 designs/C_52_10_2_35.txt
+    ./verify 54 10 2 designs/C_54_10_2_37.txt
     ./verify 58 10 2 designs/C_58_10_2_42.txt
     ./verify 56 23 3 designs/C_56_23_3_27.txt
     ./verify 58 24 3 designs/C_58_24_3_26.txt
