@@ -1,11 +1,12 @@
-# New upper bounds for seventeen covering designs
+# New upper bounds for eighteen covering designs
 
-A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 to v, such that every t-element set of points lies inside at least one block. C(v,k,t) is the smallest number of blocks that can do this. This record gives seventeen designs with fewer blocks than the best previously listed.
+A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 to v, such that every t-element set of points lies inside at least one block. C(v,k,t) is the smallest number of blocks that can do this. This record gives eighteen designs with fewer blocks than the best previously listed.
 
 | Design | Previous best | This record |
 |---|---|---|
 | C(23,10,4) | 74 | **73** |
 | C(24,10,4) | 87 | **86** |
+| C(25,8,3) | 57 | **56** |
 | C(26,8,3) | 64 | **63** |
 | C(33,9,3) | 80 | **79** |
 | C(36,15,3) | 26 | **25** |
@@ -22,7 +23,7 @@ A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 
 | C(98,15,2) | 53 | **52** |
 | C(99,15,2) | 54 | **53** |
 
-"Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 2 December 2026, for C(23,10,4) and C(24,10,4) on 4 December 2026, for C(56,23,3) and C(70,23,3) on 17 December 2026, for C(58,24,3) on 18 December 2026, and for C(33,9,3), C(73,12,2), C(97,15,2), C(98,15,2) and C(99,15,2) on 19 December 2026.
+"Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 2 December 2026, for C(23,10,4) and C(24,10,4) on 4 December 2026, for C(56,23,3) and C(70,23,3) on 17 December 2026, for C(58,24,3) on 18 December 2026, and for C(33,9,3), C(73,12,2), C(97,15,2), C(98,15,2), C(99,15,2) and C(25,8,3) on 19 December 2026.
 
 ## How they were found
 
@@ -39,6 +40,7 @@ Each file in `designs/` has one block per line. `verify.c` checks every t-elemen
     cc -O2 -o verify verify.c
     ./verify 23 10 4 designs/C_23_10_4_73.txt
     ./verify 24 10 4 designs/C_24_10_4_86.txt
+    ./verify 25 8 3 designs/C_25_8_3_56.txt
     ./verify 26 8 3 designs/C_26_8_3_63.txt
     ./verify 36 15 3 designs/C_36_15_3_25.txt
     ./verify 41 7 2 designs/C_41_7_2_42.txt
