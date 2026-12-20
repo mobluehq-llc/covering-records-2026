@@ -1,6 +1,6 @@
-# New upper bounds for twenty covering designs
+# New upper bounds for twenty-one covering designs
 
-A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 to v, such that every t-element set of points lies inside at least one block. C(v,k,t) is the smallest number of blocks that can do this. This record gives twenty designs with fewer blocks than the best previously listed.
+A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 to v, such that every t-element set of points lies inside at least one block. C(v,k,t) is the smallest number of blocks that can do this. This record gives twenty-one designs with fewer blocks than the best previously listed.
 
 | Design | Previous best | This record |
 |---|---|---|
@@ -9,6 +9,7 @@ A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 
 | C(25,8,3) | 57 | **56** |
 | C(26,8,3) | 64 | **63** |
 | C(33,9,3) | 80 | **79** |
+| C(33,10,3) | 66 | **65** |
 | C(36,15,3) | 26 | **25** |
 | C(41,7,2) | 43 | **42** |
 | C(52,10,2) | 36 | **35** |
@@ -25,7 +26,7 @@ A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 
 | C(98,15,2) | 53 | **52** |
 | C(99,15,2) | 54 | **53** |
 
-"Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 2 December 2026, for C(23,10,4) and C(24,10,4) on 4 December 2026, for C(56,23,3) and C(70,23,3) on 17 December 2026, for C(58,24,3) on 18 December 2026, and for C(33,9,3), C(73,12,2), C(97,15,2), C(98,15,2), C(99,15,2), C(25,8,3) and C(54,10,2) on 19 December 2026, and for C(66,11,2) on 20 December 2026.
+"Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 2 December 2026, for C(23,10,4) and C(24,10,4) on 4 December 2026, for C(56,23,3) and C(70,23,3) on 17 December 2026, for C(58,24,3) on 18 December 2026, for C(33,9,3), C(73,12,2), C(97,15,2), C(98,15,2), C(99,15,2), C(25,8,3) and C(54,10,2) on 19 December 2026, and for C(66,11,2) and C(33,10,3) on 20 December 2026.
 
 ## How they were found
 
@@ -55,6 +56,7 @@ Each file in `designs/` has one block per line. `verify.c` checks every t-elemen
     ./verify 66 11 2 designs/C_66_11_2_47.txt
     ./verify 70 23 3 designs/C_70_23_3_44.txt
     ./verify 33 9 3 designs/C_33_9_3_79.txt
+    ./verify 33 10 3 designs/C_33_10_3_65.txt
     ./verify 73 12 2 designs/C_73_12_2_48.txt
     ./verify 97 15 2 designs/C_97_15_2_52.txt
     ./verify 98 15 2 designs/C_98_15_2_52.txt
