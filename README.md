@@ -21,12 +21,14 @@ A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 
 | C(66,11,2) | 48 | **47** |
 | C(70,23,3) | 45 | **44** |
 | C(73,12,2) | 49 | **48** |
-| C(89,22,6) | 36,706 | **36,455** |
+| C(89,22,6) | 36,706 | **36,455** (since superseded, see below) |
 | C(97,15,2) | 53 | **52** |
 | C(98,15,2) | 53 | **52** |
 | C(99,15,2) | 54 | **53** |
 
 "Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 2 December 2026, for C(23,10,4) and C(24,10,4) on 4 December 2026, for C(56,23,3) and C(70,23,3) on 17 December 2026, for C(58,24,3) on 18 December 2026, for C(33,9,3), C(73,12,2), C(97,15,2), C(98,15,2), C(99,15,2), C(25,8,3) and C(54,10,2) on 19 December 2026, and for C(66,11,2) and C(33,10,3) on 20 December 2026.
+
+On 20 December 2026 the Covering Repository listed 27,896 blocks for C(89,22,6), so the 36,455-block design here improved on the 2 December listing but is no longer the best known.
 
 ## How they were found
 
