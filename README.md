@@ -1,6 +1,6 @@
-# New upper bounds for twenty covering designs
+# New upper bounds for twenty-one covering designs
 
-A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 to v, such that every t-element set of points lies inside at least one block. C(v,k,t) is the smallest number of blocks that can do this. This record gives twenty designs with fewer blocks than the best previously listed.
+A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 to v, such that every t-element set of points lies inside at least one block. C(v,k,t) is the smallest number of blocks that can do this. This record gives twenty-one designs with fewer blocks than the best previously listed.
 
 | Design | Previous best | This record |
 |---|---|---|
@@ -10,6 +10,7 @@ A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 
 | C(26,8,3) | 64 | **63** |
 | C(33,9,3) | 80 | **79** |
 | C(36,15,3) | 26 | **25** |
+| C(39,9,2) | 26 | **25** |
 | C(41,7,2) | 43 | **42** |
 | C(52,10,2) | 36 | **35** |
 | C(54,10,2) | 38 | **37** |
@@ -25,7 +26,7 @@ A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 
 | C(98,15,2) | 53 | **52** |
 | C(99,15,2) | 54 | **53** |
 
-"Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 2 December 2026, for C(23,10,4) and C(24,10,4) on 4 December 2026, for C(56,23,3) and C(70,23,3) on 17 December 2026, for C(58,24,3) on 18 December 2026, for C(33,9,3), C(73,12,2), C(97,15,2), C(98,15,2), C(99,15,2), C(25,8,3) and C(54,10,2) on 19 December 2026, and for C(66,11,2) on 20 December 2026.
+"Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 2 December 2026, for C(23,10,4) and C(24,10,4) on 4 December 2026, for C(56,23,3) and C(70,23,3) on 17 December 2026, for C(58,24,3) on 18 December 2026, for C(33,9,3), C(73,12,2), C(97,15,2), C(98,15,2), C(99,15,2), C(25,8,3) and C(54,10,2) on 19 December 2026, and for C(66,11,2) and C(39,9,2) on 20 December 2026.
 
 Versions 1.11 and 1.12 also listed C(33,10,3) <= 65 as a new bound. That was wrong: Zachary R. Bennett had already published a 65-block C(33,10,3), with a Lean proof, on 9 December 2026 (github.com/curiosityz/math-coverings), although the Covering Repository still listed 66. Our design is therefore not a new bound, and it has been removed.
 
@@ -49,6 +50,7 @@ Each file in `designs/` has one block per line. `verify.c` checks every t-elemen
     ./verify 25 8 3 designs/C_25_8_3_56.txt
     ./verify 26 8 3 designs/C_26_8_3_63.txt
     ./verify 36 15 3 designs/C_36_15_3_25.txt
+    ./verify 39 9 2 designs/C_39_9_2_25.txt
     ./verify 41 7 2 designs/C_41_7_2_42.txt
     ./verify 52 10 2 designs/C_52_10_2_35.txt
     ./verify 54 10 2 designs/C_54_10_2_37.txt
