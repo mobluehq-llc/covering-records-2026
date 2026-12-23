@@ -34,7 +34,7 @@ On 20 December 2026 the Covering Repository listed 27,896 blocks for C(89,22,6),
 
 ## How they were found
 
-All but C(89,22,6) were found by computer search with AL, the automated learning software developed by MOBLUEHQ.
+All but C(89,22,6) were found with search software MOBLUEHQ developed for AL, its automated research system.
 
 C(89,22,6) comes from Wynand van Staden's product construction (github.com/WynandVStaden/covering-design-records, doi:10.20944/preprints202610.2905.v1). The construction is his, and so is one of its ingredients: he provided his 338-block C(48,19,5), which is smaller than the 355-block one in the public archive, and gave permission to publish the result with credit to both of us. Our contribution is the 42-block C(41,7,2) above, in place of the 43-block one. Every other ingredient comes from Dan Gordon's La Jolla Covering Repository archive (doi:10.5281/zenodo.19735294, CC-BY-4.0).
 
@@ -91,7 +91,11 @@ The file `vktm-sums/SUMS.md` lists 25 (v,k,t,m) designs, each the sum of two lis
 
 ## Five more (v,k,t,m) designs (23 December 2026, UTC)
 
-The file `vktm-new/DESIGNS.md` lists five (v,k,t,m) designs with fewer blocks than the Covering Repository listed when read on 23 December 2026 (UTC): (22,12,8,9) with 374 blocks (383 listed), (22,10,9,13) with 374 (383), (46,12,8,18) with 589 (598), (51,12,8,19) with 976 (984) and (43,15,9,19) with 84 (107). The first was found with AL, the automated learning software developed by MOBLUEHQ, using stock solvers. The second is its complement, the next two are sums of it with a design by other authors, and the last is a sum of two known designs. Three block lists are included; the two sums that contain other authors' blocks are given as SHA-256 fingerprints, with the parts and their authors named.
+The file `vktm-new/DESIGNS.md` lists five (v,k,t,m) designs with fewer blocks than the Covering Repository listed when read on 23 December 2026 (UTC): (22,12,8,9) with 374 blocks (383 listed), (22,10,9,13) with 374 (383), (46,12,8,18) with 589 (598), (51,12,8,19) with 976 (984) and (43,15,9,19) with 84 (107). The first was found with search software MOBLUEHQ developed for AL, its automated research system. (Version 1.19 said "using stock solvers"; that was wrong.) The second is its complement, the next two are sums of it with a design by other authors, and the last is a sum of two known designs. Three block lists are included; the two sums that contain other authors' blocks are given as SHA-256 fingerprints, with the parts and their authors named.
+
+## Twenty-five more (v,k,t,m) designs (23 December 2026, UTC)
+
+Version 1.20 adds 25 more (v,k,t,m) designs to `vktm-new/DESIGNS.md`, each with fewer blocks than the Covering Repository listed when read on 23 December 2026 (UTC). For example, (47,12,5,6) has 2,162 blocks against 2,202 listed. Seven were found with search software MOBLUEHQ developed for AL, its automated research system, and two are complements of those; their block lists are included. The other sixteen are standard sums of listed or new designs, given as SHA-256 fingerprints with their parts and authors named.
 
 ## Author and licence
 

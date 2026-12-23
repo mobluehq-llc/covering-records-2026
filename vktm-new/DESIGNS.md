@@ -1,8 +1,10 @@
-# Five (v,k,t,m) designs (23 December 2026, UTC)
+# Thirty (v,k,t,m) designs (23 December 2026, UTC)
+
+## Five designs added in version 1.19
 
 Each design here has fewer blocks than the size listed on the Covering Repository (coveringrepository.com) when read on 23 December 2026 (UTC). We did not check for smaller designs published elsewhere.
 
-(22,12,8,9) was found with AL, the automated learning software developed by MOBLUEHQ, using stock solvers. The other four are standard constructions. In a sum, the first part is on points 1..v1 and the second on v1+1..v1+v2, in the order written (see `../vktm-fingerprints/rebuild/REBUILD.md`, construction 2).
+(22,12,8,9) was found with search software MOBLUEHQ developed for AL, its automated research system. (Version 1.19 of this record said "using stock solvers" here. That was wrong.) The other four are standard constructions. In a sum, the first part is on points 1..v1 and the second on v1+1..v1+v2, in the order written (see `../vktm-fingerprints/rebuild/REBUILD.md`, construction 2).
 
 | (v,k,t,m) | Blocks | Listed 23 Dec | How it is made | File here | SHA-256 of the block list |
 |---|---|---|---|---|---|
@@ -14,10 +16,48 @@ Each design here has fewer blocks than the size listed on the Covering Repositor
 
 **(43,15,9,19).** Neither part is new. (18,15,9,9)=24 takes two Steiner triple systems of order 9 on separate sets of 9 points; each block is the 15 points left out by one triple. It is the complement of (18,3,3,9)=24, which the Covering Repository lists as a "Known design"; (18,15,9,9) itself had no entry there when we read it. (25,15,9,11)=60 takes the unions of three parallel lines of the affine plane of order 5; that size is listed on the Covering Repository under Italian Group and Qlatino (id 39529, 2021). We generated both parts from these constructions; no block list was taken from the Repository.
 
-**Files.** Three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all five.
+**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all thirty designs in this file.
 
 **Checks.** (22,12,8,9) and (22,10,9,13) were checked in full, all 497,420 m-sets each. For the three sums, every part was checked in full, so each sum is proved by construction. To check the first two again:
 
     cc -O2 -o vktmchk ../vktm-fingerprints/rebuild/vktmchk.c
     ./vktmchk 22 12 8 9 374 "designs/22,12,08,09=374.txt"
     ./vktmchk 22 10 9 13 374 "designs/22,10,09,13=374.txt"
+
+## Twenty-five designs added in version 1.20
+
+Each has fewer blocks than the size listed on the Covering Repository when read on 23 December 2026 (UTC). We did not check for smaller designs published elsewhere. Seven were found with search software MOBLUEHQ developed for AL, its automated research system. Two are complements of those. The other sixteen are standard sums of the parts named, on separate points in the order written.
+
+| (v,k,t,m) | Blocks | Listed 23 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (21,9,8,12) | 231 | 240 | computer search | yes | `3bd8ccf6828942441640825372d94585f9a5be49fdd9c6c382c87cb55d5e85fd` |
+| (24,9,8,14) | 192 | 198 | computer search | yes | `f20e7d186c2a640772be6493f9019ef37c8c87f46ed8abd594729fb4ab39e00e` |
+| (28,12,7,9) | 364 | 372 | computer search | yes | `8882894332de6b0995aa759203eb001b7d628a027effee9ed3bcc77493b79114` |
+| (29,9,6,10) | 261 | 266 | computer search | yes | `ef22e0a5fada163f40513f480e54e4b0bdb9d9b5b5921093c1c3207e9191c3c8` |
+| (29,15,7,8) | 232 | 235 | computer search | yes | `c6765b40e0e14adda26ee06ca147d63542c91aa9d7670fccdaab8469ddd1bb75` |
+| (43,13,5,6) | 817 | 820 | computer search | yes | `7d858112b479ddfc6306c2a3505c27b2f6e67472b70e2518a897235b8e010d6b` |
+| (47,12,5,6) | 2,162 | 2,202 | computer search | yes | `6f414aab3e2e047a064c19be3727920928a6c883f23664bddf5699f648179b84` |
+| (21,12,8,9) | 231 | 240 | complement of (21,9,8,12) above | yes | `ef59eb390f4e82b01155ff5213e70fd491b56d1b48c385a7397de4a59cf41414` |
+| (24,15,9,10) | 192 | 198 | complement of (24,9,8,14) above | yes | `d78fcee5256c0a6f50c23dee0893b52638d3e64233524a1a5b2d97994a2fd676` |
+| (45,12,8,18) | 446 | 455 | sum: (21,12,8,9)=231 (ours) + (24,12,8,10)=215 by FrancoAtzeni and Terenzio Lazzarotto, Repository id 232863 | no | `8fb25b7ce32f0eb748b28473cd7d978e11998589a7302cf95dc1e2b0434e1d5a` |
+| (49,9,6,16) | 455 | 460 | sum: (29,9,6,10)=261 (ours) + (20,9,6,7)=194 by rené cadière, Repository id 232597 | no | `4e22e14f9f68e3acb1835f1ff38e02e7d3f4ebb8e429ee5ddfa511c22b4ca908` |
+| (50,12,7,15) | 800 | 808 | sum: (28,12,7,9)=364 (ours) + (22,12,7,7)=436 by Jan de Heer and Steve Muir (listed as Known design), Repository id 193837 | no | `ff8001dcf0c42b3af84dc097dcd72ec89d7b3a7f2cd92b1b5ce86e3a04e6d442` |
+| (51,15,9,20) | 385 | 391 | sum: (24,15,9,10)=192 (ours) + (27,15,9,11)=193 by Terenzio Lazzarotto, Repository id 65772 | no | `b7efb3cf921a2f122c873b9107558f630422e45797ea1fa7f85872c13a681fcf` |
+| (52,12,7,16) | 595 | 603 | sum: (28,12,7,9)=364 (ours) + (24,12,7,8)=231 by SG and Giovanni Acerbi, Repository id 233339 | no | `37df7d4b54a2d448ae73c542d8df91123c2191cd5463d532510223e77642db39` |
+| (52,15,9,20) | 500 | 506 | sum: (24,15,9,10)=192 (ours) + (28,15,9,11)=308 (ours, Repository id 259868) | no | `6f59bac1430db480471fb8628523051d87542c543de94a1b70cdaf0a8f8206e9` |
+| (54,15,7,14) | 432 | 435 | sum: (29,15,7,8)=232 (ours) + (25,15,7,7)=200 (listed as Known design), Repository id 195348 | no | `408bed3c9e74f98c6cdff025cfd440355e597a1d388e35625c54e1e505ce0112` |
+| (55,9,6,16) | 1,020 | 1,025 | sum: (29,9,6,10)=261 (ours) + (26,9,6,7)=759 by Barnabas Toth (listed as Known design), Repository id 39161 | no | `9e964f0de763331318db62b98a9fab89edb8fbc2824d88340eb7f539a6e972c0` |
+| (55,15,7,14) | 500 | 503 | sum: (29,15,7,8)=232 (ours) + (26,15,7,7)=268 by Giovanni Acerbi, Repository id 217406 | no | `6941abe33b04e1007dc7fb19ad05808107b947e0f0d2890ca1a557c450464f77` |
+| (61,12,7,18) | 923 | 930 | sum: (28,12,7,9)=364 (ours) + (33,12,7,10)=559 by Evandro De Simone, Repository id 94760 | no | `bf8c1432c285768eaf47554cef8301b8a82fa11855fdef168caed960a802c35c` |
+| (77,13,5,10) | 1,265 | 1,268 | sum: (43,13,5,6)=817 (ours) + (34,13,5,5)=448 by Tianyi Z., Repository id 238028 | no | `61d089ad9f894d78317dd9829b3e468ba6f267c976bb683186938ecfa8c39614` |
+| (79,13,5,10) | 1,503 | 1,506 | sum: (43,13,5,6)=817 (ours) + (36,13,5,5)=686 by Terenzio Lazzarotto, Repository id 242346 | no | `51745c3de1bce97fcc57b3bb844c82aa5de94149c6be6c692affac623a6e0b77` |
+| (80,13,5,10) | 1,623 | 1,626 | sum: (43,13,5,6)=817 (ours) + (37,13,5,5)=806 (listed as Known design), Repository id 238351 | no | `134c3174112129561dcef5eb4b4a6f17829d39ecde6c3c21d66490cd6c369b9c` |
+| (80,15,7,20) | 700 | 703 | sum: (29,15,7,8)=232 (ours) + (25,15,7,7)=200 (listed as Known design), Repository id 195348 + (26,15,7,7)=268 by Giovanni Acerbi, Repository id 217406 | no | `55d4f0a4702e892f22b937671360ad1e5071ef04c09fef809b2068061a0c0936` |
+| (81,15,7,20) | 768 | 771 | sum: (29,15,7,8)=232 (ours) + (26,15,7,7)=268 by Giovanni Acerbi, Repository id 217406 + (26,15,7,7)=268 by Giovanni Acerbi, Repository id 217406 | no | `a9ada847d66affd3f8f2eada6fcee2260d09cb8acde8162b5c1413e5d03a5f1e` |
+| (82,13,5,10) | 1,870 | 1,873 | sum: (43,13,5,6)=817 (ours) + (39,13,5,5)=1053 by Tianyi Z., Repository id 238059 | no | `505528da910ab3df15d076d88102291bfb89c755d003203e4fe003b903300849` |
+
+**Files.** The seven designs and two complements are in `designs/`. The sixteen sums are given only as SHA-256 fingerprints; each can be rebuilt from the parts named, using the Repository's file with single spaces, no leading zeros and its blocks in the downloaded order.
+
+**Checks.** The nine designs in `designs/` were checked in full, every m-set. Every part of every sum was also checked in full, so each sum is proved by construction. To check one again:
+
+    ./vktmchk 28 12 7 9 364 "designs/28,12,07,09=364.txt"
