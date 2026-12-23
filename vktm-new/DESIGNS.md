@@ -1,4 +1,4 @@
-# Fifty-two (v,k,t,m) designs (23 December 2026, UTC)
+# Eighty-five (v,k,t,m) designs (23 December 2026, UTC)
 
 ## Five designs added in version 1.19
 
@@ -16,7 +16,7 @@ Each design here has fewer blocks than the size listed on the Covering Repositor
 
 **(43,15,9,19).** Neither part is new. (18,15,9,9)=24 takes two Steiner triple systems of order 9 on separate sets of 9 points; each block is the 15 points left out by one triple. It is the complement of (18,3,3,9)=24, which the Covering Repository lists as a "Known design"; (18,15,9,9) itself had no entry there when we read it. (25,15,9,11)=60 takes the unions of three parallel lines of the affine plane of order 5; that size is listed on the Covering Repository under Italian Group and Qlatino (id 39529, 2021). We generated both parts from these constructions; no block list was taken from the Repository.
 
-**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all fifty-two designs in this file.
+**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all eighty-five designs in this file, and (18,9,5,6), a part used in version 1.22.
 
 **Checks.** (22,12,8,9) and (22,10,9,13) were checked in full, all 497,420 m-sets each. For the three sums, every part was checked in full, so each sum is proved by construction. To check the first two again:
 
@@ -96,3 +96,53 @@ Each has fewer blocks than the size listed on the Covering Repository when read 
 **Checks.** The seven designs were checked in full, every m-set. Every part of every sum was also checked in full, so each sum is proved by construction. To check one again:
 
     ./vktmchk 29 11 6 10 58 "designs/29,11,06,10=58.txt"
+
+## Thirty-three designs added in version 1.22
+
+Each has fewer blocks than the size listed on the Covering Repository when read on 23 December 2026 (UTC). We did not check for smaller designs published elsewhere. Twenty-one were found with search software MOBLUEHQ developed for AL, its automated research system. The other twelve are standard sums of the parts named, on separate points in the order written.
+
+| (v,k,t,m) | Blocks | Listed 23 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (26,8,5,7) | 286 | 296 | computer search | yes | `560f6652cea3f2620cbdc0785ae083204286cdf75904dd5e69ffdf2f3caff293` |
+| (26,9,7,11) | 468 | 473 | computer search | yes | `f446df22b11a1881a0c598c470a0499a144903c8ab3b7fa75cb58d4653df25c0` |
+| (26,10,9,16) | 234 | 237 | computer search | yes | `13a2172bb5a1edec7605e6adab6de8498904eff78a794ad04d9ced26b4570e63` |
+| (27,11,6,8) | 162 | 173 | computer search | yes | `d927cdd7ab111643739c4be6e62798df15c0f348101c9b66cff6c59b5fca9d90` |
+| (27,11,8,11) | 783 | 802 | computer search | yes | `6fa9d3648f529fb6132e1faa5eaafa827a86459ee54008de489238e313371376` |
+| (28,9,5,9) | 56 | 61 | computer search | yes | `d5259a1a254833f57954a8576b0375f2809d83476baae2f648e156d3781a339c` |
+| (28,10,9,17) | 280 | 289 | computer search | yes | `746d0df554f2a567d4062bc6408cf3d2d9daa3612b9de2d67042be3c8bfe8455` |
+| (30,10,5,8) | 90 | 91 | computer search | yes | `f039283ac5b7785f7ad1b3dc7995af29848ce587f1558a149b544090bfc04225` |
+| (31,11,5,8) | 62 | 65 | computer search | yes | `256fb1bd205457bfc8d86e9e613eae98c60f0b97be0926baf766eda44fc26448` |
+| (32,10,5,8) | 128 | 131 | computer search | yes | `06b1ad64dc682b229857677ebc9594271a8b321919f7819112f8bee71dcf2ad2` |
+| (35,14,7,8) | 2,030 | 2,055 | computer search | yes | `3cd31c24fba382554defa4594edda2b3713df6420e69c70b59890c3b375c339d` |
+| (41,12,5,6) | 984 | 1,017 | computer search | yes | `de2e71d868a7a81950838a099b71083a369c7dca19f81ad430488739fa2199de` |
+| (41,13,5,6) | 615 | 629 | computer search | yes | `2ff94e5c04a669bd70e680b58ddf4bcee0e7ba77941b9cd093212e70f7d9b35f` |
+| (42,13,5,6) | 714 | 749 | computer search | yes | `9998528d3b5be442a05258fd00f07195e2bac0392c076d98ae8c72b7590a81c1` |
+| (45,12,5,6) | 1,665 | 1,703 | computer search | yes | `eeedaa19687789d48d390841d1955d19c6836ecd0e236dd9458be47469ca6139` |
+| (46,12,5,6) | 1,886 | 1,902 | computer search | yes | `4f6c682ce40968c66e87515362150edf4e8dc78dae527afdfbdac72d8b573106` |
+| (47,12,5,6) | 2,115 | 2,162 (ours, version 1.20) | computer search | yes | `445d0fa1adc0f3030e4794576d5f247ba9177be9906620d4580ac66b6d76f770` |
+| (48,12,5,6) | 2,400 | 2,437 | computer search | yes | `8e96d1c784b386edcaf95b81f7b1d6699848fba8de3d66695a6674d31f8bf006` |
+| (50,12,5,6) | 3,050 | 3,085 | computer search | yes | `805380858e74ea2a7de3e4f4045968d190ef4be25851284e207639c11962c820` |
+| (51,12,5,6) | 3,366 | 3,406 | computer search | yes | `c7bbaa8a802b26e479af5a66ac8f20be0b9c993a5143263acd04848de3d7ce9d` |
+| (53,13,5,6) | 2,703 | 2,709 | computer search | yes | `ac05ff872f76a47270096aeea338e737aab1ea7657071e4b48a51e681d2c870c` |
+| (46,9,5,14) | 90 | 94 | sum: (28,9,5,9)=56 (ours) + (18,9,5,6)=34 (ours) | yes | `0eaa30b3aa9b7f0885f0b3ee6443b54c410dde315ec5d82e56063bd0a83aef1e` |
+| (54,11,6,15) | 324 | 337 | sum: two copies of (27,11,6,8)=162 (ours) | yes | `1eee5d850de899e94686ad6a30a02f924abe3ca84cc72526534c3b800eece8b5` |
+| (64,9,5,19) | 124 | 128 | sum: (28,9,5,9)=56 (ours) + two copies of (18,9,5,6)=34 (ours) | yes | `26b68da14d4ba01af6aa17ff53628bf93c193e57ceaeb124a4c78ff1fbfd5c74` |
+| (77,12,5,10) | 2,078 | 2,081 | sum: (41,12,5,6)=984 (ours) + (36,12,5,5)=1094 by FrancoAtzeni, Jan de Heer and Steve Muir, Repository id 221636 | no | `32ff7096257dc6d11fdf69315e752a7344c2ce9bd96f0e14c2ff320bed1e55be` |
+| (82,12,5,10) | 2,952 | 2,990 | sum: (45,12,5,6)=1665 (ours) + (37,12,5,5)=1287 by Dan M, Repository id 244386 | no | `5461170a736ef35729f7d93d2a93309bfcaa90f4fd3847f7fd92c79b7837338b` |
+| (83,12,5,10) | 3,173 | 3,189 | sum: (46,12,5,6)=1886 (ours) + (37,12,5,5)=1287 by Dan M, Repository id 244386 | no | `edb1154dd3cbf35f03e66f0be42995cfb385b2fa6ee4430078c45448ff15786b` |
+| (84,12,5,10) | 3,402 | 3,405 | sum: (47,12,5,6)=2115 (ours) + (37,12,5,5)=1287 by Dan M, Repository id 244386 | no | `e6404908419f405b597873e06241f2c310c06797f5fe98e9dad20438a87c3cd4` |
+| (85,12,5,10) | 3,618 | 3,656 | sum: (45,12,5,6)=1665 (ours) + (40,12,5,5)=1953 by Dan M, Repository id 244395 | no | `6143954e71a86fe39136a4fccaa118669f8d67ca8db58d8ff32e55a766bc4c51` |
+| (86,12,5,10) | 3,839 | 3,848 | sum: (46,12,5,6)=1886 (ours) + (40,12,5,5)=1953 by Dan M, Repository id 244395 | no | `6a692a79117bc5e807f5fa5c57b9ea1422b0332979f828fc8bf6adcd77e73f84` |
+| (87,12,5,10) | 4,061 | 4,099 | sum: (45,12,5,6)=1665 (ours) + (42,12,5,5)=2396 by Dan M, Repository id 244405 | no | `4324d7c37efd054d0ffff0988a98bc1704af394283f12345fe4e069a789b587f` |
+| (88,12,5,10) | 4,282 | 4,298 | sum: (46,12,5,6)=1886 (ours) + (42,12,5,5)=2396 by Dan M, Repository id 244405 | no | `1dce6d661974157d099234f7f232d315a604bdd2d9c7049cebf3b47dc88acf85` |
+| (89,12,5,10) | 4,511 | 4,553 | sum: (47,12,5,6)=2115 (ours) + (42,12,5,5)=2396 by Dan M, Repository id 244405 | no | `c973684d3e0e205ed1ca08cf8aa51b841500e49d40ad131f747790da3244620f` |
+
+**(18,9,5,6).** Two of the sums use our own (18,9,5,6) design in 34 blocks, also found with search software MOBLUEHQ developed for AL, its automated research system. It equals the size listed on the Covering Repository (34, Arhan Canli (Quantavane)), so it is not an improvement. Its block list is in `designs/`, SHA-256 `aaa3aa813d7ae0adb06951ebd9286194f14455d966abbfee7d5220302691eba2`.
+
+**(47,12,5,6).** The 2,115-block design replaces our 2,162-block one from version 1.20, which was the listed size when read.
+
+**Files.** The twenty-one designs, and the three sums whose parts are all ours, are in `designs/`. The other nine sums are given only as SHA-256 fingerprints; each can be rebuilt from the parts named, using the Repository's file with single spaces, no leading zeros and its blocks in the downloaded order.
+
+**Checks.** The twenty-one designs were checked in full, every m-set. Every part of every sum was also checked in full, so each sum is proved by construction. To check one again:
+
+    ./vktmchk 28 9 5 9 56 "designs/28,09,05,09=56.txt"
