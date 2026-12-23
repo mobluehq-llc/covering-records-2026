@@ -79,6 +79,10 @@ The block lists are not published here, because they contain the source authors'
 
 How they were checked: every source design was checked in full, and the constructions are standard results, so the finished designs should be valid if we applied them correctly. Each finished design was also tested on between 1 million and 30 million randomly chosen m-sets, with none left uncovered. No program has yet checked every m-set of these 28 finished designs: the Covering Repository's validator has not finished on them, and neither has our own exhaustive checker. A fingerprint shows that a file existed; it does not show that the design is valid.
 
+## Coverings the Repository built from our designs (22 and 23 December 2026, UTC)
+
+Under its published policy, the Covering Repository builds some (v,k,t,m) coverings itself by combining designs already listed there, and lists them under its system account as "Known design", with the components in its notes. The file `vktm-derived/DERIVED_SUMS.md` lists 98 such entries, read on 22 and 23 December 2026, that use at least one design we submitted; in 15 of them every component is ours. The 36 designs of ours that appear as components are (v,k,t,m) coverings we submitted to the Covering Repository, where they are listed; they are not among the 21 designs or the 28 fingerprinted designs above, and their block lists are not part of this record. The table names the components, in the Repository's notation, and marks ours. This is only a record of where our designs appear as components. The constructions and the resulting entries are the Repository's.
+
 ## Author and licence
 
 Adam Faust, MOBLUEHQ, Inc., an independent researcher without formal training in combinatorics. Corrections are welcome.
