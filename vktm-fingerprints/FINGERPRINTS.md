@@ -1,6 +1,6 @@
 # Fingerprints of 28 (v,k,t,m) covering designs
 
-See the README for what these are. The block lists are not published here, and no program has yet checked every m-set of these finished designs.
+See the README for what these are. The block lists are not published here. Each design is proved by construction from fully checked parts; see `rebuild/REBUILD.md`.
 
 | (v,k,t,m) | Blocks | Listed on 22 Dec 2026 | Construction | Source designs | Source authors | SHA-256 of the block list |
 |---|---|---|---|---|---|---|
@@ -14,9 +14,9 @@ See the README for what these are. The block lists are not published here, and n
 | (53,10,9,19) | 180,646 | 202,602 | point split + union | (24,8,7,8), (24,9,8,9), (25,10,9,10), (25,8,7,8) | RosarioMarino et al., BigMax, Sphgf, Luciano R. and Weber Azevedo | `203a4603140d130827c50479ccd771621ebf8947d64b92ad198148093b66a440` |
 | (54,9,8,17) | 128,370 | 131,228 | point split + union | (24,8,7,8), (24,9,8,9), (25,8,7,8), (26,8,7,8) | RosarioMarino et al., BigMax, Sphgf and RenzoDB | `580dd013c734633e2eccc01cd5fefb1ecadfbc73e0f7d36044c3bb68efede04e` |
 | (54,10,9,19) | 223,476 | 247,010 | point split + union | (24,8,7,8), (24,9,8,9), (25,10,9,10), (25,8,7,8) | RosarioMarino et al., BigMax, Sphgf, Luciano R. and Weber Azevedo | `1b01cc0a8cdc35a3970a83053246f7e6cbd710a8ed768452cba821fd32291cb1` |
-| (70,11,6,17) | 1,002 | 1,003 | complement + union | (21,11,6,6), (23,11,6,6) | Jan de Heer, Steve Muir and W. van Staden | `08f0b1c8c0ae37d2e02c55c3e47b101207dd68225af514166badb0c51201a875` |
+| (70,11,6,17) | 1,002 | 1,003 | complement + union | (21,11,6,6), (23,11,6,6), (26,15,14,19) | Jan de Heer, Steve Muir, W. van Staden and Adam Faust | `08f0b1c8c0ae37d2e02c55c3e47b101207dd68225af514166badb0c51201a875` |
 | (72,4,4,13) | 8,489 | 8,512 | all t-subsets + union | (60,4,4,10) | Bluskov and Sidorenko | `d2fa1f822cd3055dcfdf94ca6028d8f74dcbc99819394d2db04b895814f4ff4d` |
-| (72,11,6,17) | 1,187 | 1,201 | complement + union | (23,11,6,6) | W. van Staden | `e83664219366025a521c58d2e8f1d0f566923ff9d546a43fe877566dec821bfd` |
+| (72,11,6,17) | 1,187 | 1,201 | complement + union | (23,11,6,6), (26,15,14,19) | W. van Staden and Adam Faust | `e83664219366025a521c58d2e8f1d0f566923ff9d546a43fe877566dec821bfd` |
 | (73,4,4,13) | 8,709 | 9,058 | all t-subsets + union | (60,4,4,10) | Bluskov and Sidorenko | `663c7a4aafad31fc62db8b43ca95f1dd1dbcba424856a24d1a0b051ee20ca54a` |
 | (74,4,4,13) | 8,995 | 9,604 | all t-subsets + union | (60,4,4,10) | Bluskov and Sidorenko | `8adc6496d461b964861d4c7d448490c4de5016cc9f58c9ed96c1cb2ba9c7fec2` |
 | (75,4,4,13) | 9,359 | 10,190 | all t-subsets + union | (60,4,4,10) | Bluskov and Sidorenko | `605bc5187176c901fc76c37b24d053f8e75ab2706bca317b8eac42bdbe437bb9` |
