@@ -67,7 +67,17 @@ Each file in `designs/` has one block per line. `verify.c` checks every t-elemen
     ./verify 99 15 2 designs/C_99_15_2_53.txt
     ./verify 89 22 6 designs/C_89_22_6_36455.txt
 
-The last one checks all 581,106,988 six-point sets and takes about a minute. Every design here was also checked by a second, independently written program using a different method: rather than searching for a block covering each t-set in turn, it marks every t-set that each block covers and counts the distinct total. No block in the C(89,22,6) design is redundant; each one uniquely covers at least eight six-point sets.
+The last one checks all 581,106,988 six-point sets and takes about a minute. Every design in `designs/` was also checked by a second, independently written program using a different method: rather than searching for a block covering each t-set in turn, it marks every t-set that each block covers and counts the distinct total. No block in the C(89,22,6) design is redundant; each one uniquely covers at least eight six-point sets.
+
+## Fingerprints of 28 (v,k,t,m) covering designs (23 December 2026, UTC)
+
+A (v,k,t,m) covering design is a list of k-element blocks from the points 1 to v such that every m-element set of points shares at least t points with some block. The file `vktm-fingerprints/FINGERPRINTS.md` lists 28 such designs with fewer blocks than the sizes listed on the Covering Repository (coveringrepository.com) on 22 December 2026. For example, (49,9,8,17) has 45,326 blocks against 47,421 listed.
+
+Each design was built by standard constructions (point split, which adds a point; union; complement; or adding all t-subsets of extra points) from smaller designs listed on the Covering Repository. The table names the source designs and their authors as listed there. The constructions are not new, and credit for the source designs belongs to their authors. What is recorded here is only the combination.
+
+The block lists are not published here, because they contain the source authors' blocks. Instead, the table gives the SHA-256 fingerprint of each block list (also in `vktm-fingerprints/SHA256SUMS`), so the files can be shown later to be the ones that existed on this date. They have been uploaded to the Covering Repository, where validation has not yet finished, and will be sent on request.
+
+How they were checked: every source design was checked in full, and the constructions are standard results, so the finished designs should be valid if we applied them correctly. Each finished design was also tested on between 1 million and 30 million randomly chosen m-sets, with none left uncovered. No program has yet checked every m-set of these 28 finished designs: the Covering Repository's validator has not finished on them, and neither has our own exhaustive checker. A fingerprint shows that a file existed; it does not show that the design is valid.
 
 ## Author and licence
 
