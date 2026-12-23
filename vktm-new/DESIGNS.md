@@ -1,4 +1,4 @@
-# Eighty-five (v,k,t,m) designs (23 December 2026, UTC)
+# One hundred and two (v,k,t,m) designs (23 December 2026, UTC)
 
 ## Five designs added in version 1.19
 
@@ -16,7 +16,7 @@ Each design here has fewer blocks than the size listed on the Covering Repositor
 
 **(43,15,9,19).** Neither part is new. (18,15,9,9)=24 takes two Steiner triple systems of order 9 on separate sets of 9 points; each block is the 15 points left out by one triple. It is the complement of (18,3,3,9)=24, which the Covering Repository lists as a "Known design"; (18,15,9,9) itself had no entry there when we read it. (25,15,9,11)=60 takes the unions of three parallel lines of the affine plane of order 5; that size is listed on the Covering Repository under Italian Group and Qlatino (id 39529, 2021). We generated both parts from these constructions; no block list was taken from the Repository.
 
-**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all eighty-five designs in this file, and (18,9,5,6), a part used in version 1.22.
+**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 102 designs in this file, and (18,9,5,6), a part used in version 1.22.
 
 **Checks.** (22,12,8,9) and (22,10,9,13) were checked in full, all 497,420 m-sets each. For the three sums, every part was checked in full, so each sum is proved by construction. To check the first two again:
 
@@ -146,3 +146,33 @@ Each has fewer blocks than the size listed on the Covering Repository when read 
 **Checks.** The twenty-one designs were checked in full, every m-set. Every part of every sum was also checked in full, so each sum is proved by construction. To check one again:
 
     ./vktmchk 28 9 5 9 56 "designs/28,09,05,09=56.txt"
+
+## Seventeen designs added in version 1.23
+
+Each has fewer blocks than the size listed on the Covering Repository when read on 23 December 2026 (UTC). We did not check for smaller designs published elsewhere. Two were found with search software MOBLUEHQ developed for AL, its automated research system. The other fifteen are standard sums of the parts named, on separate points in the order written.
+
+| (v,k,t,m) | Blocks | Listed 23 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (23,9,6,8) | 230 | 236 | computer search | yes | `bc62d52de8a596518a52506fce788774254d537b55e1cb33b3d9432da8933ad9` |
+| (27,10,8,13) | 405 | 416 | computer search | yes | `4e4c6212861f6787085c67372dad898d1b26b4a6eb27f83bde1d65091e6e34a1` |
+| (43,9,6,14) | 424 | 430 | sum: (23,9,6,8)=230 (ours) + (20,9,6,7)=194 by rené cadière, Repository id 232597 | no | `5cbd72613a596c91995869afce3d25635a33aaf60183d9644f40411ff9429a61` |
+| (46,9,7,19) | 685 | 688 | sum: (26,9,7,11)=468 (ours) + (20,9,7,9)=217 by rené cadière, Repository id 241804 | no | `6469923a73749c64bd4616340ba25eeb5b58bc195ea072a222b2951b88838184` |
+| (47,9,7,19) | 833 | 838 | sum: (26,9,7,11)=468 (ours) + (21,9,7,9)=365 by rené cadière, Repository id 241809 | no | `45705366477a89c2c32dc42c4197ffff04fba5989708279df2c41ac9d37cf091` |
+| (49,9,6,14) | 989 | 995 | sum: (23,9,6,8)=230 (ours) + (26,9,6,7)=759 by Barnabas Toth (listed as Known design), Repository id 39161 | no | `73e2c89ef8c28bf8cf589170aa0fcd1070732205977535722b8e74355371614d` |
+| (63,9,6,20) | 618 | 624 | sum: (23,9,6,8)=230 (ours) + two copies of (20,9,6,7)=194 by rené cadière, Repository id 232597 | no | `06252fbcb023fd6718dec0a9f29197cdfe871b3ddd1486e63d717d5672723fa3` |
+| (63,14,7,14) | 2,959 | 2,984 | sum: (35,14,7,8)=2030 (ours) + (28,14,7,7)=929 by Jan de Heer and Steve Muir (listed as Known design), Repository id 194913 | no | `e3eda93cd25c4d91c9e6da1a350aac96d20dc58192213abfa4703a1e90cacc91` |
+| (65,14,7,14) | 3,805 | 3,830 | sum: (35,14,7,8)=2030 (ours) + (30,14,7,7)=1775 by Bluskov and Sidorenko, Repository id 249200 | no | `de904f399d4265a7cb682ed312a241b1e0ec623b14d2662dd43cf08e0b089bd1` |
+| (69,9,6,20) | 1,183 | 1,189 | sum: (23,9,6,8)=230 (ours) + (20,9,6,7)=194 by rené cadière, Repository id 232597 + (26,9,6,7)=759 by Barnabas Toth (listed as Known design), Repository id 39161 | no | `f3a7e748adfce12cc1c43721152cd7632039aabb6c82890071b9fb07c913dd2d` |
+| (75,9,6,20) | 1,748 | 1,754 | sum: (23,9,6,8)=230 (ours) + two copies of (26,9,6,7)=759 by Barnabas Toth (listed as Known design), Repository id 39161 | no | `a5383ae34c1af46b48574ac8a5294cd77f852eb3cb1ba73a488d461dba0e8617` |
+| (75,13,5,10) | 1,063 | 1,077 | sum: (41,13,5,6)=615 (ours) + (34,13,5,5)=448 by Tianyi Z., Repository id 238028 | no | `7a86f5261bca0ee24cfa0f82e9aeefa243acb2c00b780f61f627f51f13111704` |
+| (76,14,7,16) | 4,171 | 4,196 | sum: (35,14,7,8)=2030 (ours) + (41,14,7,9)=2141 by Evandro De Simone, Repository id 103867 | no | `41ee2a82eed2c1d157b07c1704430dca7b930f63eb1e8f1a50961bdba303da8b` |
+| (87,13,5,12) | 1,073 | 1,081 | sum: (41,13,5,6)=615 (ours) + (46,13,5,7)=458 by Terenzio Lazzarotto, Repository id 237308 | no | `66d8d1a574a4219c5cd4185d28ded873d7dbe55921ca6cc10a502b2b9574b326` |
+| (88,13,5,12) | 1,153 | 1,155 | sum: (41,13,5,6)=615 (ours) + (47,13,5,7)=538 by Terenzio Lazzarotto, Repository id 67645 | no | `f117b662549a1e4b007f4f0a867af549aa9a25c12e764ce0da42bd183c195017` |
+| (89,13,5,12) | 1,228 | 1,239 | sum: (41,13,5,6)=615 (ours) + (48,13,5,7)=613 by Evandro De Simone, Repository id 101024 | no | `570bdc56813d5bb205e840d9c9c4adfef0ab62da5f1460aa80a6f813fe585966` |
+| (90,13,5,12) | 1,302 | 1,316 | sum: (41,13,5,6)=615 (ours) + (49,13,5,7)=687 by Terenzio Lazzarotto, Repository id 67907 | no | `c1b798989058592b513a734340f82da5f01cce3e870161ef337c79a7a0e5fa09` |
+
+**Files.** The two designs are in `designs/`. The fifteen sums are given only as SHA-256 fingerprints; each can be rebuilt from the parts named, using the Repository's file with single spaces, no leading zeros, Unix line endings (LF, including after the last block) and its blocks in the downloaded order. Our own parts (26,9,7,11), (35,14,7,8) and (41,13,5,6) were added in version 1.22.
+
+**Checks.** The two designs were checked in full, every m-set. Every part of every sum was also checked in full, so each sum is proved by construction. To check one again:
+
+    ./vktmchk 23 9 6 8 230 "designs/23,09,06,08=230.txt"
