@@ -1,4 +1,4 @@
-# Three hundred and ninety-six (v,k,t,m) designs (23 and 24 December 2026, UTC)
+# Four hundred and fourteen (v,k,t,m) designs (23 and 24 December 2026, UTC)
 
 ## Five designs added in version 1.19
 
@@ -16,7 +16,7 @@ Each design here has fewer blocks than the size listed on the Covering Repositor
 
 **(43,15,9,19).** Neither part is new. (18,15,9,9)=24 takes two Steiner triple systems of order 9 on separate sets of 9 points; each block is the 15 points left out by one triple. It is the complement of (18,3,3,9)=24, which the Covering Repository lists as a "Known design"; (18,15,9,9) itself had no entry there when we read it. (25,15,9,11)=60 takes the unions of three parallel lines of the affine plane of order 5; that size is listed on the Covering Repository under Italian Group and Qlatino (id 39529, 2021). We generated both parts from these constructions; no block list was taken from the Repository.
 
-**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 396 designs in this file, and (18,9,5,6), a part used in version 1.22.
+**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 414 designs in this file, and (18,9,5,6), a part used in version 1.22.
 
 **Checks.** (22,12,8,9) and (22,10,9,13) were checked in full, all 497,420 m-sets each. For the three sums, every part was checked in full, so each sum is proved by construction. To check the first two again:
 
@@ -557,3 +557,34 @@ Each has fewer blocks than the size listed on the Covering Repository when read 
 **Files.** (48,8,5,14), made only of our own parts, is in `designs/`. The other 74 are given only as SHA-256 fingerprints; each can be rebuilt from the parts named, using the Repository's file with single spaces, no leading zeros, Unix line endings (LF, including after the last block) and its blocks in the downloaded order. Our own part (22,8,5,7) is listed on the Covering Repository, and is also blocks 131 to 235 of `designs/48,08,05,14=235.txt` with 26 subtracted from each point; our other parts are in the version 1.29 table above.
 
 **Checks.** Every part of every sum was checked in full, every m-set, so each sum is proved by construction.
+
+## Eighteen designs added in version 1.31
+
+Each has fewer blocks than the size listed on the Covering Repository when read on 24 December 2026 (UTC). We did not check for smaller designs published elsewhere. Six were found with search software MOBLUEHQ developed for AL, its automated research system. For three of these, (25,11,7,11), (26,8,6,11) and (27,9,6,11), the listed design was our own earlier upload. The other twelve are standard sums of the parts named, on separate points in the order written, and each uses the new (27,8,5,8). Eight of them, (46,8,5,13), (47,8,5,13), (49,8,5,14), (50,8,5,14), (65,8,5,18), (66,8,5,18), (68,8,5,19) and (69,8,5,19), replace larger sums from version 1.30 (265, 308, 268, 302, 364, 400, 367 and 401 blocks).
+
+| (v,k,t,m) | Blocks | Listed 24 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (24,7,6,12) | 138 | 142 | computer search | yes | `ceeee34b94f374026f7992011b3eba1723442d1f994890d04769515b0c236409` |
+| (25,9,8,15) | 144 | 146 | computer search | yes | `807be0ee6c7679c5b10da45d6dcc23ba866db4dbad0740d8528d73912e097808` |
+| (25,11,7,11) | 48 | 50 | computer search | yes | `3664b1a8b5540138a99d7ab784535ef04664ac2de736fb6a55b7b41d91faa105` |
+| (26,8,6,11) | 150 | 156 | computer search | yes | `4f3d8fe0634be0c70cea6e8ff60b006b7725e6f28cf3808e73924825c6046e5c` |
+| (27,8,5,8) | 162 | 178 | computer search | yes | `cd3de47b4862c7b41eece95a96e278c654d8a1647b48d25e98f7d70cc5ae96f4` |
+| (27,9,6,11) | 78 | 81 | computer search | yes | `04bba2640acf72e864f7ad8e28413e329a3954ba655d258507738525c1afd5fc` |
+| (46,8,5,13) | 261 | 276 | sum: (27,8,5,8)=162 (ours) + (19,8,5,6)=99 by RenzoDB, Repository id 245188 | no | `10e5a58f4877e7cb0dc0aebf73e27b0ea2f7bae2026a55254ccd1b3354b7f7d9` |
+| (47,8,5,13) | 297 | 310 | sum: (27,8,5,8)=162 (ours) + (20,8,5,6)=135 by rené cadière, Repository id 223025 | no | `43583efa7c21e59510c84b1f32eba680dd2798a2f7904e2dd9e4581eda43c8e3` |
+| (48,8,5,13) | 340 | 344 | sum: (27,8,5,8)=162 (ours) + (21,8,5,6)=178 by rené cadière, Repository id 244096 | no | `74abc4a943fd3f696545f66f5b620b487d0b1f706d384cde59819ec2c55c3ea6` |
+| (49,8,5,14) | 267 | 269 | sum: (27,8,5,8)=162 (ours) + (22,8,5,7)=105 (ours) | yes | `2f2791bf5bbe3e86b20ec71dbafad525306a0aedd0e0f9ea713baffd128f3819` |
+| (50,8,5,14) | 300 | 303 | sum: (27,8,5,8)=162 (ours) + (23,8,5,7)=138 by RenzoDB, Repository id 235303 | no | `d5071ed4a127d03a864dab4fab62945296c5dffdd3338d6b6a021e7fdb20620d` |
+| (65,8,5,18) | 360 | 375 | sum: (27,8,5,8)=162 (ours) + two copies of (19,8,5,6)=99 by RenzoDB, Repository id 245188 | no | `e4ae61ff4c4454a6ad785978f076af3903e554c805f99c86d809d17806dbbae9` |
+| (66,8,5,18) | 396 | 409 | sum: (27,8,5,8)=162 (ours) + (20,8,5,6)=135 by rené cadière, Repository id 223025 + (19,8,5,6)=99 by RenzoDB, Repository id 245188 | no | `7bb8a04fc5daca5129222ae895372b856bf57312abb4c85d9c83464e6eebd490` |
+| (67,8,5,18) | 432 | 443 | sum: (27,8,5,8)=162 (ours) + two copies of (20,8,5,6)=135 by rené cadière, Repository id 223025 | no | `170a1261d4a2cacb84b7be2f680ab40e3b3b626cbd770e1da76e736284304528` |
+| (68,8,5,18) | 475 | 479 | sum: (27,8,5,8)=162 (ours) + (21,8,5,6)=178 by rené cadière, Repository id 244096 + (20,8,5,6)=135 by rené cadière, Repository id 223025 | no | `f60a59e3addc77b423f025c02dbcb4681228b410b10e8f9dcd0b5ecb44181edd` |
+| (68,8,5,19) | 366 | 368 | sum: (27,8,5,8)=162 (ours) + (22,8,5,7)=105 (ours) + (19,8,5,6)=99 by RenzoDB, Repository id 245188 | no | `5d16432ed6c8350b0448024a079900073a3997f6e31748cf8ba70749671cd6f1` |
+| (69,8,5,18) | 518 | 522 | sum: (27,8,5,8)=162 (ours) + two copies of (21,8,5,6)=178 by rené cadière, Repository id 244096 | no | `b7b45fc1b6473dbfa0865a03e3803bf329a376d1c80046bd11cb8fb43ccb12a4` |
+| (69,8,5,19) | 399 | 402 | sum: (27,8,5,8)=162 (ours) + (23,8,5,7)=138 by RenzoDB, Repository id 235303 + (19,8,5,6)=99 by RenzoDB, Repository id 245188 | no | `48575d928b17903e36ec4830d51675d6e8ed20dd43ecc9cb4c827532a7070333` |
+
+**Files.** The six designs found by search and (49,8,5,14), made only of our own parts, are in `designs/`. The other eleven sums are given only as SHA-256 fingerprints; each can be rebuilt from the parts named, using the Repository's file with single spaces, no leading zeros, Unix line endings (LF, including after the last block) and its blocks in the downloaded order. Our own part (22,8,5,7) is listed on the Covering Repository, and is also blocks 163 to 267 of `designs/49,08,05,14=267.txt` with 27 subtracted from each point.
+
+**Checks.** The six designs were checked in full, every m-set. Every part of every sum was also checked in full, so each sum is proved by construction. To check one again:
+
+    ./vktmchk 27 8 5 8 162 "designs/27,08,05,08=162.txt"
