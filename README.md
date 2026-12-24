@@ -153,6 +153,10 @@ Version 1.33 adds (25,13,6,6), the ordinary covering design C(25,13,6), in 222 b
 
 Version 1.34 adds eight more (v,k,t,m) designs to `vktm-new/DESIGNS.md`, each with fewer blocks than the Covering Repository listed when read on 24 December 2026 (UTC): (27,12,8,13) in 52, (26,15,12,15) in 520, (26,14,9,11) in 286 and (26,15,13,16) in 1,534 blocks, found with search software MOBLUEHQ developed for AL, its automated research system, and their four complements. All eight are included in full.
 
+## Two more designs (24 December 2026, UTC)
+
+Version 1.35 adds (24,14,12,16) and its complement (24,10,6,8), each in 138 blocks, to `vktm-new/DESIGNS.md`. The Covering Repository listed 143 for both when read on 24 December 2026 (UTC). The first was found with search software MOBLUEHQ developed for AL, its automated research system. Both are included in full.
+
 ## Author and licence
 
 Adam Faust, MOBLUEHQ, Inc., an independent researcher without formal training in combinatorics. Corrections are welcome.

@@ -1,4 +1,4 @@
-# Four hundred and thirty-three (v,k,t,m) designs (23 and 24 December 2026, UTC)
+# Four hundred and thirty-five (v,k,t,m) designs (23 and 24 December 2026, UTC)
 
 ## Five designs added in version 1.19
 
@@ -16,7 +16,7 @@ Each design here has fewer blocks than the size listed on the Covering Repositor
 
 **(43,15,9,19).** Neither part is new. (18,15,9,9)=24 takes two Steiner triple systems of order 9 on separate sets of 9 points; each block is the 15 points left out by one triple. It is the complement of (18,3,3,9)=24, which the Covering Repository lists as a "Known design"; (18,15,9,9) itself had no entry there when we read it. (25,15,9,11)=60 takes the unions of three parallel lines of the affine plane of order 5; that size is listed on the Covering Repository under Italian Group and Qlatino (id 39529, 2021). We generated both parts from these constructions; no block list was taken from the Repository.
 
-**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 433 designs in this file, and (18,9,5,6), a part used in version 1.22.
+**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 435 designs in this file, and (18,9,5,6), a part used in version 1.22.
 
 **Checks.** (22,12,8,9) and (22,10,9,13) were checked in full, all 497,420 m-sets each. For the three sums, every part was checked in full, so each sum is proved by construction. To check the first two again:
 
@@ -646,3 +646,18 @@ Each has fewer blocks than the size listed on the Covering Repository when read 
 **Checks.** All eight were checked in full, every m-set. To check one again:
 
     ./vktmchk 27 12 8 13 52 "designs/27,12,08,13=52.txt"
+
+## Two designs added in version 1.35
+
+Each has 138 blocks; the Covering Repository listed 143, under Terenzio Lazzarotto, when read on 24 December 2026 (UTC). We did not check for smaller designs published elsewhere. (24,14,12,16) was found with search software MOBLUEHQ developed for AL, its automated research system. (24,10,6,8) is its complement: each block is replaced by the points it leaves out. A design and its complement answer the same covering problem in two forms, so this is one problem, not two.
+
+| (v,k,t,m) | Blocks | Listed 24 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (24,14,12,16) | 138 | 143 | computer search | yes | `9be3b103cd040979c0f6d46e07af3549ecf707f63b17c290012a2db961109550` |
+| (24,10,6,8) | 138 | 143 | complement of (24,14,12,16)=138 (ours, above) | yes | `512375fc47ab01520eb58ce0c19be31aa797c95276ec508b8bc6b1e6c00776ce` |
+
+**Files.** Both block lists are in `designs/`.
+
+**Checks.** Both were checked in full, every m-set. To check one again:
+
+    ./vktmchk 24 14 12 16 138 "designs/24,14,12,16=138.txt"
