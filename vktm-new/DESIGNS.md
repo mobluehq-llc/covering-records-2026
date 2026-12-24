@@ -1,4 +1,4 @@
-# Two hundred and seventy-one (v,k,t,m) designs (23 and 24 December 2026, UTC)
+# Two hundred and ninety-two (v,k,t,m) designs (23 and 24 December 2026, UTC)
 
 ## Five designs added in version 1.19
 
@@ -16,7 +16,7 @@ Each design here has fewer blocks than the size listed on the Covering Repositor
 
 **(43,15,9,19).** Neither part is new. (18,15,9,9)=24 takes two Steiner triple systems of order 9 on separate sets of 9 points; each block is the 15 points left out by one triple. It is the complement of (18,3,3,9)=24, which the Covering Repository lists as a "Known design"; (18,15,9,9) itself had no entry there when we read it. (25,15,9,11)=60 takes the unions of three parallel lines of the affine plane of order 5; that size is listed on the Covering Repository under Italian Group and Qlatino (id 39529, 2021). We generated both parts from these constructions; no block list was taken from the Repository.
 
-**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 271 designs in this file, and (18,9,5,6), a part used in version 1.22.
+**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 292 designs in this file, and (18,9,5,6), a part used in version 1.22.
 
 **Checks.** (22,12,8,9) and (22,10,9,13) were checked in full, all 497,420 m-sets each. For the three sums, every part was checked in full, so each sum is proved by construction. To check the first two again:
 
@@ -397,3 +397,35 @@ Each has fewer blocks than the size listed on the Covering Repository when read 
 **Checks.** The six designs and the complement were checked in full, every m-set. Every part of every sum was also checked in full, so each sum is proved by construction. To check one again:
 
     ./vktmchk 27 11 5 6 135 "designs/27,11,05,06=135.txt"
+
+## Twenty-one designs added in version 1.28
+
+Each has fewer blocks than the size listed on the Covering Repository when read on 24 December 2026 (UTC). We did not check for smaller designs published elsewhere. All are standard sums of the parts named, on separate points in the order written, and each uses one of the designs added in version 1.27. Three of them, (50,11,8,19), (52,11,8,20) and (53,11,8,20), replace larger sums given in `../vktm-sums/SUMS.md` (2,039, 1,777 and 2,159 blocks).
+
+| (v,k,t,m) | Blocks | Listed 24 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (42,8,7,20) | 643 | 646 | sum: (24,8,7,12)=360 (ours) + (18,8,7,9)=283 by rené cadière, Repository id 218920 | no | `e5d4b5eba8d77de76b743d95f0e0f84791bf7083f8b902bdf69d53daf4428949` |
+| (45,9,6,14) | 619 | 620 | sum: (25,9,6,8)=425 (ours) + (20,9,6,7)=194 by rené cadière, Repository id 232597 | no | `22c24f3bbe51ef3579e8323964da2f45fbaeb81e3aca606905d30be0816ab6cd` |
+| (46,9,6,14) | 719 | 727 | sum: (25,9,6,8)=425 (ours) + (21,9,6,7)=294 by rené cadière, Repository id 232599 | no | `89437b990cb720ed9c810b390a884fb027c6a2c576857b8beddec6bb569147f3` |
+| (47,9,6,14) | 828 | 836 | sum: (25,9,6,8)=425 (ours) + (22,9,6,7)=403 by rené cadière, Repository id 232601 | no | `cf1022aa8fb290e20521f90b67da0d0e9856db8dd14da14f2bfc539e52854176` |
+| (50,11,5,10) | 266 | 267 | sum: (27,11,5,6)=135 (ours) + (23,11,5,5)=131 by Jan de Heer and Steve Muir (listed as Known design), Repository id 150442 | no | `fb50af4220f7418a31fb39fb7a7e20eae32e7c1bd647e79d13be2e288b56ccad` |
+| (50,11,8,19) | 2,025 | 2,039 | sum: (28,11,8,11)=1120 (ours) + (22,11,8,9)=905 by SG, Repository id 234586 | no | `44c651e04d319b9dbc52ba5bfaec1b38436a6bd9eb40bd542a9b1978c503e36c` |
+| (51,9,6,14) | 1,184 | 1,192 | sum: (26,9,6,7)=759 by Barnabas Toth (listed as Known design), Repository id 39161 + (25,9,6,8)=425 (ours) | no | `6a8ce7e1c5a9608a17d92ac7c596183bb4694e1dc04242a17be141ca1183e587` |
+| (52,11,8,20) | 1,763 | 1,777 | sum: (28,11,8,11)=1120 (ours) + (24,11,8,10)=643 by Terenzio Lazzarotto, Repository id 54376 | no | `4a57a9e126338a2a5270275f2262931da651e8b7072e6b0b0a9978c6a34bd22a` |
+| (53,11,8,20) | 2,145 | 2,159 | sum: (28,11,8,11)=1120 (ours) + (25,11,8,10)=1025 (ours) | yes | `bd5a8c980e5bc94250ea102d7a7e8c2613cdcb0a4dd2a1da3b3f636879f68f46` |
+| (60,11,5,12) | 268 | 269 | sum: (33,11,5,7)=133 by SG and FrancoAtzeni, Repository id 233041 + (27,11,5,6)=135 (ours) | no | `41d8833e974973d03edf6868581a9393c196207072ca3e5c68c22205eff95112` |
+| (65,9,6,20) | 813 | 814 | sum: (25,9,6,8)=425 (ours) + two copies of (20,9,6,7)=194 by rené cadière, Repository id 232597 | no | `6a974158fb98bfa731a4cb29c9eea58bb326513c8c1c2edd989eeda29964c2e5` |
+| (66,9,6,20) | 913 | 914 | sum: (25,9,6,8)=425 (ours) + (21,9,6,7)=294 by rené cadière, Repository id 232599 + (20,9,6,7)=194 by rené cadière, Repository id 232597 | no | `253871fc780e53a2b9eb82d9268d099071b2907ed9287dde9e355c04203376f0` |
+| (67,9,6,20) | 1,013 | 1,021 | sum: (25,9,6,8)=425 (ours) + two copies of (21,9,6,7)=294 by rené cadière, Repository id 232599 | no | `e2c98af473f3632ca1de15bb0ee5646419770f10568d188402f2204413f14cf3` |
+| (71,9,6,20) | 1,378 | 1,379 | sum: (26,9,6,7)=759 by Barnabas Toth (listed as Known design), Repository id 39161 + (25,9,6,8)=425 (ours) + (20,9,6,7)=194 by rené cadière, Repository id 232597 | no | `a2552f1cad0ff02514bbb0dd8d370beb885756ed5ca233b2a4ef48daf5763d78` |
+| (72,9,6,20) | 1,478 | 1,486 | sum: (26,9,6,7)=759 by Barnabas Toth (listed as Known design), Repository id 39161 + (25,9,6,8)=425 (ours) + (21,9,6,7)=294 by rené cadière, Repository id 232599 | no | `a8ca42bf9009876004d4d8bbaa39802abde5d1a96743a5ebce497225c7312ccf` |
+| (73,9,6,20) | 1,587 | 1,595 | sum: (26,9,6,7)=759 by Barnabas Toth (listed as Known design), Repository id 39161 + (25,9,6,8)=425 (ours) + (22,9,6,7)=403 by rené cadière, Repository id 232601 | no | `30be3e4303acf80b30688dc0eb32c3cdbd88af9910cc26f78fad014301f2e2a9` |
+| (73,11,5,14) | 397 | 398 | sum: (27,11,5,6)=135 (ours) + two copies of (23,11,5,5)=131 by Jan de Heer and Steve Muir (listed as Known design), Repository id 150442 | no | `a1b99b19f751afc0ca7bb53fddc65f97af811247566c6e8a3b72cdeae0ea69df` |
+| (73,13,6,12) | 4,086 | 4,088 | sum: (40,13,6,7)=2400 (ours) + (33,13,6,6)=1686 by Sarg, Repository id 245609 | no | `ea7669a1692b9b779b79bb19e139faa69c36de6c9bd493fe2cd8f04a4e9763ce` |
+| (77,9,6,20) | 1,943 | 1,951 | sum: two copies of (26,9,6,7)=759 by Barnabas Toth (listed as Known design), Repository id 39161 + (25,9,6,8)=425 (ours) | no | `5586bf26f70c6b501ea2d70de00483d2e944993d886477b89de127444f0dcbb1` |
+| (83,11,5,16) | 399 | 400 | sum: (33,11,5,7)=133 by SG and FrancoAtzeni, Repository id 233041 + (27,11,5,6)=135 (ours) + (23,11,5,5)=131 by Jan de Heer and Steve Muir (listed as Known design), Repository id 150442 | no | `23b6d646943149cc5b4eb62fff541657fad385da654f4ed1907d0ecd701f628e` |
+| (86,13,6,14) | 4,569 | 4,571 | sum: (46,13,6,8)=2169 by Evandro De Simone, Repository id 69370 + (40,13,6,7)=2400 (ours) | no | `5d382c0ab23e301744aaa368cf600db83bf5641daee2164b5a687da40c812b42` |
+
+**Files.** (53,11,8,20), made only of our own parts, is in `designs/`. The other twenty are given only as SHA-256 fingerprints; each can be rebuilt from the parts named, using the Repository's file with single spaces, no leading zeros, Unix line endings (LF, including after the last block) and its blocks in the downloaded order. Our own part (25,11,8,10) is listed on the Covering Repository; our other parts are in the version 1.27 table above.
+
+**Checks.** Every part of every sum was checked in full, every m-set, so each sum is proved by construction.

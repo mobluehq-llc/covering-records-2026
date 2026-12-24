@@ -31,3 +31,5 @@ The four sums whose parts are all ours are in `designs/`. The other 21 include a
 | (61,12,7,18) | 930 | 931 | (32,12,7,10)=437 by Evandro De Simone and RenzoDB, Repository id 216443 + (29,12,7,9)=493 (ours) | no | `ff5369572b0543a19e1107c9a1d407babcc833327ebedfd8dfec2f1427aa8348` |
 | (62,12,7,18) | 1,052 | 1,056 | (33,12,7,10)=559 by Evandro De Simone, Repository id 94760 + (29,12,7,9)=493 (ours) | no | `484fe284d1f04fc9b043014d7915a1a98656d80fc0a68434e1f8c347fe41c8d7` |
 | (63,12,7,18) | 1,198 | 1,202 | (34,12,7,10)=705 by Evandro De Simone, Repository id 94853 + (29,12,7,9)=493 (ours) | no | `5c016848f164ed4ca951d6ae4477bb079852145c2dde1883cc3b7e06620e39e8` |
+
+Smaller sums for (50,11,8,19), (52,11,8,20) and (53,11,8,20) are in `../vktm-new/DESIGNS.md` (version 1.28).
