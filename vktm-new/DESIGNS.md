@@ -1,4 +1,4 @@
-# Three hundred and twenty-one (v,k,t,m) designs (23 and 24 December 2026, UTC)
+# Three hundred and ninety-six (v,k,t,m) designs (23 and 24 December 2026, UTC)
 
 ## Five designs added in version 1.19
 
@@ -16,7 +16,7 @@ Each design here has fewer blocks than the size listed on the Covering Repositor
 
 **(43,15,9,19).** Neither part is new. (18,15,9,9)=24 takes two Steiner triple systems of order 9 on separate sets of 9 points; each block is the 15 points left out by one triple. It is the complement of (18,3,3,9)=24, which the Covering Repository lists as a "Known design"; (18,15,9,9) itself had no entry there when we read it. (25,15,9,11)=60 takes the unions of three parallel lines of the affine plane of order 5; that size is listed on the Covering Repository under Italian Group and Qlatino (id 39529, 2021). We generated both parts from these constructions; no block list was taken from the Repository.
 
-**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 321 designs in this file, and (18,9,5,6), a part used in version 1.22.
+**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 396 designs in this file, and (18,9,5,6), a part used in version 1.22.
 
 **Checks.** (22,12,8,9) and (22,10,9,13) were checked in full, all 497,420 m-sets each. For the three sums, every part was checked in full, so each sum is proved by construction. To check the first two again:
 
@@ -471,3 +471,89 @@ Each has fewer blocks than the size listed on the Covering Repository when read 
 **Checks.** Every design was checked in full, every m-set. To check one again:
 
     ./vktmchk 28 10 7 11 308 "designs/28,10,07,11=308.txt"
+
+## Seventy-five designs added in version 1.30
+
+Each has fewer blocks than the size listed on the Covering Repository when read on 24 December 2026 (UTC). We did not check for smaller designs published elsewhere. All are standard sums of the parts named, on separate points in the order written, and each uses one of the designs added in version 1.29. Five of them, (58,11,5,13), (59,14,6,13), (61,14,6,14), (82,11,5,18) and (82,14,6,18), replace larger sums given earlier in this file (158, 283, 216, 214 and 300 blocks).
+
+| (v,k,t,m) | Blocks | Listed 24 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (44,8,5,13) | 206 | 210 | sum: (26,8,5,8)=130 (ours) + (18,8,5,6)=76 by rené cadière, Repository id 218425 | no | `3d91b3a1434bce67afdaedf1521fb28f6e927ab6971b0467cf4c2e8aa0724ede` |
+| (45,8,5,13) | 229 | 241 | sum: (26,8,5,8)=130 (ours) + (19,8,5,6)=99 by RenzoDB, Repository id 245188 | no | `c9e928a9a4dc7b0d1b780753d6ee890dc758073e5f9781eadbb0d1d0a53fe001` |
+| (46,8,5,13) | 265 | 276 | sum: (26,8,5,8)=130 (ours) + (20,8,5,6)=135 by rené cadière, Repository id 223025 | no | `30c0f79119318d9381fd54d13c61548812945ba24720884836f803eaa0189cb0` |
+| (47,8,5,13) | 308 | 310 | sum: (26,8,5,8)=130 (ours) + (21,8,5,6)=178 by rené cadière, Repository id 244096 | no | `6c84cc1e6049fde2ff15835c5428b1be7885a2ae4b966f996b9730c4764149ac` |
+| (47,8,5,14) | 207 | 209 | sum: (26,8,5,8)=130 (ours) + (21,8,5,7)=77 by RenzoDB, Repository id 237662 | no | `ea08826d2633fae8b35e2a1d4edde3832bd00fcc546c00a034a95597c6aec893` |
+| (48,8,5,14) | 235 | 239 | sum: (26,8,5,8)=130 (ours) + (22,8,5,7)=105 (ours) | yes | `d7c509ca88243985a2fc2b5f49192eb574193d2ac4db9a6f469ead7286deca84` |
+| (49,8,5,14) | 268 | 269 | sum: (26,8,5,8)=130 (ours) + (23,8,5,7)=138 by RenzoDB, Repository id 235303 | no | `a4acb9365851895138603db9b6b6c19b51bfae0b76ab5348b98f9c6cfa914f97` |
+| (50,8,5,14) | 302 | 303 | sum: (26,8,5,8)=130 (ours) + (24,8,5,7)=172 by RenzoDB, Repository id 234854 | no | `1a6a1f33a672b00dcdd72b9c27c57fe8ad5573ca558f2fe3bd3f7497b67dadfc` |
+| (63,8,5,18) | 305 | 309 | sum: (26,8,5,8)=130 (ours) + (19,8,5,6)=99 by RenzoDB, Repository id 245188 + (18,8,5,6)=76 by rené cadière, Repository id 218425 | no | `dd732ebc76d00542d0db0e5ad2b869d8003fb558b02a56ee7017a95a0804852f` |
+| (64,8,5,18) | 328 | 340 | sum: (26,8,5,8)=130 (ours) + two copies of (19,8,5,6)=99 by RenzoDB, Repository id 245188 | no | `530d0fe00b63e326924ef5554ee83b94409e539a7c50b23edbd686526cb4cd61` |
+| (65,8,5,18) | 364 | 375 | sum: (26,8,5,8)=130 (ours) + (20,8,5,6)=135 by rené cadière, Repository id 223025 + (19,8,5,6)=99 by RenzoDB, Repository id 245188 | no | `23d2c1a51fff33ebd38ad64581537e6f7c8f42080d1ede9ecf5ee930d93ccaca` |
+| (66,8,5,18) | 400 | 409 | sum: (26,8,5,8)=130 (ours) + two copies of (20,8,5,6)=135 by rené cadière, Repository id 223025 | no | `380bfebbaf066ae7af65dffd2b7e6660c6ece333709b3084a466a92361bd157d` |
+| (66,8,5,19) | 306 | 308 | sum: (26,8,5,8)=130 (ours) + (21,8,5,7)=77 by RenzoDB, Repository id 237662 + (19,8,5,6)=99 by RenzoDB, Repository id 245188 | no | `c7529186ec9d021e3bda870b5b2b0b048a9d4053b592658d9093230a3ff67dbe` |
+| (67,8,5,19) | 334 | 338 | sum: (26,8,5,8)=130 (ours) + (22,8,5,7)=105 (ours) + (19,8,5,6)=99 by RenzoDB, Repository id 245188 | no | `5d6bd5304e564b894996f54a5ca36174250e334ab40b78e7586c2a3462cc9ed8` |
+| (68,8,5,19) | 367 | 368 | sum: (26,8,5,8)=130 (ours) + (23,8,5,7)=138 by RenzoDB, Repository id 235303 + (19,8,5,6)=99 by RenzoDB, Repository id 245188 | no | `9548d989b9663e50306c2778dc3cd651e40334dea3c2d11ff4cbdc23d4fbfd54` |
+| (69,8,5,19) | 401 | 402 | sum: (26,8,5,8)=130 (ours) + (24,8,5,7)=172 by RenzoDB, Repository id 234854 + (19,8,5,6)=99 by RenzoDB, Repository id 245188 | no | `02faf6750aba9f420e4c6ccf4a75f4b1bd63b954777b78126ef022964ad0dcd1` |
+| (53,9,6,14) | 1,515 | 1,518 | sum: (27,9,6,8)=756 (ours) + (26,9,6,7)=759 by Barnabas Toth (listed as Known design), Repository id 39161 | no | `fb28bf2b3ac8392c9edadb838558c661a7d1176b5bb0faba2158076dd28dd038` |
+| (79,9,6,20) | 2,274 | 2,277 | sum: (27,9,6,8)=756 (ours) + two copies of (26,9,6,7)=759 by Barnabas Toth (listed as Known design), Repository id 39161 | no | `9da91b202f0ab7510438eadca5625b1e93172cd299d03541fe297d1b55c9eb12` |
+| (51,10,5,14) | 94 | 95 | sum: (31,10,5,9)=60 (ours) + (20,10,5,6)=34 by Nino Aspesi (listed as Known design), Repository id 19407 | no | `78e62e5ef231dcab33339fbb1ce13953b8612d2ef7dfc185c42fdaee19d4f395` |
+| (62,10,5,14) | 257 | 258 | sum: (32,10,5,8)=124 (ours) + (30,10,5,7)=133 by RosarioMarino, Repository id 28426 | no | `8ef905c40e0f59ddb4a680ad626a0b4e2e9b47a5e81c4bc25c3cb1445e86029c` |
+| (46,10,7,20) | 142 | 145 | sum: (26,10,7,12)=75 (ours) + (20,10,7,9)=67 by RosarioMarino, Repository id 35286 | no | `46a043bf0cbe0162aed81146772829404672072c00c1a2f2921c5e5c72ec84f5` |
+| (48,10,7,18) | 556 | 558 | sum: (28,10,7,11)=308 (ours) + (20,10,7,8)=248 by rené cadière, Repository id 232841 | no | `96ea7fb97215d6e672e52e0c18287c6e51fc6ddcb9d4b0c9a2530d47fd5119b0` |
+| (50,10,7,19) | 490 | 505 | sum: (28,10,7,11)=308 (ours) + (22,10,7,9)=182 by Weber Azevedo, Repository id 46355 | no | `c2322560eb8071ce7a017c45ee0fd53a1b3b28ca9fc2d4262483f0fb43bdbcfc` |
+| (51,10,7,19) | 594 | 609 | sum: (28,10,7,11)=308 (ours) + (23,10,7,9)=286 by Weber Azevedo, Repository id 46363 | no | `54239074f103eddae6dbddc0b0d0da261ca5f4f50a681544fe5d6afc19b76b42` |
+| (47,11,5,10) | 182 | 184 | sum: (26,11,5,6)=104 (ours) + (21,11,5,5)=78 by Rosario Marino (listed as Known design), Repository id 150430 | no | `b4a2bfb8a6ad10d15bea45b5b6f1795cde64b3b6403a7a4e23b97d90ad82e683` |
+| (49,11,5,10) | 235 | 238 | sum: (26,11,5,6)=104 (ours) + (23,11,5,5)=131 by Jan de Heer and Steve Muir (listed as Known design), Repository id 150442 | no | `582531609772b50b6f2d59c9fb1f1bc875dbf25246b57f4b108f26e6a1541d75` |
+| (52,11,5,10) | 334 | 335 | sum: (29,11,5,6)=203 (ours) + (23,11,5,5)=131 by Jan de Heer and Steve Muir (listed as Known design), Repository id 150442 | no | `b318b4d7ab80c80deaef28edbb3de516dd027d875e167f505d72492c735aef1a` |
+| (54,11,5,10) | 423 | 424 | sum: (29,11,5,6)=203 (ours) + (25,11,5,5)=220 by BigMax and Sphgf, Repository id 246567 | no | `8564d33ea9f8ed2f1c05874f936bd053253a306148944e18ffc6a5dac7c0c5b2` |
+| (55,11,5,10) | 469 | 470 | sum: (29,11,5,6)=203 (ours) + (26,11,5,5)=266 by Wynand van Staden, Repository id 228946 | no | `7c8f73636143bc986fa57ea96761a03c32c30a38a07f4f9d3003c95bf3937b93` |
+| (57,11,5,13) | 145 | 147 | sum: (34,11,5,8)=99 (ours) + (23,11,5,6)=46 by FrancoAtzeni, Repository id 61966 | no | `8a6ad6dd92fa5bf4270f72f9dc886f1b141822604800d12a11018ff47866f95a` |
+| (58,11,5,13) | 155 | 158 | sum: (34,11,5,8)=99 (ours) + (24,11,5,6)=56 by FrancoAtzeni, Repository id 62882 | no | `abc0a0c210696b76ef121b6bcb754b190da9a1c8a8da3bdef1dc29c3e039dae4` |
+| (59,11,5,12) | 237 | 240 | sum: (33,11,5,7)=133 by SG and FrancoAtzeni, Repository id 233041 + (26,11,5,6)=104 (ours) | no | `1c879ab8d4b34d85ca1dbb3c06d27feb887816569b809d677235eda35aa7a0e6` |
+| (62,11,5,12) | 336 | 337 | sum: (33,11,5,7)=133 by SG and FrancoAtzeni, Repository id 233041 + (29,11,5,6)=203 (ours) | no | `17c787b000a0819e6fb9e9bdd9a9750b00cc70d50cb1e1caf71aa7f188f19874` |
+| (64,11,5,12) | 419 | 420 | sum: (35,11,5,7)=216 by FrancoAtzeni and Terenzio Lazzarotto, Repository id 212882 + (29,11,5,6)=203 (ours) | no | `765fe62c47b8d24aadeaf4dd5fb5822d6df5053d51fa893d65f45d985b09b59a` |
+| (65,11,5,12) | 462 | 463 | sum: (36,11,5,7)=259 by FrancoAtzeni and Evandro De Simone, Repository id 212039 + (29,11,5,6)=203 (ours) | no | `30cbe659667341ad6093c7e99d5b50eb933fcb0f7074af102de9650735cb9e23` |
+| (68,11,5,14) | 260 | 262 | sum: (26,11,5,6)=104 (ours) + two copies of (21,11,5,5)=78 by Rosario Marino (listed as Known design), Repository id 150430 | no | `e4ca72ad3cbb121f3f9e5d647d3b214f3aaad59a8552eb755da362d9581d86fe` |
+| (75,11,5,14) | 465 | 466 | sum: (29,11,5,6)=203 (ours) + two copies of (23,11,5,5)=131 by Jan de Heer and Steve Muir (listed as Known design), Repository id 150442 | no | `c79a25b223ff7e8ce9ab0abc1515e316fb230c4991249b828f2d4cc3c700ea25` |
+| (77,11,5,14) | 554 | 555 | sum: (29,11,5,6)=203 (ours) + (25,11,5,5)=220 by BigMax and Sphgf, Repository id 246567 + (23,11,5,5)=131 by Jan de Heer and Steve Muir (listed as Known design), Repository id 150442 | no | `6f251156710b8276eefe94359c9074862bc1f1384615b69736d1f05bfbed1922` |
+| (78,11,5,14) | 600 | 601 | sum: (29,11,5,6)=203 (ours) + (26,11,5,5)=266 by Wynand van Staden, Repository id 228946 + (23,11,5,5)=131 by Jan de Heer and Steve Muir (listed as Known design), Repository id 150442 | no | `d1b98674ea6178f7ca6dc605e6ce90f46eb9715896b30e62a0438cd733df5caa` |
+| (79,11,5,14) | 643 | 644 | sum: (29,11,5,6)=203 (ours) + two copies of (25,11,5,5)=220 by BigMax and Sphgf, Repository id 246567 | no | `228ac9080ac03321c576737914d60f00094556b14fff25fa4a393a62b92dab6d` |
+| (80,11,5,14) | 689 | 690 | sum: (29,11,5,6)=203 (ours) + (26,11,5,5)=266 by Wynand van Staden, Repository id 228946 + (25,11,5,5)=220 by BigMax and Sphgf, Repository id 246567 | no | `adbc507122d9e3d7f716c7eb14de226cf266d8d8ead57b61b99c89d4ba9d292a` |
+| (80,11,5,16) | 315 | 317 | sum: (33,11,5,7)=133 by SG and FrancoAtzeni, Repository id 233041 + (26,11,5,6)=104 (ours) + (21,11,5,5)=78 by Rosario Marino (listed as Known design), Repository id 150430 | no | `bd0861a5b8c2e0c231937ffbe0609408dadb077036708acdef881759077b28f9` |
+| (81,11,5,18) | 201 | 203 | sum: (34,11,5,8)=99 (ours) + (24,11,5,6)=56 by FrancoAtzeni, Repository id 62882 + (23,11,5,6)=46 by FrancoAtzeni, Repository id 61966 | no | `79e56024c3e5fa9b746a4735936166bd7d67604f8b64eaee46bbd2d30179571a` |
+| (82,11,5,16) | 368 | 371 | sum: (33,11,5,7)=133 by SG and FrancoAtzeni, Repository id 233041 + (26,11,5,6)=104 (ours) + (23,11,5,5)=131 by Jan de Heer and Steve Muir (listed as Known design), Repository id 150442 | no | `3cccb58b05c052a36736451d3d983ad2c14b862a7d7c7a7dbb238de5d0f3efde` |
+| (82,11,5,18) | 211 | 214 | sum: (34,11,5,8)=99 (ours) + two copies of (24,11,5,6)=56 by FrancoAtzeni, Repository id 62882 | no | `279bb04bd77b33a71a74efc5f7e2e980fe75627fae83bf268b2bc7ea98712584` |
+| (85,11,5,16) | 467 | 468 | sum: (33,11,5,7)=133 by SG and FrancoAtzeni, Repository id 233041 + (29,11,5,6)=203 (ours) + (23,11,5,5)=131 by Jan de Heer and Steve Muir (listed as Known design), Repository id 150442 | no | `bef9e2305b2475ff756fcf7f2088f7896e3de9aca87395d29ae29dc24c777168` |
+| (87,11,5,16) | 550 | 551 | sum: (35,11,5,7)=216 by FrancoAtzeni and Terenzio Lazzarotto, Repository id 212882 + (29,11,5,6)=203 (ours) + (23,11,5,5)=131 by Jan de Heer and Steve Muir (listed as Known design), Repository id 150442 | no | `8ceef58b7631ef356e4fd0325da39e916d9f953eddf6facd93fc351a8988ec39` |
+| (88,11,5,16) | 593 | 594 | sum: (36,11,5,7)=259 by FrancoAtzeni and Evandro De Simone, Repository id 212039 + (29,11,5,6)=203 (ours) + (23,11,5,5)=131 by Jan de Heer and Steve Muir (listed as Known design), Repository id 150442 | no | `40a4c4a2fb7093c417888479da67e3fc3449b6152913c6f7ad84240ef2fc7bec` |
+| (89,11,5,16) | 639 | 640 | sum: (35,11,5,7)=216 by FrancoAtzeni and Terenzio Lazzarotto, Repository id 212882 + (29,11,5,6)=203 (ours) + (25,11,5,5)=220 by BigMax and Sphgf, Repository id 246567 | no | `8cd715b8a2841af226790a7fab14aa25d84b2486909e45fe2b38422fcd9fd531` |
+| (90,11,5,16) | 682 | 683 | sum: (36,11,5,7)=259 by FrancoAtzeni and Evandro De Simone, Repository id 212039 + (29,11,5,6)=203 (ours) + (25,11,5,5)=220 by BigMax and Sphgf, Repository id 246567 | no | `ca774c17dc1debc0626c973380123a6acc2cd1c225b32a07e468084acfc23769` |
+| (45,11,6,13) | 227 | 232 | sum: (26,11,6,8)=125 (ours) + (19,11,6,6)=102 by Rade Belic (listed as Known design), Repository id 173808 | no | `31067c4c804deee13c0d7247b05dcb0d7adc157d925619824c9ba9ae9df8cc9e` |
+| (51,11,6,12) | 1,022 | 1,027 | sum: (28,11,6,7)=616 (ours) + (23,11,6,6)=406 by Wynand van Staden, Repository id 224779 | no | `6d73d5582649e311476a13e2d196aacb9bbb732ea1d08917e55e387c11886a18` |
+| (51,11,6,15) | 214 | 216 | sum: (26,11,6,8)=125 (ours) + (25,11,6,8)=89 by FrancoAtzeni, Repository id 211791 | no | `0eb9307cbab720fca8f6259096c2e033a585ffac3c9ddff1f06a406729e25a62` |
+| (58,11,6,13) | 1,422 | 1,438 | sum: (30,11,6,7)=806 by RenzoDB and Terenzio Lazzarotto, Repository id 218958 + (28,11,6,7)=616 (ours) | no | `b5c66284c5c24371e6f6dd7c84cbd0c6fe90c050dfa07656b83a7a9af13a9551` |
+| (70,11,6,20) | 316 | 318 | sum: (26,11,6,8)=125 (ours) + (25,11,6,8)=89 by FrancoAtzeni, Repository id 211791 + (19,11,6,6)=102 by Rade Belic (listed as Known design), Repository id 173808 | no | `097a4d9f52941d7922865edffbc077cb4c311bf0da7fa56a283bf13680053690` |
+| (74,11,6,17) | 1,428 | 1,433 | sum: (28,11,6,7)=616 (ours) + two copies of (23,11,6,6)=406 by Wynand van Staden, Repository id 224779 | no | `d1b05742b71747277df0ffbe4c2db4229c88f9dfddc330321b39849d67892a29` |
+| (81,11,6,18) | 1,828 | 1,833 | sum: (30,11,6,7)=806 by RenzoDB and Terenzio Lazzarotto, Repository id 218958 + (28,11,6,7)=616 (ours) + (23,11,6,6)=406 by Wynand van Staden, Repository id 224779 | no | `ea99f8e90cb9822f5da9fd93ff264b8222ed7051990af3cfe12347a4dfc6f608` |
+| (67,12,5,13) | 197 | 198 | sum: (36,12,5,7)=122 by Evandro De Simone, Repository id 100948 + (31,12,5,7)=75 (ours) | no | `eb384620fc72e2c712603eb5f33028ba96654457afa1e85d5f2ad159d6332622` |
+| (71,12,5,15) | 145 | 146 | sum: (40,12,5,9)=70 by FrancoAtzeni and René Cadière, Repository id 219578 + (31,12,5,7)=75 (ours) | no | `0dcbc75cf68c5192c91b8690cc7caa77e63a7cb1d0d6b3083b5ebce3283f2635` |
+| (52,13,6,12) | 359 | 362 | sum: (28,13,6,7)=189 (ours) + (24,13,6,6)=170 by Giovanni Acerbi (listed as Known design), Repository id 175291 | no | `67d29ccd0ac47799e52e2331f865a479a949757cc82a88a7ea65b8f79d8b0ee5` |
+| (67,13,6,15) | 492 | 495 | sum: (39,13,6,9)=303 by Giovanni Acerbi, Repository id 215677 + (28,13,6,7)=189 (ours) | no | `30d9262f1849f2a91122a92ec4ad3b06aac575302ea9bb4eb0ba836fd026a34c` |
+| (73,13,6,17) | 372 | 375 | sum: (45,13,6,11)=183 by FrancoAtzeni, Repository id 228243 + (28,13,6,7)=189 (ours) | no | `05eb0407c6a844afd94d0543dd70c7bca40dcebb9e1795a4404855308d4aa449` |
+| (53,13,7,14) | 1,270 | 1,297 | sum: (29,13,7,8)=783 (ours) + (24,13,7,7)=487 by Tianyi Z., Repository id 238001 | no | `04f04c9ba176cd23596f38386a9f58a44b33b4e6ec49d3d99f1473a16cc6c90b` |
+| (54,13,7,14) | 1,492 | 1,516 | sum: (29,13,7,8)=783 (ours) + (25,13,7,7)=709 by Jan de Heer and Steve Muir (listed as Known design), Repository id 194354 | no | `6e9312947278036fac51c8c2bc3c62da4c76a6351a365418df2092c500840fbf` |
+| (58,14,6,13) | 247 | 255 | sum: (32,14,6,8)=96 (ours) + (26,14,6,6)=151 by Jan de Heer and Steve Muir (listed as Known design), Repository id 175946 | no | `493e41b0da66dc8e1d3fefa639edf13a1384d8b837ad40f1fede67fa82be074f` |
+| (59,14,6,13) | 279 | 283 | sum: (33,14,6,8)=128 (ours) + (26,14,6,6)=151 by Jan de Heer and Steve Muir (listed as Known design), Repository id 175946 | no | `a2ac464656b1181618f1e15f04ba9daa4b2fc39bbb8f3bee22e24317dcb28fd8` |
+| (59,14,6,14) | 164 | 167 | sum: (32,14,6,8)=96 (ours) + (27,14,6,7)=68 by FrancoAtzeni, Repository id 63312 | no | `8edc0866529805903e85d8f30ca2db53c0e893b5c66ceb87eda58e3c40590207` |
+| (60,14,6,14) | 180 | 188 | sum: (32,14,6,8)=96 (ours) + (28,14,6,7)=84 by FrancoAtzeni, Repository id 63314 | no | `7443461f5b321e30cbb0728ec818ff9ed8c135b03f02be6f35aa181d9a926218` |
+| (61,14,6,14) | 212 | 216 | sum: (33,14,6,8)=128 (ours) + (28,14,6,7)=84 by FrancoAtzeni, Repository id 63314 | no | `69ef3c079aad614e1f6881bd50fd736916a0b3ec11cf4fcd135cab9aebc8a591` |
+| (81,14,6,18) | 264 | 272 | sum: (49,14,6,11)=168 by FrancoAtzeni, Repository id 228248 + (32,14,6,8)=96 (ours) | no | `cb3b090d7cdbc77ba8f5eeb95cbaae3798cce0aed433fa877e6cab3c975d2b7d` |
+| (82,14,6,18) | 296 | 300 | sum: (49,14,6,11)=168 by FrancoAtzeni, Repository id 228248 + (33,14,6,8)=128 (ours) | no | `b9df306c0d9def26e0431c0993be75f70be51b5f712d52490c7d5800b5eec578` |
+| (88,14,6,20) | 264 | 270 | sum: (32,14,6,8)=96 (ours) + two copies of (28,14,6,7)=84 by FrancoAtzeni, Repository id 63314 | no | `4d6c7bf50df2fd659ea3db7987ae344bac042cef3c94710e670d5c2f7e02776e` |
+| (61,15,6,13) | 217 | 219 | sum: (34,15,6,8)=99 (ours) + (27,15,6,6)=118 by Tianyi Z., Repository id 238004 | no | `4547dacf8cf4f1bf148d62725cff1d72ef07af9b6de7211cf5f73b96b7b685e5` |
+| (64,15,6,14) | 182 | 184 | sum: (34,15,6,8)=99 (ours) + (30,15,6,7)=83 by FrancoAtzeni, Repository id 63317 | no | `4391c877ceed95c1a1e3fd737c070d943b3eab058968c6d5a4e356f64ad98fe2` |
+| (72,15,6,16) | 190 | 192 | sum: (38,15,6,9)=91 by Terenzio Lazzarotto, Repository id 66998 + (34,15,6,8)=99 (ours) | no | `23d0036c15ccd8dbad14733ea6346fe70acfdf8339ff5f637c1e1d51b4e7d503` |
+
+**Files.** (48,8,5,14), made only of our own parts, is in `designs/`. The other 74 are given only as SHA-256 fingerprints; each can be rebuilt from the parts named, using the Repository's file with single spaces, no leading zeros, Unix line endings (LF, including after the last block) and its blocks in the downloaded order. Our own part (22,8,5,7) is listed on the Covering Repository, and is also blocks 131 to 235 of `designs/48,08,05,14=235.txt` with 26 subtracted from each point; our other parts are in the version 1.29 table above.
+
+**Checks.** Every part of every sum was checked in full, every m-set, so each sum is proved by construction.
