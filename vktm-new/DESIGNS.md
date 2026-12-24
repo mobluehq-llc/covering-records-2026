@@ -1,4 +1,4 @@
-# Two hundred and fifty-seven (v,k,t,m) designs (23 and 24 December 2026, UTC)
+# Two hundred and seventy-one (v,k,t,m) designs (23 and 24 December 2026, UTC)
 
 ## Five designs added in version 1.19
 
@@ -16,7 +16,7 @@ Each design here has fewer blocks than the size listed on the Covering Repositor
 
 **(43,15,9,19).** Neither part is new. (18,15,9,9)=24 takes two Steiner triple systems of order 9 on separate sets of 9 points; each block is the 15 points left out by one triple. It is the complement of (18,3,3,9)=24, which the Covering Repository lists as a "Known design"; (18,15,9,9) itself had no entry there when we read it. (25,15,9,11)=60 takes the unions of three parallel lines of the affine plane of order 5; that size is listed on the Covering Repository under Italian Group and Qlatino (id 39529, 2021). We generated both parts from these constructions; no block list was taken from the Repository.
 
-**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 257 designs in this file, and (18,9,5,6), a part used in version 1.22.
+**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 271 designs in this file, and (18,9,5,6), a part used in version 1.22.
 
 **Checks.** (22,12,8,9) and (22,10,9,13) were checked in full, all 497,420 m-sets each. For the three sums, every part was checked in full, so each sum is proved by construction. To check the first two again:
 
@@ -370,3 +370,30 @@ Each has fewer blocks than the size listed on the Covering Repository when read 
 **Checks.** The six designs were checked in full, every m-set. Every part of every sum was also checked in full, so each sum is proved by construction. To check one again:
 
     ./vktmchk 31 12 5 6 186 "designs/31,12,05,06=186.txt"
+
+## Fourteen designs added in version 1.27
+
+Each has fewer blocks than the size listed on the Covering Repository when read on 24 December 2026 (UTC). We did not check for smaller designs published elsewhere. Six were found with search software MOBLUEHQ developed for AL, its automated research system; one of these, (28,11,8,11), replaces a design of ours that was the listed size when read. (27,12,11,18) is the complement of our (27,15,8,9) from version 1.26, and also replaces a listed design of ours. The other seven are standard sums of the parts named, on separate points in the order written. Four of them, (87,13,5,12), (88,13,5,12), (89,13,5,12) and (90,13,5,12), replace larger sums given earlier in this file (1,073, 1,153, 1,228 and 1,302 blocks).
+
+| (v,k,t,m) | Blocks | Listed 24 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (24,8,7,12) | 360 | 363 | computer search | yes | `4dbd6faa006aaff6b3061819f4a20480cbabff3d6dc54115bf9e8b3babd3215a` |
+| (25,9,6,8) | 425 | 433 | computer search | yes | `81578c1c1ee3fb39875cfcc7659bfea96aa90fab22ea8440b7c4ad987b34e36a` |
+| (27,11,5,6) | 135 | 136 | computer search | yes | `776b487bc0e3aa1324f1ea3662b987087cb9c9985f330cd912d66c5932ae8fe5` |
+| (27,12,11,18) | 297 | 312 | complement of (27,15,8,9)=297 (ours, version 1.26): each block is replaced by the 12 points it leaves out | yes | `b899164a906c59f4a0d4d4381733703eafce3ed3522e45c16eeae3e1f5111bbe` |
+| (28,11,8,11) | 1,120 | 1,134 | computer search | yes | `63e129b34f080ef3f215bbad7d8ea4597d35d269177b1ec99a35c047579d64ae` |
+| (40,13,5,6) | 520 | 552 | computer search | yes | `69704a717c64c9d2c39ca3b9c232b606e8eacdbb8f78e52b2e30337d31c53eac` |
+| (40,13,6,7) | 2,400 | 2,402 | computer search | yes | `a847e1106520faeca8f9704e9092ccbc38751494045f20b839bdb016cc57cb57` |
+| (73,13,5,10) | 906 | 916 | sum: (40,13,5,6)=520 (ours) + (33,13,5,5)=386 by Tianyi Z., Repository id 238021 | no | `33a6f6dba7978aaf3458de035f1c3134d9caf36f275dd81d8a4ef6d6bdac7ede` |
+| (74,13,5,10) | 968 | 1,000 | sum: (40,13,5,6)=520 (ours) + (34,13,5,5)=448 by Tianyi Z., Repository id 238028 | no | `1a96b320e48e6950c5d5dd74766ee79094414032447a8b1664e04ff21bbc29d1` |
+| (86,13,5,12) | 978 | 981 | sum: (46,13,5,7)=458 by Terenzio Lazzarotto, Repository id 237308 + (40,13,5,6)=520 (ours) | no | `a6267b6977cae20699e5e4e1bce47be50536ff0da00dfdb38e251403b694c1f0` |
+| (87,13,5,12) | 1,058 | 1,081 | sum: (47,13,5,7)=538 by Terenzio Lazzarotto, Repository id 67645 + (40,13,5,6)=520 (ours) | no | `20a6a843574e3a17dfb8032c319210ad4033e05d6aa6dda66a193b2790cbb718` |
+| (88,13,5,12) | 1,133 | 1,155 | sum: (48,13,5,7)=613 by Evandro De Simone, Repository id 101024 + (40,13,5,6)=520 (ours) | no | `71787ef40e58d2cf3bf03bedf2283a814867cb389dfc0f2372d8a4fa9cdd5be9` |
+| (89,13,5,12) | 1,207 | 1,239 | sum: (49,13,5,7)=687 by Terenzio Lazzarotto, Repository id 67907 + (40,13,5,6)=520 (ours) | no | `e0bf0106faa25dab7bc9a07cdaf80857f3d7e36482287a85f2c7deb6f8d8bdc6` |
+| (90,13,5,12) | 1,300 | 1,316 | sum: (50,13,5,7)=780 by Evandro De Simone, Repository id 101025 + (40,13,5,6)=520 (ours) | no | `09f7aeef98f7600f544c73653f9edd8509e7385349cdac9b13a10d233f3424ea` |
+
+**Files.** The six designs found by search and the complement are in `designs/`. The seven sums are given only as SHA-256 fingerprints; each can be rebuilt from the parts named, using the Repository's file with single spaces, no leading zeros, Unix line endings (LF, including after the last block) and its blocks in the downloaded order. Our own part (40,13,5,6) is in the table above. The complement's blocks are not in the same order as the blocks of (27,15,8,9).
+
+**Checks.** The six designs and the complement were checked in full, every m-set. Every part of every sum was also checked in full, so each sum is proved by construction. To check one again:
+
+    ./vktmchk 27 11 5 6 135 "designs/27,11,05,06=135.txt"
