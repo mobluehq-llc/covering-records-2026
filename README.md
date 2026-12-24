@@ -129,6 +129,10 @@ Version 1.27 adds 14 more (v,k,t,m) designs to `vktm-new/DESIGNS.md`, each with 
 
 Version 1.28 adds 21 more (v,k,t,m) designs to `vktm-new/DESIGNS.md`, each with fewer blocks than the Covering Repository listed when read on 24 December 2026 (UTC). For example, (52,11,8,20) has 1,763 blocks against 1,777 listed. All are standard sums that use a design from version 1.27. The one made only of our own parts, (53,11,8,20), is included in full, and twenty are given as SHA-256 fingerprints with their parts and authors named.
 
+## Twenty-nine more (v,k,t,m) designs (24 December 2026, UTC)
+
+Version 1.29 adds 29 more (v,k,t,m) designs to `vktm-new/DESIGNS.md`, each with fewer blocks than the Covering Repository listed when read on 24 December 2026 (UTC). For example, (28,10,7,11) has 308 blocks against 323 listed. Twenty-seven were found with search software MOBLUEHQ developed for AL, its automated research system; AL made the other two from larger designs of ours. All block lists are included.
+
 ## Author and licence
 
 Adam Faust, MOBLUEHQ, Inc., an independent researcher without formal training in combinatorics. Corrections are welcome.
