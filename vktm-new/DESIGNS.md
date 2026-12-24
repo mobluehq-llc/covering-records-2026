@@ -1,4 +1,4 @@
-# Four hundred and twenty-five (v,k,t,m) designs (23 and 24 December 2026, UTC)
+# Four hundred and thirty-three (v,k,t,m) designs (23 and 24 December 2026, UTC)
 
 ## Five designs added in version 1.19
 
@@ -16,7 +16,7 @@ Each design here has fewer blocks than the size listed on the Covering Repositor
 
 **(43,15,9,19).** Neither part is new. (18,15,9,9)=24 takes two Steiner triple systems of order 9 on separate sets of 9 points; each block is the 15 points left out by one triple. It is the complement of (18,3,3,9)=24, which the Covering Repository lists as a "Known design"; (18,15,9,9) itself had no entry there when we read it. (25,15,9,11)=60 takes the unions of three parallel lines of the affine plane of order 5; that size is listed on the Covering Repository under Italian Group and Qlatino (id 39529, 2021). We generated both parts from these constructions; no block list was taken from the Repository.
 
-**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 425 designs in this file, and (18,9,5,6), a part used in version 1.22.
+**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 433 designs in this file, and (18,9,5,6), a part used in version 1.22.
 
 **Checks.** (22,12,8,9) and (22,10,9,13) were checked in full, all 497,420 m-sets each. For the three sums, every part was checked in full, so each sum is proved by construction. To check the first two again:
 
@@ -625,3 +625,24 @@ This design started from the listed 228-block design by Tianyi Z. MOBLUEHQ impro
 **File.** Only the SHA-256 fingerprint is given, because many of the blocks are Tianyi Z.'s.
 
 **Check.** The design was checked in full, every 6-set.
+
+## Eight designs added in version 1.34
+
+Each has fewer blocks than the size listed on the Covering Repository when read on 24 December 2026 (UTC). We did not check for smaller designs published elsewhere. The first four were found with search software MOBLUEHQ developed for AL, its automated research system. The other four are their complements: each block is replaced by the points it leaves out. A design and its complement answer the same covering problem in two forms, so these are four problems, not eight. For all but (26,14,9,11) and (26,12,10,15), the listed design was our own earlier one; those two were listed under FrancoAtzeni.
+
+| (v,k,t,m) | Blocks | Listed 24 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (27,12,8,13) | 52 | 54 | computer search | yes | `c17ada3b8124d6e4e139c7892caafc506486047bcabb5f4997d25f171c5d0bd6` |
+| (26,15,12,15) | 520 | 546 | computer search | yes | `2bb61694f1400499020e0cf763c126724e2fe0a06f4d51d58a749c32a972dd2d` |
+| (26,14,9,11) | 286 | 296 | computer search | yes | `ecf3e5e3ab90de421d8f8e947753d3ead32d8975a4c68b1b8d2a5ed326fe34b6` |
+| (26,15,13,16) | 1,534 | 1,550 | computer search | yes | `8cb22566f15e837ea8ea104cd651e6aa802faa40f3092d0da512947f1b20e789` |
+| (27,15,10,14) | 52 | 54 | complement of (27,12,8,13)=52 (ours, above) | yes | `268ea2606dc12f28dd51adc3cb900034a726249e9ac4f445214be44c76f95b9b` |
+| (26,11,8,11) | 520 | 546 | complement of (26,15,12,15)=520 (ours, above) | yes | `02d4805cd5212fc31381fd1cdff2dcd3f2ed8ea20f616c84b8decefd20af31c0` |
+| (26,12,10,15) | 286 | 296 | complement of (26,14,9,11)=286 (ours, above) | yes | `84bb31ab56d1360f7f9bf983871e2684e1c039760bb090cbcedf511480db4bff` |
+| (26,11,8,10) | 1,534 | 1,550 | complement of (26,15,13,16)=1,534 (ours, above) | yes | `6995a37c0328cefe55633bf2ba9adc336c015aec757b7ce63dfe33fd0aa50d9e` |
+
+**Files.** All eight block lists are in `designs/`. (26,11,8,10) in 1,534 blocks improves on our 1,550-block design from version 1.32, which also remains there.
+
+**Checks.** All eight were checked in full, every m-set. To check one again:
+
+    ./vktmchk 27 12 8 13 52 "designs/27,12,08,13=52.txt"
