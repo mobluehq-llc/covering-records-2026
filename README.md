@@ -145,6 +145,10 @@ Version 1.31 adds 18 more (v,k,t,m) designs to `vktm-new/DESIGNS.md`, each with 
 
 Version 1.32 adds ten more (v,k,t,m) designs to `vktm-new/DESIGNS.md`, each with fewer blocks than the Covering Repository listed when read on 24 December 2026 (UTC). For example, (26,14,7,8) has 156 blocks against 168 listed. All ten are complements of designs of ours listed on the Covering Repository: each block is replaced by the points it leaves out. Their block lists are included.
 
+## One more design (24 December 2026, UTC)
+
+Version 1.33 adds (25,13,6,6), the ordinary covering design C(25,13,6), in 222 blocks to `vktm-new/DESIGNS.md`. The Covering Repository listed 228 when read on 24 December 2026 (UTC). It was improved by MOBLUEHQ from that 228-block design, which is by Tianyi Z. It is given as a SHA-256 fingerprint.
+
 ## Author and licence
 
 Adam Faust, MOBLUEHQ, Inc., an independent researcher without formal training in combinatorics. Corrections are welcome.

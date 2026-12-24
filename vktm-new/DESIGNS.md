@@ -1,4 +1,4 @@
-# Four hundred and twenty-four (v,k,t,m) designs (23 and 24 December 2026, UTC)
+# Four hundred and twenty-five (v,k,t,m) designs (23 and 24 December 2026, UTC)
 
 ## Five designs added in version 1.19
 
@@ -16,7 +16,7 @@ Each design here has fewer blocks than the size listed on the Covering Repositor
 
 **(43,15,9,19).** Neither part is new. (18,15,9,9)=24 takes two Steiner triple systems of order 9 on separate sets of 9 points; each block is the 15 points left out by one triple. It is the complement of (18,3,3,9)=24, which the Covering Repository lists as a "Known design"; (18,15,9,9) itself had no entry there when we read it. (25,15,9,11)=60 takes the unions of three parallel lines of the affine plane of order 5; that size is listed on the Covering Repository under Italian Group and Qlatino (id 39529, 2021). We generated both parts from these constructions; no block list was taken from the Repository.
 
-**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 424 designs in this file, and (18,9,5,6), a part used in version 1.22.
+**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 425 designs in this file, and (18,9,5,6), a part used in version 1.22.
 
 **Checks.** (22,12,8,9) and (22,10,9,13) were checked in full, all 497,420 m-sets each. For the three sums, every part was checked in full, so each sum is proved by construction. To check the first two again:
 
@@ -611,3 +611,17 @@ Each has fewer blocks than the size listed on the Covering Repository when read 
 **Checks.** All ten were checked in full, every m-set. To check one again:
 
     ./vktmchk 25 14 10 14 48 "designs/25,14,10,14=48.txt"
+
+## One design added in version 1.33
+
+(25,13,6,6), the ordinary covering design C(25,13,6), in 222 blocks. The Covering Repository listed 228 when read on 24 December 2026 (UTC). We did not check for smaller designs published elsewhere.
+
+This design started from the listed 228-block design by Tianyi Z. MOBLUEHQ improved it to 222 blocks. 101 of the 222 blocks are unchanged from the 228-block design. Its complement, (25,12,12,19) in 222 blocks, is already listed on the Covering Repository under our name, and has the same origin.
+
+| (v,k,t,m) | Blocks | Listed 24 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (25,13,6,6) | 222 | 228 | improved by MOBLUEHQ from the 228-block design by Tianyi Z. | no | `85272e800abd59d3bb047f15188fb7b8dc38b184c5d0476409ec23d17221f8d8` |
+
+**File.** Only the SHA-256 fingerprint is given, because many of the blocks are Tianyi Z.'s.
+
+**Check.** The design was checked in full, every 6-set.
