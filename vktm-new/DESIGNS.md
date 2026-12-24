@@ -1,4 +1,4 @@
-# Four hundred and fourteen (v,k,t,m) designs (23 and 24 December 2026, UTC)
+# Four hundred and twenty-four (v,k,t,m) designs (23 and 24 December 2026, UTC)
 
 ## Five designs added in version 1.19
 
@@ -16,7 +16,7 @@ Each design here has fewer blocks than the size listed on the Covering Repositor
 
 **(43,15,9,19).** Neither part is new. (18,15,9,9)=24 takes two Steiner triple systems of order 9 on separate sets of 9 points; each block is the 15 points left out by one triple. It is the complement of (18,3,3,9)=24, which the Covering Repository lists as a "Known design"; (18,15,9,9) itself had no entry there when we read it. (25,15,9,11)=60 takes the unions of three parallel lines of the affine plane of order 5; that size is listed on the Covering Repository under Italian Group and Qlatino (id 39529, 2021). We generated both parts from these constructions; no block list was taken from the Repository.
 
-**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 414 designs in this file, and (18,9,5,6), a part used in version 1.22.
+**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 424 designs in this file, and (18,9,5,6), a part used in version 1.22.
 
 **Checks.** (22,12,8,9) and (22,10,9,13) were checked in full, all 497,420 m-sets each. For the three sums, every part was checked in full, so each sum is proved by construction. To check the first two again:
 
@@ -588,3 +588,26 @@ Each has fewer blocks than the size listed on the Covering Repository when read 
 **Checks.** The six designs were checked in full, every m-set. Every part of every sum was also checked in full, so each sum is proved by construction. To check one again:
 
     ./vktmchk 27 8 5 8 162 "designs/27,08,05,08=162.txt"
+
+## Ten complements added in version 1.32
+
+Each has fewer blocks than the size listed on the Covering Repository when read on 24 December 2026 (UTC). We did not check for smaller designs published elsewhere. All ten are complements of designs of ours that are already listed on the Covering Repository: each block is replaced by the points it leaves out. A design and its complement answer the same covering problem in two forms, so these are not new search results. For (25,14,10,14) the listed design, in 50 blocks, was our own earlier upload.
+
+| (v,k,t,m) | Blocks | Listed 24 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (23,13,13,19) | 73 | 74 | complement of our C(23,10,4) in 73 blocks | yes | `7e881bf812d78a33b818a242a16b0b62e73905850493fa385060c21f777e8ba0` |
+| (24,14,14,20) | 86 | 87 | complement of our C(24,10,4) in 86 blocks | yes | `a889dd8a9421f666680df38d4838c66ac1b706f4ffdbddf2e8feb54c17ba5708` |
+| (25,14,10,14) | 48 | 50 | complement of our (25,11,7,11) in 48 blocks | yes | `6126aa3703a44fe67dba9673e8d85db84324431cd775fc4e1d813a5eb6cba56a` |
+| (26,11,8,10) | 1,550 | 1,551 | complement of our (26,15,13,16) in 1,550 blocks | yes | `aacc29bff30e99ca6313cfa87729d82d5b7c70ecda807c26f0fd4d7b23cce70f` |
+| (26,11,10,15) | 1,274 | 1,281 | complement of our (26,15,10,11) in 1,274 blocks | yes | `a165cecd3442d924782dac6de31094bfb130a3413e3a61431ff3d2c76c4a8f36` |
+| (26,14,7,8) | 156 | 168 | complement of our (26,12,11,18) in 156 blocks | yes | `9594bdafe843d24510fe755de10300c511b29c2f71131a9125df3b709bea73ee` |
+| (26,14,9,10) | 1,144 | 1,173 | complement of our (26,12,11,16) in 1,144 blocks | yes | `dbc5cffbc9d515b9f9100171f8b4843d778db9bf0bb196a11bd95febce502d3a` |
+| (26,15,13,18) | 125 | 130 | complement of our (26,11,6,8) in 125 blocks | yes | `4721bcb2e70111cecbe703acec7a4acd01ade26896f1c56c063cce753247e7cc` |
+| (26,15,14,20) | 104 | 107 | complement of our (26,11,5,6) in 104 blocks | yes | `3c76af7d1aa12ec582b07a6bbbd4d0f567e77d76d2ca8f58fea44ecbcb458207` |
+| (28,15,7,8) | 168 | 174 | complement of our (28,13,12,20) in 168 blocks | yes | `4d4123f1c34749858548244f0f95a5b1df2304be61c9fc0008da7ba680459b29` |
+
+**Files.** All ten block lists are in `designs/`. Our (26,15,13,16) is listed on the Covering Repository but is not in this record; the other nine source designs are.
+
+**Checks.** All ten were checked in full, every m-set. To check one again:
+
+    ./vktmchk 25 14 10 14 48 "designs/25,14,10,14=48.txt"
