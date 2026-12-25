@@ -1,6 +1,6 @@
-# New upper bounds for twenty-one covering designs
+# New upper bounds for twenty-two covering designs
 
-A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 to v, such that every t-element set of points lies inside at least one block. C(v,k,t) is the smallest number of blocks that can do this. This record gives twenty-one designs with fewer blocks than the best previously listed.
+A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 to v, such that every t-element set of points lies inside at least one block. C(v,k,t) is the smallest number of blocks that can do this. This record gives twenty-two designs with fewer blocks than the best previously listed.
 
 | Design | Previous best | This record |
 |---|---|---|
@@ -12,6 +12,7 @@ A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 
 | C(36,15,3) | 26 | **25** |
 | C(39,9,2) | 26 | **25** |
 | C(41,7,2) | 43 | **42** |
+| C(45,25,4) | 27 | **26** |
 | C(52,10,2) | 36 | **35** |
 | C(54,10,2) | 38 | **37** |
 | C(56,23,3) | 28 | **27** |
@@ -26,7 +27,7 @@ A (v,k,t) covering design is a list of k-element blocks drawn from the points 1 
 | C(98,15,2) | 53 | **52** |
 | C(99,15,2) | 54 | **53** |
 
-"Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 2 December 2026, for C(23,10,4) and C(24,10,4) on 4 December 2026, for C(56,23,3) and C(70,23,3) on 17 December 2026, for C(58,24,3) on 18 December 2026, for C(33,9,3), C(73,12,2), C(97,15,2), C(98,15,2), C(99,15,2), C(25,8,3) and C(54,10,2) on 19 December 2026, and for C(66,11,2) and C(39,9,2) on 20 December 2026.
+"Previous best" is the size listed on the Covering Repository (coveringrepository.com) on 2 December 2026, for C(23,10,4) and C(24,10,4) on 4 December 2026, for C(56,23,3) and C(70,23,3) on 17 December 2026, for C(58,24,3) on 18 December 2026, for C(33,9,3), C(73,12,2), C(97,15,2), C(98,15,2), C(99,15,2), C(25,8,3) and C(54,10,2) on 19 December 2026, for C(66,11,2) and C(39,9,2) on 20 December 2026, and for C(45,25,4) on 25 December 2026.
 
 Versions 1.11 and 1.12 also listed C(33,10,3) <= 65 as a new bound. That was wrong: Zachary R. Bennett had already published a 65-block C(33,10,3), with a Lean proof, on 9 December 2026 (github.com/curiosityz/math-coverings), although the Covering Repository still listed 66. Our design is therefore not a new bound, and it has been removed.
 
@@ -52,6 +53,7 @@ Each file in `designs/` has one block per line. `verify.c` checks every t-elemen
     ./verify 36 15 3 designs/C_36_15_3_25.txt
     ./verify 39 9 2 designs/C_39_9_2_25.txt
     ./verify 41 7 2 designs/C_41_7_2_42.txt
+    ./verify 45 25 4 designs/C_45_25_4_26.txt
     ./verify 52 10 2 designs/C_52_10_2_35.txt
     ./verify 54 10 2 designs/C_54_10_2_37.txt
     ./verify 58 10 2 designs/C_58_10_2_42.txt
@@ -83,7 +85,7 @@ Status on the Covering Repository, read 23 December 2026 (UTC): eleven of the 28
 
 ## Coverings the Repository built from our designs (22 and 23 December 2026, UTC)
 
-Under its published policy, the Covering Repository builds some (v,k,t,m) coverings itself by combining designs already listed there, and lists them under its system account as "Known design", with the components in its notes. The file `vktm-derived/DERIVED_SUMS.md` lists 110 such entries, read on 22 and 23 December 2026, that use at least one design we submitted; in 23 of them every component is ours. The 42 designs of ours that appear as components are (v,k,t,m) coverings we submitted to the Covering Repository, where they are listed; they are not among the 21 designs or the 28 fingerprinted designs above (though eleven of those 28 have the same parameters and size as Repository entries in the list, and (51,10,9,19) appears there at a smaller size), and their block lists are not part of this record. The table names the components, in the Repository's notation, and marks ours. This is only a record of where our designs appear as components. The constructions and the resulting entries are the Repository's. Under its policy the Repository does not assign co-authorship of these entries to the authors of their components, and we claim none.
+Under its published policy, the Covering Repository builds some (v,k,t,m) coverings itself by combining designs already listed there, and lists them under its system account as "Known design", with the components in its notes. The file `vktm-derived/DERIVED_SUMS.md` lists 110 such entries, read on 22 and 23 December 2026, that use at least one design we submitted; in 23 of them every component is ours. The 42 designs of ours that appear as components are (v,k,t,m) coverings we submitted to the Covering Repository, where they are listed; they are not among the 22 designs or the 28 fingerprinted designs above (though eleven of those 28 have the same parameters and size as Repository entries in the list, and (51,10,9,19) appears there at a smaller size), and their block lists are not part of this record. The table names the components, in the Repository's notation, and marks ours. This is only a record of where our designs appear as components. The constructions and the resulting entries are the Repository's. Under its policy the Repository does not assign co-authorship of these entries to the authors of their components, and we claim none.
 
 ## Sums of (v,k,t,m) designs (23 December 2026, UTC)
 
@@ -156,6 +158,10 @@ Version 1.34 adds eight more (v,k,t,m) designs to `vktm-new/DESIGNS.md`, each wi
 ## Two more designs (24 December 2026, UTC)
 
 Version 1.35 adds (24,14,12,16) and its complement (24,10,6,8), each in 138 blocks, to `vktm-new/DESIGNS.md`. The Covering Repository listed 143 for both when read on 24 December 2026 (UTC). The first was found with search software MOBLUEHQ developed for AL, its automated research system. Both are included in full.
+
+## C(45,25,4) and one more design (25 December 2026, UTC)
+
+Version 1.36 adds C(45,25,4) in 26 blocks to the table at the top. The Covering Repository listed 27 when read on 25 December 2026. It also adds (25,5,5,7) in 5,992 blocks to `vktm-new/DESIGNS.md`. That design is built from designs by Terenzio Lazzarotto and by Bluskov and Jan de Heer, so it is given as a SHA-256 fingerprint.
 
 ## Author and licence
 

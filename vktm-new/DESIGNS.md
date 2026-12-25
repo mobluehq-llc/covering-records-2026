@@ -1,4 +1,4 @@
-# Four hundred and thirty-five (v,k,t,m) designs (23 and 24 December 2026, UTC)
+# Four hundred and thirty-six (v,k,t,m) designs (23 to 25 December 2026, UTC)
 
 ## Five designs added in version 1.19
 
@@ -16,7 +16,7 @@ Each design here has fewer blocks than the size listed on the Covering Repositor
 
 **(43,15,9,19).** Neither part is new. (18,15,9,9)=24 takes two Steiner triple systems of order 9 on separate sets of 9 points; each block is the 15 points left out by one triple. It is the complement of (18,3,3,9)=24, which the Covering Repository lists as a "Known design"; (18,15,9,9) itself had no entry there when we read it. (25,15,9,11)=60 takes the unions of three parallel lines of the affine plane of order 5; that size is listed on the Covering Repository under Italian Group and Qlatino (id 39529, 2021). We generated both parts from these constructions; no block list was taken from the Repository.
 
-**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 435 designs in this file, and (18,9,5,6), a part used in version 1.22.
+**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 436 designs in this file, and (18,9,5,6), a part used in version 1.22.
 
 **Checks.** (22,12,8,9) and (22,10,9,13) were checked in full, all 497,420 m-sets each. For the three sums, every part was checked in full, so each sum is proved by construction. To check the first two again:
 
@@ -661,3 +661,15 @@ Each has 138 blocks; the Covering Repository listed 143, under Terenzio Lazzarot
 **Checks.** Both were checked in full, every m-set. To check one again:
 
     ./vktmchk 24 14 12 16 138 "designs/24,14,12,16=138.txt"
+
+## One design added in version 1.36
+
+(25,5,5,7) has 5,992 blocks. The Covering Repository listed 6,030 when read on 25 December 2026 (UTC); it now lists this design at 5,992. We did not check for smaller designs published elsewhere. It is a point split, a standard construction (see `../vktm-fingerprints/rebuild/REBUILD.md`, construction 1): the blocks of a (24,5,5,7) design, together with the blocks of a (24,4,4,6) design with point 25 added to each. Credit for the two parts belongs to their authors.
+
+| (v,k,t,m) | Blocks | Listed 25 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (25,5,5,7) | 5,992 | 6,030 | point split: (24,5,5,7)=4582 by Terenzio Lazzarotto + (24,4,4,6)=1410 by Bluskov and Jan de Heer | no | `72e2679cecd2beac7bfcbfce6dd8d9c3a5c2ef360479f0146f66ef305a8082a8` |
+
+**Files.** The block list is given only as a SHA-256 fingerprint, because it contains other authors' blocks. The fingerprinted file has one block per line, each block's points in increasing order separated by single spaces, the blocks sorted in increasing order (compared number by number), and a newline after every line.
+
+**Checks.** Both parts and the design itself were checked in full, every m-set.
