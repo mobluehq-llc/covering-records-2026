@@ -167,6 +167,10 @@ Version 1.36 adds C(45,25,4) in 26 blocks to the table at the top. The Covering 
 
 Version 1.37 adds 62 more (v,k,t,m) designs to `vktm-new/DESIGNS.md`, each with fewer blocks than the Covering Repository listed when read on 27 December 2026 (UTC). For example, (46,13,5,6) has 1,209 blocks against 1,230 listed. Thirty-six were found with search software MOBLUEHQ developed for AL, its automated research system, and five are complements of those; all 41 are included in full. The other 21 are standard sums that use one of these new designs: one, made only of our own designs, is included in full, and twenty are given as SHA-256 fingerprints with their parts and authors named.
 
+## One hundred and sixty more (v,k,t,m) designs (27 December 2026, UTC)
+
+Version 1.38 adds 160 more (v,k,t,m) designs to `vktm-new/DESIGNS.md`, each with fewer blocks than the Covering Repository listed on 27 December 2026 (UTC). For example, (44,13,5,6) has 925 blocks against 946 listed. Forty-five were found with search software MOBLUEHQ developed for AL, its automated research system, and ten are complements of those; all 55 are included in full. The other 105 are standard combinations that use at least one design of ours: 97 sums and eight point splits. Nine of the sums, made only of our own designs, are included in full, and 96 combinations are given as SHA-256 fingerprints with their parts and authors named.
+
 ## Author and licence
 
 Adam Faust, MOBLUEHQ, Inc., an independent researcher without formal training in combinatorics. Corrections are welcome.
