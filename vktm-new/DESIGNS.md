@@ -1,4 +1,4 @@
-# Seven hundred and eighty-eight (v,k,t,m) designs (23 to 27 December 2026, UTC)
+# Eight hundred and twenty-nine (v,k,t,m) designs (23 to 27 December 2026, UTC)
 
 ## Five designs added in version 1.19
 
@@ -16,7 +16,7 @@ Each design here has fewer blocks than the size listed on the Covering Repositor
 
 **(43,15,9,19).** Neither part is new. (18,15,9,9)=24 takes two Steiner triple systems of order 9 on separate sets of 9 points; each block is the 15 points left out by one triple. It is the complement of (18,3,3,9)=24, which the Covering Repository lists as a "Known design"; (18,15,9,9) itself had no entry there when we read it. (25,15,9,11)=60 takes the unions of three parallel lines of the affine plane of order 5; that size is listed on the Covering Repository under Italian Group and Qlatino (id 39529, 2021). We generated both parts from these constructions; no block list was taken from the Repository.
 
-**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 788 designs in this file, and (18,9,5,6), a part used in version 1.22.
+**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 829 designs in this file, and (18,9,5,6), a part used in version 1.22.
 
 **Checks.** (22,12,8,9) and (22,10,9,13) were checked in full, all 497,420 m-sets each. For the three sums, every part was checked in full, so each sum is proved by construction. To check the first two again:
 
@@ -1114,3 +1114,55 @@ These are standard sums of the parts named, on separate points in the order writ
 **Files.** The 50 new designs, and the 17 sums made only of our own parts, are in `designs/`. The other 25 sums are given only as SHA-256 fingerprints, because they contain other authors' blocks. They can be rebuilt as described for version 1.38.
 
 **Checks.** The 50 new designs, and every part of every sum, were checked in full, every m-set, so each sum is proved by construction. The part (57,11,5,12) is itself a sum, and was checked through its own parts.
+
+## Forty-one combinations added in version 1.42
+
+These are 39 standard sums, with the parts on separate points in the order written, and 2 point splits. Each has fewer blocks than the size listed on the Covering Repository in its table of 27 December 2026 (UTC). We did not check for smaller designs published elsewhere. Each uses at least one of our designs, directly or through another combination, and credit for the other parts belongs to their authors.
+
+| (v,k,t,m) | Blocks | Listed 27 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (41,7,5,12) | 434 | 436 | sum: (22,7,5,7)=220 (ours) + (19,7,5,6)=214 by rené cadière, Repository id 224092 | no | `85f059f70cad3f007e370dea71e6a6eca0c03c23db6ea84bead587324aad96bb` |
+| (43,7,5,13) | 381 | 383 | sum: (22,7,5,7)=220 (ours) + (21,7,5,7)=161 by rené cadière, Repository id 221239 | no | `9b4a788a248939bcd574465cc3d00a5279fd59794427cdbd99036d6f20186b24` |
+| (43,14,7,8) | 10,929 | 11,070 | point split: (42,13,6,7)=3,075 (ours), each block with the new point added, then (42,14,7,8)=7,854 by Giovanni Acerbi, Repository id 215184 | no | `3ee0dae8d058f96504cfd19e66e22d0da7d6b1709b5d180a8e6de8a6c5939877` |
+| (44,14,7,8) | 14,798 | 15,323 | point split: (43,13,6,7)=3,869 by Evandro De Simone, Repository id 101023, each block with the new point added, then (43,14,7,8)=10,929 (in this table) | no | `7b2b3a0a096410917b700153b66983889e66e262ed751e04fcbcbc11a1695e82` |
+| (45,7,5,13) | 513 | 514 | sum: (22,7,5,7)=220 (ours) + (23,7,5,7)=293 by rené cadière, Repository id 221490 | no | `7f57f803d3f710703534b5f0aeb2385385bdc0550315e2a312320e5ee2b43cdc` |
+| (45,14,8,20) | 35 | 36 | sum: (24,14,8,11)=21 (ours) + (21,14,8,10)=14 by Wenqiao Z., Repository id 255941 | no | `93a59effe9159a6aea54d840491d83d00e81f7ab575fd39072596bf8bd5b3184` |
+| (47,7,5,14) | 454 | 456 | sum: (22,7,5,7)=220 (ours) + (25,7,5,8)=234 by rené cadière, Repository id 231446 | no | `12fbd4f31edf480174c80120edb5c7030e07ad17b7f64fc632a70aac448248a7` |
+| (48,7,5,14) | 520 | 522 | sum: (22,7,5,7)=220 (ours) + (26,7,5,8)=300 by rené cadière, Repository id 231218 | no | `8ad31dbf141a9a4f633498aada54c11920b199876d360990366d3b0b866f2d22` |
+| (49,11,8,18) | 2,887 | 3,046 | sum: (26,11,8,10)=1,375 (ours) + (23,11,8,9)=1,512 by Evandro De Simone and SG, Repository id 235056 | no | `49b10fbd27d4268d837f97a8a0fb8cc449d0efa1356cd3ac6cbbab2b6952d73d` |
+| (50,11,8,18) | 3,680 | 3,729 | sum: (26,11,8,10)=1,375 (ours) + (24,11,8,9)=2,305 by Evandro De Simone, Repository id 99527 | no | `d2fb4dada4220ba7e922b316ac079ba5f79ce6b2582488b41a5eb42e0436582f` |
+| (53,11,8,19) | 3,592 | 3,734 | sum: (26,11,8,10)=1,375 (ours) + (27,11,8,10)=2,217 by Terenzio Lazzarotto, Repository id 41579 | no | `8529521a3b55bdf22189a6820d31cb54530441eb9fcd3a519ffa74252a96826b` |
+| (54,11,8,19) | 4,405 | 4,434 | sum: (26,11,8,10)=1,375 (ours) + (28,11,8,10)=3,030 by Terenzio Lazzarotto, Repository id 41584 | no | `9dcc1cf733f3eed1af0e6e957933b579283bbed50624ddad95483a42db8e365c` |
+| (55,11,8,20) | 2,972 | 2,990 | sum: (26,11,8,10)=1,375 (ours) + (29,11,8,11)=1,597 by Evandro De Simone, Repository id 98950 | no | `9696e37220522523e0a81375d9f86b2303c1591594faa3c2929e8b96551ecd1c` |
+| (55,14,8,18) | 748 | 759 | sum: (29,14,8,10)=336 (ours) + (26,14,8,9)=412 by Terenzio Lazzarotto, Repository id 98886 | no | `f2d09cc2e3f1c7f1692f350618dee87fd121725cfd4e368a03e299254db8d761` |
+| (55,14,9,20) | 2,140 | 2,159 | sum: (26,14,9,10)=1,125 (ours) + (29,14,9,11)=1,015 by Sarg, Repository id 243860 | no | `9d46ab7940a1fbc3035794480851a1e56b9fe76f4450189165ee05a5ea297e1f` |
+| (58,14,8,17) | 2,240 | 2,245 | sum: (28,14,8,9)=891 (ours) + (30,14,8,9)=1,349 by Terenzio Lazzarotto, Repository id 66297 | no | `5f13ddcf75ca0df93468e35c0783b168773becddbd3549e59709c80ab366969b` |
+| (59,11,7,18) | 1,508 | 1,517 | sum: (27,11,7,9)=585 (ours) + (32,11,7,10)=923 by RenzoDB, Repository id 215626 | no | `19e73d69629ee89bc67fd094b99543e938085af224995e239f6177f91c5984ee` |
+| (59,14,8,19) | 843 | 855 | sum: (29,14,8,10)=336 (ours) + (30,14,8,10)=507 by RenzoDB, Repository id 256651 | no | `4a38558938539e5434ed3fc43769f62e6d865e562ca70af5d69a4f817525de9c` |
+| (59,14,8,20) | 513 | 523 | sum: (29,14,8,10)=336 (ours) + (30,14,8,11)=177 by Terenzio Lazzarotto, Repository id 66242 | no | `8dcfba7763869981f511efa96690112308e3317c5ac25942263255cd9a8fd660` |
+| (60,7,5,17) | 648 | 650 | sum: (22,7,5,7)=220 (ours) + (38,7,5,11)=428 by rené cadière (a sum, listed as Known design), Repository id 224100 | no | `7afce3b6a8fe29c70537abada5971e03978276b6e4f06a514d6cec2a7a542716` |
+| (60,13,8,19) | 2,140 | 2,165 | sum: (26,13,8,9)=875 (ours) + (34,13,8,11)=1,265 by Terenzio Lazzarotto, Repository id 216682 | no | `64314731be9df6863e2a4481d3cde81d52a5a64d17b4ef5d2ed7e34aeeb24321` |
+| (60,14,8,20) | 615 | 619 | sum: (29,14,8,10)=336 (ours) + (31,14,8,11)=279 by Terenzio Lazzarotto, Repository id 55095 | no | `f011209a8e5773b244b5a6b24d7a034f82d37ff8c3130cc1f919d15cc7f451d0` |
+| (61,11,7,16) | 4,677 | 4,685 | sum: (32,11,7,9)=2,325 (ours) + (29,11,7,8)=2,352 by Terenzio Lazzarotto, Repository id 234399 | no | `263cd484fc3612d8b1ea6e307c9e19e2eb3e5932d5b26808f960e778b7066fe8` |
+| (61,14,8,20) | 711 | 723 | sum: (29,14,8,10)=336 (ours) + (32,14,8,11)=375 by Terenzio Lazzarotto, Repository id 55368 | no | `b9a799bdce39fd60ccac4cbc2844c8bb81546916df12ef2ec4bc0791993851eb` |
+| (62,7,5,18) | 595 | 597 | sum: (22,7,5,7)=220 (ours) + (40,7,5,12)=375 by rené cadière (a sum, listed as Known design), Repository id 224102 | no | `353fef336c482c9693a9a6e8e8630cbfada6321c760f072e995f884459a1516a` |
+| (62,11,7,16) | 5,239 | 5,350 | sum: (32,11,7,9)=2,325 (ours) + (30,11,7,8)=2,914 by Evandro De Simone and Terenzio Lazzarotto, Repository id 57137 | no | `d3605177c753677793ff3f6d557f5b5ee69e523a79a18ea9e901502dc5b5aaf6` |
+| (62,14,8,20) | 825 | 837 | sum: (29,14,8,10)=336 (ours) + (33,14,8,11)=489 by Terenzio Lazzarotto, Repository id 98598 | no | `6e6edadc3e9d9d75ca395de6a957a823f88710866429341b9eea79194815ca24` |
+| (63,7,5,18) | 654 | 658 | sum: (44,7,5,13)=440 (ours, a sum added in version 1.41) + (19,7,5,6)=214 by rené cadière, Repository id 224092 | no | `20213504f5d05b1b4b20a9a2e2e7bf7fcbef9942a98b0ece1730926a1156cb04` |
+| (63,14,8,20) | 939 | 951 | sum: (29,14,8,10)=336 (ours) + (34,14,8,11)=603 by RenzoDB and Terenzio Lazzarotto, Repository id 235299 | no | `344e7e26b86f4b8286b6c02c3edefe24eeb9b704221aadf930ccad64bc3b4365` |
+| (64,7,5,18) | 727 | 728 | sum: (22,7,5,7)=220 (ours) + (42,7,5,12)=507 by rené cadière (a sum, listed as Known design), Repository id 224104 | no | `d8bcc2bf66991df805b9feee3169f042a7e6ddd938d29dd4bb954c0a7abb06dd` |
+| (64,7,5,19) | 542 | 544 | sum: (22,7,5,7)=220 (ours) + (42,7,5,13)=322 by rené cadière (a sum, listed as Known design), Repository id 221257 | no | `687fed86c75944db30a301c1c244849768ebfcfcae85ed11e3ac0a7513308b9c` |
+| (65,7,5,19) | 601 | 605 | sum: (44,7,5,13)=440 (ours, a sum added in version 1.41) + (21,7,5,7)=161 by rené cadière, Repository id 221239 | no | `3aeba6b79f9eb5ba55303e2753f2c390e5c4f972dd2828d1bf6140a1b27587a2` |
+| (65,14,8,20) | 1,317 | 1,326 | sum: (29,14,8,10)=336 (ours) + (36,14,8,11)=981 by Terenzio Lazzarotto, Repository id 216707 | no | `350105cbcae344af622988c5e81ea75459d49c9a8b629fe46da8b1605a6082df` |
+| (67,7,5,19) | 733 | 736 | sum: (44,7,5,13)=440 (ours, a sum added in version 1.41) + (23,7,5,7)=293 by rené cadière, Repository id 221490 | no | `12ed2bcc7a367bdca0f1b9837535780818e37dd8da55b77a9d9276f6f59f3490` |
+| (68,7,5,20) | 615 | 616 | sum: (22,7,5,7)=220 (ours) + (46,7,5,14)=395 by rené cadière (a sum, listed as Known design), Repository id 231447 | no | `835afcee60ba15f31a057a1ee08634cb3c55461a9227d96a0a5670f69084e00a` |
+| (68,11,7,18) | 4,881 | 4,912 | sum: (32,11,7,9)=2,325 (ours) + (36,11,7,10)=2,556 by Evandro De Simone and Terenzio Lazzarotto, Repository id 94837 | no | `25986d0f3f8e77079a528af40b23feeb9e62a21f7d4c8101b71c5c71bac76eb6` |
+| (68,15,8,19) | 1,682 | 1,690 | sum: (29,15,8,9)=630 (ours) + (39,15,8,11)=1,052 by Terenzio Lazzarotto, Repository id 216781 | no | `4065176c5c89c4e82e755a31cc100b67429eec9fb0d02077f6a8d93995bf1eeb` |
+| (70,11,7,18) | 5,884 | 5,995 | sum: (32,11,7,9)=2,325 (ours) + (38,11,7,10)=3,559 by Giovanni Acerbi, Repository id 214872 | no | `072fba7b82c96eacd448c519ec656091d1d8f278903709fc2c152d286c611048` |
+| (71,11,7,18) | 6,616 | 6,684 | sum: (32,11,7,9)=2,325 (ours) + (39,11,7,10)=4,291 by Giovanni Acerbi, Repository id 214965 | no | `17d787d22f209f2c01e865a30df7fd58c7d666b41e37429c56d9ba1aa305fec3` |
+| (77,11,5,17) | 193 | 195 | sum: (29,11,5,7)=81 (ours) + (48,11,5,11)=112 by Terenzio Lazzarotto, Repository id 69039 | no | `cfb6a0690a9eb180cc16d173abbe1a3dfcd4bc8ed73c0d562d6c59a14bfd0017` |
+| (89,13,6,14) | 5,639 | 5,645 | sum: (42,13,6,7)=3,075 (ours) + (47,13,6,8)=2,564 by Evandro De Simone, Repository id 69371 | no | `2c88f4372b239d7595581aa93857fedaf539b95f625c844c3f4fcd59a0933aaf` |
+
+**Files.** All 41 are given only as SHA-256 fingerprints, because they contain other authors' blocks. They can be rebuilt as described for version 1.38.
+
+**Checks.** Every part was checked in full, every m-set, or is itself a sum whose own parts were, so each combination is proved by construction.
