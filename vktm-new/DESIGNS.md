@@ -1,4 +1,4 @@
-# Six hundred and ninety-six (v,k,t,m) designs (23 to 27 December 2026, UTC)
+# Seven hundred and eighty-eight (v,k,t,m) designs (23 to 27 December 2026, UTC)
 
 ## Five designs added in version 1.19
 
@@ -16,7 +16,7 @@ Each design here has fewer blocks than the size listed on the Covering Repositor
 
 **(43,15,9,19).** Neither part is new. (18,15,9,9)=24 takes two Steiner triple systems of order 9 on separate sets of 9 points; each block is the 15 points left out by one triple. It is the complement of (18,3,3,9)=24, which the Covering Repository lists as a "Known design"; (18,15,9,9) itself had no entry there when we read it. (25,15,9,11)=60 takes the unions of three parallel lines of the affine plane of order 5; that size is listed on the Covering Repository under Italian Group and Qlatino (id 39529, 2021). We generated both parts from these constructions; no block list was taken from the Repository.
 
-**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 696 designs in this file, and (18,9,5,6), a part used in version 1.22.
+**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 788 designs in this file, and (18,9,5,6), a part used in version 1.22.
 
 **Checks.** (22,12,8,9) and (22,10,9,13) were checked in full, all 497,420 m-sets each. For the three sums, every part was checked in full, so each sum is proved by construction. To check the first two again:
 
@@ -1000,3 +1000,117 @@ Each is a standard sum of the parts named, on separate points in the order writt
 | (87,10,5,19) | 358 | 359 | sum: (27,10,5,7)=92 (ours) + (60,10,5,13)=266 by RosarioMarino and F. Santisi, Repository id 28445 | no | `a119e3f21f4a95c4cc28f12f8a1547a7693497492755cc262e9f23fc11f0a80b` |
 
 The sums are given only as SHA-256 fingerprints, because they contain other authors' blocks. They can be rebuilt as described for version 1.39. Every part was checked in full, every m-set, so each sum is proved by construction. The parts (48,10,5,11) and (60,10,5,13) are themselves sums, and were checked through their own parts.
+
+## Ninety-two designs added in version 1.41
+
+Each has fewer blocks than the size listed on the Covering Repository in its table of 27 December 2026 (UTC). We did not check for smaller designs published elsewhere.
+
+### Fifty new designs
+
+Forty-two were found with search software MOBLUEHQ developed for AL, its automated research system. The other eight are complements of designs in the table, where each block is replaced by the points it leaves out. A design and its complement answer the same covering problem in two forms, and some of the searched designs also have parameters that are complements of each other, so the 50 designs cover 34 separate problems. Thirty of them improve designs we published earlier.
+
+| (v,k,t,m) | Blocks | Listed 27 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (22,7,5,7) | 220 | 222 | computer search | yes | `82ef50ece7a18d0bec17a1a08fc697e134850f60e084be37ad15c9631e563efa` |
+| (22,15,13,15) | 220 | 222 | computer search | yes | `668388bedab62f414dc0bfe89fe4f1704b081e9cbb2fa2fd28c5a8a392ad2bf5` |
+| (23,9,7,11) | 152 | 154 | complement of (23,14,10,12)=152 (ours, in this table) | yes | `0f22a2e1a5665067a29bd4672abb6336a763a92e96676c0b2e77483bbf8305a1` |
+| (23,14,10,12) | 152 | 154 | computer search | yes | `3beea6112d0deb09a549767dd8478878d587a7420b187625867199ffb4c826bc` |
+| (24,10,7,13) | 21 | 22 | computer search | yes | `08dfeb84503bdd52c4f0c13db63fd5e35b82a8abd66ffa83c7c2362367ecd0e3` |
+| (24,14,8,11) | 21 | 22 | complement of (24,10,7,13)=21 (ours, in this table) | yes | `6586fd5ba81dcfbf5ddbe3db55d1ef60bd93a96bae3311f20cd8cb6c577f050b` |
+| (25,7,6,11) | 368 | 370 | computer search | yes | `050fa9b871334107b2bf87731912c3219059b46265ce2561aa721d85337998ba` |
+| (25,11,8,10) | 1,000 | 1,025 | computer search | yes | `71f42d31bb4154195d205e968f8af539c45ab2fc81f2a171d5ec04a07ddfc116` |
+| (25,12,10,13) | 1,250 | 1,400 | complement of (25,13,10,12)=1,250 (ours, in this table) | yes | `ca23fe95c3020ea7435ec4b9c2674eb97c7981e08f765733930b459ccd94ea68` |
+| (25,13,10,12) | 1,250 | 1,400 | computer search | yes | `e7e8a287c6273fc8ae7593c972585627aed087ba0eef075b1274d5d1b1836da5` |
+| (25,14,12,15) | 1,000 | 1,025 | computer search | yes | `3ae4729438416f2243ecfc42a8250f86d8bc777359a5f844ec7d5f9f98b46af7` |
+| (26,11,8,10) | 1,375 | 1,534 | complement of (26,15,13,16)=1,375 (ours, in this table) | yes | `02c7ec75e8e1d355c75bb2c994ba914880fe95d9cddf53cbb31f340bedc94c9f` |
+| (26,11,8,13) | 91 | 92 | computer search | yes | `f84bd9af12e4fc83abd20ec5aebfbd15207f25b359db7d44fbbc98359e651cbb` |
+| (26,11,10,15) | 1,250 | 1,274 | computer search | yes | `61ae8a6e2c79f682699dd0ee69fe8f0ab5332b42ae217c71481f3cb062084de3` |
+| (26,12,11,16) | 1,125 | 1,144 | computer search | yes | `fc44aaa8672d4aaedc75e52148054ac6a7c384037f1c4bc035fe99f37ed92a15` |
+| (26,13,8,9) | 875 | 900 | computer search | yes | `8339c45b2035e8eb0ecc0e561390168aeeeefe42018620e135fcd0d07d7ae940` |
+| (26,13,12,17) | 875 | 900 | computer search | yes | `8db816f438e4174b40ebf2ab5453b3678457ce4e8e7de2e31d96b7b20e9d0480` |
+| (26,14,9,10) | 1,125 | 1,144 | computer search | yes | `b6a31d48a37f584bf059f4292517715d1d88cf8afc11c029685b40b273c8a14a` |
+| (26,15,10,11) | 1,250 | 1,274 | computer search | yes | `6ae961b549e3ded8e3bedd22815315cafc5e83b128f5f81c2e2efdc1f0629aa5` |
+| (26,15,10,13) | 91 | 92 | complement of (26,11,8,13)=91 (ours, in this table) | yes | `0abb7799b59af064eed7ecf4fc15d892d992058e28e8027be9ccf71f397c0dc6` |
+| (26,15,13,16) | 1,375 | 1,534 | computer search | yes | `eb4b3e200898c47a2b992a8a998f369f089bcb0883dfbd9ad422b5a138379528` |
+| (27,10,7,13) | 63 | 64 | computer search | yes | `9a0808f33191c62f12ccbdf22192cacd9ca740110c8015e3bb421d1c987d359f` |
+| (27,11,7,9) | 585 | 594 | computer search | yes | `d517a0e14fe19aa8026c6c7c9d70727851ec511eab7ba9a4560a8f6abd17dba1` |
+| (27,11,7,12) | 50 | 52 | computer search | yes | `339318afcd13f12fe78f4176d9b302e813f5bb3024a059c4a911a52cbd38cd57` |
+| (27,11,8,11) | 780 | 783 | computer search | yes | `0baf075f153b8e33a253d46c7d1284f8d30e0f5e24f4ddae2af8ed6b902bd7ec` |
+| (27,11,9,17) | 48 | 51 | computer search | yes | `54d3a7473afee21b46ef8b1a7c290b5be5bd463efa93f8d3877a12e2a2cff29a` |
+| (27,11,10,16) | 858 | 864 | computer search | yes | `ca69d925f3ad9dba40d0d4b98dc86553f46793ab9ba0516d5d18678e675ce4da` |
+| (27,12,7,11) | 50 | 52 | computer search | yes | `39f0be7a3aaf021ae20ffce8f481de264aca788a93a26d456941dcbdd597fcff` |
+| (27,12,8,10) | 858 | 864 | computer search | yes | `9994789ee3c80703f3d2d838078c2fec9b6656aea00427a651f34708011e8def` |
+| (27,12,11,17) | 780 | 782 | complement of (27,15,9,10)=780 (ours, in this table) | yes | `dd266ef18413029f55e2c96a104a626a786fd058b9257a48dd28ef294ed53422` |
+| (27,15,9,10) | 780 | 782 | computer search | yes | `4c7dcd856e825984e52f4a5ef55dd677d867cdf8c16f6d3e81a9e20a033c1f27` |
+| (27,15,11,16) | 50 | 52 | computer search | yes | `00b77d3a731147a9ac9a9f63ff0a8df6bde078fb229e8a69e2f64bc6111133b1` |
+| (27,15,13,17) | 858 | 864 | computer search | yes | `3b90ab975c6f36655503e2adc9b14956691663f72544c3d586f95d6298bbd71e` |
+| (28,12,6,9) | 52 | 54 | computer search | yes | `1d79330c88979cf16e46baea664f1c75b06f8ad3e7308c45979f09dcfc3ce966` |
+| (28,14,8,9) | 891 | 896 | computer search | yes | `aa39bd633b33b36e4a1d5ac6ebdc5f88fad096a0ce990b97abfabc924e4cbf92` |
+| (28,14,13,19) | 891 | 896 | computer search | yes | `659a681a5829bb914a3c4f4385a1debe821b915390ca24f5da380d173e6513a4` |
+| (29,11,5,7) | 81 | 83 | computer search | yes | `049aea498c1416ee272c2441d0cac1c17ea765fdb3a63d58a175182e7b368f56` |
+| (29,14,8,10) | 336 | 348 | complement of (29,15,13,19)=336 (ours, in this table) | yes | `369cfe4e3343481ae452801496369d4b112fe9c44bd46e598b755f7a33c7be6c` |
+| (29,14,13,20) | 630 | 638 | computer search | yes | `0bbedeaed166dd5667f0cf454df32892d48964c408c15d9e82b21b4bd107cebd` |
+| (29,15,8,9) | 630 | 638 | complement of (29,14,13,20)=630 (ours, in this table) | yes | `a97b905d375ca29a1741779ac48eb6dc1a58631ecd104141784c798c42a902df` |
+| (29,15,13,19) | 336 | 348 | computer search | yes | `f610cb02de78833261a4333f9a8628a93dabba7450773652e1cbc284a94e67f8` |
+| (30,11,5,8) | 54 | 56 | computer search | yes | `3e53e0d4d23d02667cdbcd05791158e440d0f8d173f2e06c6313e32d5829f447` |
+| (30,13,6,9) | 52 | 55 | computer search | yes | `55de710ee44d07c19570c6336e52ac7c277b38e79ccacfb0571418d04ffc4595` |
+| (32,11,5,9) | 42 | 43 | computer search | yes | `6be0fcb383010e346b29574f53a497d9567d1ad01aa49960ae797e36e3f02f94` |
+| (32,11,7,9) | 2,325 | 2,436 | computer search | yes | `661b91d2771f2e6866e4acd00a58bc50d866d6d1650723c129991d5bd56b3773` |
+| (40,13,6,7) | 2,340 | 2,400 | computer search | yes | `6ee1810ada284ee416a5e3d13c658d58107a239370d61c7aee8070b9cd784eb2` |
+| (42,13,6,7) | 3,075 | 3,329 | computer search | yes | `0ec523db517985135869d42ea4ea24bdf949595d6b397f07fde754d9132462b5` |
+| (44,12,5,6) | 1,419 | 1,452 | computer search | yes | `5d32a498c871bdfbef1de3422ba8131b0afe9c48e35837edd58168233d3fc384` |
+| (44,13,5,6) | 924 | 925 | computer search | yes | `74bf47475c0f793b487b021379ddffa91b012d11ecabd8beef3aedd09efc0afb` |
+| (51,13,5,6) | 2,125 | 2,142 | computer search | yes | `8b2dd22d10dfb017df1223bced5f1c4094228ff26087fc5a4b7a1decf2b7fdc6` |
+
+### Forty-two sums
+
+These are standard sums of the parts named, on separate points in the order written. Each uses at least one of the fifty new designs, directly or through another sum in this table, and credit for the other parts belongs to their authors. "Ours" means a design in this repository or listed under our name on the Covering Repository. Twelve of them replace a larger design we published earlier.
+
+| (v,k,t,m) | Blocks | Listed 27 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (42,9,7,19) | 288 | 290 | sum: (23,9,7,11)=152 (ours) + (19,9,7,9)=136 by rené cadière, Repository id 241802 | no | `4f67f36877bf600f7c71f5f8373eebd4a198d820b74e9fd47227e508c9f3e356` |
+| (43,14,8,19) | 36 | 37 | sum: (24,14,8,11)=21 (ours) + (19,14,8,9)=15 by LDDr (listed as Known design), Repository id 27509 | no | `2b21eb2beae95aa149897816b630ee9ccb77b69de44dae87e6727dd8b0f8b1ef` |
+| (44,7,5,13) | 440 | 444 | sum: two copies of (22,7,5,7)=220 (ours) | yes | `bf5003ed76c95712b53a0b3ac4ec9f9e46b76537a8401e473e9868022f7574fb` |
+| (47,11,8,18) | 1,905 | 1,930 | sum: (25,11,8,10)=1,000 (ours) + (22,11,8,9)=905 by SG, Repository id 234586 | no | `656c33f25bde29eaa721fcd8ba096b95475d5feca69ebdefac01e7558735f2d3` |
+| (48,11,8,18) | 2,280 | 2,439 | sum: (26,11,8,10)=1,375 (ours) + (22,11,8,9)=905 by SG, Repository id 234586 | no | `056b3ce0da4692a9a964382246479eb8af5f18ed8d777c60b18a27005db1a99a` |
+| (49,11,8,19) | 1,643 | 1,668 | sum: (25,11,8,10)=1,000 (ours) + (24,11,8,10)=643 by Terenzio Lazzarotto, Repository id 54376 | no | `365fa1c52de995689f922705b3cfbf7d7dfe7bbbe0a6fd3a8e351396f9dd6039` |
+| (50,11,8,19) | 2,000 | 2,025 | sum: two copies of (25,11,8,10)=1,000 (ours) | yes | `d6285df47748753cc655d56d87c8eff2eb04ec7228a7619ecf15ba0074be4138` |
+| (51,11,8,19) | 2,375 | 2,502 | sum: (25,11,8,10)=1,000 (ours) + (26,11,8,10)=1,375 (ours) | yes | `da02fcb722ded558cf6df81840ee3396632f55bc9b9aa305cb4e32811409e695` |
+| (51,11,8,20) | 1,423 | 1,426 | sum: (27,11,8,11)=780 (ours) + (24,11,8,10)=643 by Terenzio Lazzarotto, Repository id 54376 | no | `766cacf80f31e193e73c060e5095b4aa2626bfbdbf7d9dc93169e75119371f03` |
+| (51,14,9,19) | 1,850 | 1,869 | sum: (25,14,9,10)=725 (ours) + (26,14,9,10)=1,125 (ours) | yes | `fd804c64881a1a2e0ff35ff97a42de63454829c1bdafb33ca73dea890d720df7` |
+| (52,11,8,19) | 2,750 | 2,963 | sum: two copies of (26,11,8,10)=1,375 (ours) | yes | `8f673ab329bab92d7ef2b60337f147e531d4d3c7c9d34152a0f8ab7ada182b5c` |
+| (52,12,6,16) | 82 | 84 | sum: (28,12,6,9)=52 (ours) + (24,12,6,8)=30 by Alessandro Jurcovich, Repository id 5362 | no | `75f30d49bccd8f125025ab3d81ce68abeb61f70fe9b77172f34dc6a35f9e5585` |
+| (52,14,9,19) | 2,250 | 2,288 | sum: two copies of (26,14,9,10)=1,125 (ours) | yes | `785d6f059c278b84ab02508310e94da810db3cc46c6dda7dec67a3fe3fd4e138` |
+| (53,11,5,12) | 137 | 139 | sum: (29,11,5,7)=81 (ours) + (24,11,5,6)=56 by FrancoAtzeni, Repository id 62882 | no | `a95d3e5132e69fefdc80cd6a8449ea8af100867cdd3b40d24d520e8e21c83856` |
+| (53,11,8,20) | 2,120 | 2,145 | sum: (28,11,8,11)=1,120 (ours) + (25,11,8,10)=1,000 (ours) | yes | `19a9d0a9344e4b3516e17cab0713252d7172d63de0f0409f97caf594ad2a2112` |
+| (53,14,8,18) | 520 | 529 | sum: (29,14,8,10)=336 (ours) + (24,14,8,9)=184 (ours) | yes | `f82569ac39eb48ebf8725358425fb35f8305e62dfc1925ba5b9551bdec4bc9f3` |
+| (53,14,9,19) | 2,871 | 2,890 | sum: (26,14,9,10)=1,125 (ours) + (27,14,9,10)=1,746 by Adam Morello, Repository id 259741 | no | `cbe46aa3926150fb14871ad4c111d8dbaa85f04e07c04f6468b13675a57b365a` |
+| (53,15,9,19) | 1,274 | 1,277 | sum: (26,15,9,10)=494 (ours) + (27,15,9,10)=780 (ours) | yes | `5f69d3a1d3452336297dd52bc992308896bbaa56f113a720c10ffd73d2c3497c` |
+| (54,11,8,20) | 2,495 | 2,584 | sum: (28,11,8,11)=1,120 (ours) + (26,11,8,10)=1,375 (ours) | yes | `926bd6e790b2cee8483dee513e159e5b9dc986a1c376e0ea5e73fa8c824871fb` |
+| (54,12,8,19) | 1,716 | 1,728 | sum: two copies of (27,12,8,10)=858 (ours) | yes | `2bb898b6fc0902551b15525ff9a20cd80141874117f2b1a6e9d5903918dbf871` |
+| (54,14,8,18) | 621 | 633 | sum: (29,14,8,10)=336 (ours) + (25,14,8,9)=285 (ours) | yes | `a5e511d697e1facb7a46b47f945917b86b9b046d8927d0c521562e198aa51a5c` |
+| (54,15,9,19) | 1,560 | 1,566 | sum: two copies of (27,15,9,10)=780 (ours) | yes | `d41620ad177ede7530a50b3899a47a2b8700c2e0c28ec07473c7198f506b2939` |
+| (55,11,5,14) | 88 | 89 | sum: (32,11,5,9)=42 (ours) + (23,11,5,6)=46 by FrancoAtzeni, Repository id 61966 | no | `e32dca92a215f8fb591a59346bd6c91c28f2bfa0dd383df1f4b3b688f23657e7` |
+| (55,12,8,19) | 2,100 | 2,106 | sum: (27,12,8,10)=858 (ours) + (28,12,8,10)=1,242 (ours) | yes | `c8f7bf8354c653164a0f8ca64fe3d2e7e1d23805578b3972403e4fb880f79b99` |
+| (55,15,9,19) | 1,956 | 1,959 | sum: (27,15,9,10)=780 (ours) + (28,15,9,10)=1,176 (ours) | yes | `3c449499e464173e41dfa0990da1be1cd2a4b0609fcc52af8f14ec23e28b1d4f` |
+| (56,14,9,20) | 2,590 | 2,609 | sum: (26,14,9,10)=1,125 (ours) + (30,14,9,11)=1,465 by Adam Morello, Repository id 259748 | no | `8732ce301ea3777811b3a7f2c7d693e163e3853589a36158fb7223e29523aa74` |
+| (57,12,8,20) | 1,689 | 1,695 | sum: (27,12,8,10)=858 (ours) + (30,12,8,11)=831 by Evandro De Simone and RenzoDB, Repository id 99015 | no | `90dd436b09b390652082a5528b476af698b9e43eaa21b930d1bf73d0f28bf058` |
+| (57,14,8,19) | 580 | 592 | sum: (29,14,8,10)=336 (ours) + (28,14,8,10)=244 by FrancoAtzeni, Repository id 236108 | no | `483edbbcf10e42e9962b48421b58b004eadada9198d487ecb2ed9fd3d9f9c303` |
+| (57,15,9,20) | 1,476 | 1,479 | sum: (27,15,9,10)=780 (ours) + (30,15,9,11)=696 by Sarg, Repository id 245521 | no | `d7ee3e8dc2ff3ee9fbaa8197693b973184aa1de5220cbf6af2f76c3a15d8b138` |
+| (58,11,7,18) | 1,300 | 1,309 | sum: (27,11,7,9)=585 (ours) + (31,11,7,10)=715 by RenzoDB, Repository id 215625 | no | `ed11a3be65267077a88342fe24edccfb4c6b67206aab7dfc008f9587da71eb64` |
+| (58,14,8,19) | 672 | 696 | sum: two copies of (29,14,8,10)=336 (ours) | yes | `cb32de73774760e6451ba5ab3d9475cea51c757007b3cdfbfee8fa8243cdf6be` |
+| (59,11,7,16) | 3,678 | 3,698 | sum: (32,11,7,9)=2,325 (ours) + (27,11,7,8)=1,353 by Terenzio Lazzarotto, Repository id 233637 | no | `35767ab2d885a3ac20bff1ae8674e11428f0f91c48873186a1b4972a4d9ff382` |
+| (59,13,8,19) | 1,786 | 1,811 | sum: (26,13,8,9)=875 (ours) + (33,13,8,11)=911 by Terenzio Lazzarotto, Repository id 216067 | no | `0b24b4cd5d299e5f293045f65f240494214c4092589cb6b2ca60ded68e8a7d81` |
+| (59,15,9,20) | 2,054 | 2,057 | sum: (27,15,9,10)=780 (ours) + (32,15,9,11)=1,274 by Giovanni Acerbi, Repository id 213413 | no | `a30bbc3a79e234c2c959f349c7a020d3610b22a388f2f893eb0b38558b4531db` |
+| (62,11,5,13) | 214 | 216 | sum: (29,11,5,7)=81 (ours) + (33,11,5,7)=133 by SG and FrancoAtzeni, Repository id 233041 | no | `d5e3a91ffa3f5962682219786b9488e98ed6b9b3154345676f441dfef294d3e9` |
+| (66,7,5,19) | 660 | 666 | sum: (44,7,5,13)=440 (in this table) + (22,7,5,7)=220 (ours) | yes | `56102a00703f3c232a26118f209c14a3eba527b9c7257f2a038f671c67209ba8` |
+| (66,15,8,19) | 1,268 | 1,276 | sum: (29,15,8,9)=630 (ours) + (37,15,8,11)=638 by Giovanni Acerbi, Repository id 213261 | no | `51a2ffbfd9a8d182f417f2980ad40cef2ece6b5e791e6b899dd4ce15acdbff5e` |
+| (67,15,8,19) | 1,461 | 1,469 | sum: (29,15,8,9)=630 (ours) + (38,15,8,11)=831 by RenzoDB, Repository id 216854 | no | `51db08cb807176cba9c172645f09ee872339e1dce2cd9c29adedb926923538ce` |
+| (86,11,5,18) | 270 | 272 | sum: (29,11,5,7)=81 (ours) + (57,11,5,12)=189 by SG and FrancoAtzeni (listed as Known design), Repository id 233067 | no | `ff43d1398290fa7aedcf9511e04f1513637a5a3863c68b3cc7b0c68f8baad4c8` |
+| (86,13,6,14) | 4,509 | 4,569 | sum: (40,13,6,7)=2,340 (ours) + (46,13,6,8)=2,169 by Evandro De Simone, Repository id 69370 | no | `76a910f7c8b08c1df39783df27c46fa020add0137291f6ef4673eb0b26132907` |
+| (88,13,6,14) | 5,244 | 5,269 | sum: (42,13,6,7)=3,075 (ours) + (46,13,6,8)=2,169 by Evandro De Simone, Repository id 69370 | no | `c0adabc8d7edb725066015cdeced73f962db3af907255204b88891b79faed1a7` |
+| (90,13,6,14) | 6,015 | 6,068 | sum: (42,13,6,7)=3,075 (ours) + (48,13,6,8)=2,940 by FrancoAtzeni and Evandro De Simone, Repository id 69623 | no | `72f11842f7c20270ca98c2be07aacb9f36a97530ee21202375c13c1a02d21c60` |
+
+**Files.** The 50 new designs, and the 17 sums made only of our own parts, are in `designs/`. The other 25 sums are given only as SHA-256 fingerprints, because they contain other authors' blocks. They can be rebuilt as described for version 1.38.
+
+**Checks.** The 50 new designs, and every part of every sum, were checked in full, every m-set, so each sum is proved by construction. The part (57,11,5,12) is itself a sum, and was checked through its own parts.
