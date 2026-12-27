@@ -163,6 +163,10 @@ Version 1.35 adds (24,14,12,16) and its complement (24,10,6,8), each in 138 bloc
 
 Version 1.36 adds C(45,25,4) in 26 blocks to the table at the top. The Covering Repository listed 27 when read on 25 December 2026. It also adds (25,5,5,7) in 5,992 blocks to `vktm-new/DESIGNS.md`. That design is built from designs by Terenzio Lazzarotto and by Bluskov and Jan de Heer, so it is given as a SHA-256 fingerprint.
 
+## Sixty-two more (v,k,t,m) designs (27 December 2026, UTC)
+
+Version 1.37 adds 62 more (v,k,t,m) designs to `vktm-new/DESIGNS.md`, each with fewer blocks than the Covering Repository listed when read on 27 December 2026 (UTC). For example, (46,13,5,6) has 1,209 blocks against 1,230 listed. Thirty-six were found with search software MOBLUEHQ developed for AL, its automated research system, and five are complements of those; all 41 are included in full. The other 21 are standard sums that use one of these new designs: one, made only of our own designs, is included in full, and twenty are given as SHA-256 fingerprints with their parts and authors named.
+
 ## Author and licence
 
 Adam Faust, MOBLUEHQ, Inc., an independent researcher without formal training in combinatorics. Corrections are welcome.
