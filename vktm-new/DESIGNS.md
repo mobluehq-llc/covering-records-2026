@@ -1,4 +1,4 @@
-# Six hundred and eighty-six (v,k,t,m) designs (23 to 27 December 2026, UTC)
+# Six hundred and ninety-six (v,k,t,m) designs (23 to 27 December 2026, UTC)
 
 ## Five designs added in version 1.19
 
@@ -16,7 +16,7 @@ Each design here has fewer blocks than the size listed on the Covering Repositor
 
 **(43,15,9,19).** Neither part is new. (18,15,9,9)=24 takes two Steiner triple systems of order 9 on separate sets of 9 points; each block is the 15 points left out by one triple. It is the complement of (18,3,3,9)=24, which the Covering Repository lists as a "Known design"; (18,15,9,9) itself had no entry there when we read it. (25,15,9,11)=60 takes the unions of three parallel lines of the affine plane of order 5; that size is listed on the Covering Repository under Italian Group and Qlatino (id 39529, 2021). We generated both parts from these constructions; no block list was taken from the Repository.
 
-**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 686 designs in this file, and (18,9,5,6), a part used in version 1.22.
+**Files.** Of these five, three block lists are in `designs/`. The two sums that contain another author's blocks are given only as SHA-256 fingerprints; each can be rebuilt from the two parts named. `SHA256SUMS` lists all 696 designs in this file, and (18,9,5,6), a part used in version 1.22.
 
 **Checks.** (22,12,8,9) and (22,10,9,13) were checked in full, all 497,420 m-sets each. For the three sums, every part was checked in full, so each sum is proved by construction. To check the first two again:
 
@@ -981,3 +981,22 @@ The other 13 are standard sums of the parts named, on separate points in the ord
 **Checks.** The 15 new designs, and every part of every sum, were checked in full, every m-set, so each sum is proved by construction. The part (54,10,5,13) is itself three (18,10,5,5) designs in 54 blocks on separate points, and was checked through those. To check one again:
 
     ./vktmchk 46 13 5 6 1196 "designs/46,13,05,06=1196.txt"
+
+## Ten sums added in version 1.40
+
+Each is a standard sum of the parts named, on separate points in the order written, and has fewer blocks than the size listed on the Covering Repository in its table of 27 December 2026 (UTC). Each uses one of the new designs of version 1.39, and credit for the other part belongs to its author. We did not check for smaller designs published elsewhere.
+
+| (v,k,t,m) | Blocks | Listed 27 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (51,8,6,16) | 1,159 | 1,164 | sum: (27,8,6,10)=400 (ours) + (24,8,6,7)=759 by Alessandro Jurcovich, Repository id 2030 | no | `9caeb059d4248cc3bd1072e224ad9d00b386aaa6a26784bde63359b739fbc02d` |
+| (54,12,8,20) | 998 | 1,002 | sum: (25,12,8,10)=396 (ours) + (29,12,8,11)=602 by Evandro De Simone and RenzoDB, Repository id 99011 | no | `933d2192d6e64b3d1d50a94c6e731999c1a31bf260d4c1786533295a46d26585` |
+| (55,11,7,16) | 2,159 | 2,165 | sum: (28,11,7,9)=806 (ours) + (27,11,7,8)=1,353 by Terenzio Lazzarotto, Repository id 233637 | no | `44595a4e3f9bfa83ad2805a817923126de21cb54d70fbd69408cb20c4939f8e7` |
+| (57,11,7,18) | 1,129 | 1,131 | sum: (26,11,7,9)=414 (ours) + (31,11,7,10)=715 by RenzoDB, Repository id 215625 | no | `4f0690fd0ded03b66b96c8ad70020ba132c3316d6d175a7d54c556110f2ebf57` |
+| (58,13,6,16) | 103 | 105 | sum: (31,13,6,9)=58 (ours) + (27,13,6,8)=45 by Evandro De Simone and Terenzio Lazzarotto, Repository id 48534 | no | `111bb2db7c35d5d98d0078dd5ec298bbcd8a77894c7555ffa6a7f995cc1eeecc` |
+| (59,13,6,16) | 114 | 116 | sum: (31,13,6,9)=58 (ours) + (28,13,6,8)=56 by Terenzio Lazzarotto, Repository id 48099 | no | `22a96d03f85b6356f2b4d0f86320232d7dd46dc50b9b98d5ae322951c0e7dedc` |
+| (66,15,8,19) | 1,273 | 1,276 | sum: (28,15,8,9)=442 (ours) + (38,15,8,11)=831 by RenzoDB, Repository id 216854 | no | `0366c554ab4acce255369115395c0f0786dc9d2667c6eecf3ccd303352b14d84` |
+| (67,13,6,18) | 152 | 153 | sum: (31,13,6,9)=58 (ours) + (36,13,6,10)=94 by Terenzio Lazzarotto, Repository id 66994 | no | `5ed07fed3412761ca0a035f2f4b6d36d24ae7924b632ca5b6eef1b781b2fa5c8` |
+| (75,10,5,17) | 279 | 280 | sum: (27,10,5,7)=92 (ours) + (48,10,5,11)=187 by RosarioMarino and F. Santisi, Repository id 28430 | no | `cf1d2a0e335957a1ac104665536fc3942fc5fc907152ec3dc1da7283425dc264` |
+| (87,10,5,19) | 358 | 359 | sum: (27,10,5,7)=92 (ours) + (60,10,5,13)=266 by RosarioMarino and F. Santisi, Repository id 28445 | no | `a119e3f21f4a95c4cc28f12f8a1547a7693497492755cc262e9f23fc11f0a80b` |
+
+The sums are given only as SHA-256 fingerprints, because they contain other authors' blocks. They can be rebuilt as described for version 1.39. Every part was checked in full, every m-set, so each sum is proved by construction. The parts (48,10,5,11) and (60,10,5,13) are themselves sums, and were checked through their own parts.
