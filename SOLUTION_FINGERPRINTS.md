@@ -2,6 +2,8 @@
 
 From 28 December 2026 we keep our full solutions private because they are part of our business. Solutions we published before that date stay public.
 
+Changed on 28 December 2026: we still post some new covering designs in full. The other solutions stay private.
+
 On 27 December 2026, for 108 problems we hold a solution that is better than the best public one we knew of on that date. This is our own claim. We checked each solution with our own software, and nobody outside MOBLUEHQ has checked them. Most of them start from other people's published designs or plans, and we credit those authors when a solution is shown.
 
 We publish a SHA-256 fingerprint for each solution. Solutions that can be rebuilt from public parts share one combined fingerprint. A fingerprint shows that we had the exact file by the day it was published. It does not show that the solution is correct.

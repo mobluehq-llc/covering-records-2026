@@ -1,4 +1,4 @@
-# Eight hundred and twenty-nine (v,k,t,m) designs (23 to 27 December 2026, UTC)
+# Nine hundred and one (v,k,t,m) designs (23 to 28 December 2026, UTC)
 
 ## Five designs added in version 1.19
 
@@ -1166,3 +1166,86 @@ These are 39 standard sums, with the parts on separate points in the order writt
 **Files.** All 41 are given only as SHA-256 fingerprints, because they contain other authors' blocks. They can be rebuilt as described for version 1.38.
 
 **Checks.** Every part was checked in full, every m-set, or is itself a sum whose own parts were, so each combination is proved by construction.
+
+## Seventy-two sums added in version 1.43
+
+Each design here has fewer blocks than the size listed on the Covering Repository on 28 December 2026 (UTC). Each is a sum of two smaller designs on separate points. The first part is on points 1..v1 and the second on v1+1..v1+v2, in the order written. At least one part of each is ours. V. Korol's designs are in doi:10.5281/zenodo.25654452 (CC BY 4.0); where a part of ours starts from one of them, we changed it to use fewer blocks. The search for these parts follows methods published by V. Korol, C. Pyo (doi:10.5281/zenodo.25678513), W. van Staden and Ryan Burgess (YourAverageJ0e).
+
+| (v,k,t,m) | Blocks | Listed 28 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (46,13,6,11) | 242 | 244 | sum: (23,13,6,6)=121 (ours, starting from V. Korol's design) + (23,13,6,6)=121 (ours, starting from V. Korol's design) | yes | `c74b10602d290d26b03f0c2ac25c02b70a0d5425243ba884fbf28861df148486` |
+| (49,14,7,13) | 599 | 608 | sum: (24,14,7,7)=239 by V. Korol + (25,14,7,7)=360 (ours, starting from V. Korol's design) | yes | `d42e36eb0449baaf33b01a39b5c568dc6ac00f572015e35cd5a96f34855e2165` |
+| (50,14,7,13) | 694 | 731 | sum: (24,14,7,7)=239 by V. Korol + (26,14,7,7)=455 (ours, starting from V. Korol's design) | yes | `36685be4703d3bf9d1cf8bff01376623c98236bc70d76f1cdde8b7e57039da04` |
+| (50,15,8,15) | 906 | 914 | sum: (25,15,8,8)=453 (ours, starting from V. Korol's design) + (25,15,8,8)=453 (ours, starting from V. Korol's design) | yes | `313c5113b1a17a99172d215860a47d972ff6fe4497d3827ceef27e56e37df133` |
+| (51,14,7,13) | 815 | 863 | sum: (25,14,7,7)=360 (ours, starting from V. Korol's design) + (26,14,7,7)=455 (ours, starting from V. Korol's design) | yes | `ac11c76c1ad958f7c751837eeffd372dda18101e04ac0fbe299b586cac9ed9fb` |
+| (51,15,8,15) | 1,228 | 1,232 | sum: (25,15,8,8)=453 (ours, starting from V. Korol's design) + (26,15,8,8)=775 by V. Korol | yes | `5d130788b055a0430151e63a79a585930141376e4596abfe27f80d782024e9bc` |
+| (52,14,7,13) | 910 | 986 | sum: (26,14,7,7)=455 (ours, starting from V. Korol's design) + (26,14,7,7)=455 (ours, starting from V. Korol's design) | yes | `d363f0b0962fcb9b3dd40245ae0ef4e045893f16aca67d51cbbee33bdde237f1` |
+| (52,15,8,16) | 750 | 754 | sum: (25,15,8,8)=453 (ours, starting from V. Korol's design) + (27,15,8,9)=297 (ours) | yes | `e9992ea8c8c5f2ae06d3c64553ffa6ac115a6ec2ac11d8db2a1046b924eb97b0` |
+| (53,14,7,13) | 1,212 | 1,226 | sum: (25,14,7,7)=360 (ours, starting from V. Korol's design) + (28,14,7,7)=852 (ours, starting from V. Korol's design) | yes | `4d490b34c6b53ced3b953d4ba8d9fb9e012325f1426436070b905ba593b21d29` |
+| (53,15,8,16) | 895 | 899 | sum: (25,15,8,8)=453 (ours, starting from V. Korol's design) + (28,15,8,9)=442 (ours) | yes | `6da24215a2c03c95fe1c468437f891bb0de5ad91814ac0385850f3c871c4084b` |
+| (54,13,6,13) | 261 | 262 | sum: (23,13,6,6)=121 (ours, starting from V. Korol's design) + (31,13,6,8)=140 (ours) | yes | `17013ccb3a02f3041acce607878a88e30f8776792418069ed5d3c710aded8c93` |
+| (54,14,7,13) | 1,307 | 1,349 | sum: (26,14,7,7)=455 (ours, starting from V. Korol's design) + (28,14,7,7)=852 (ours, starting from V. Korol's design) | yes | `e80cdf530bf702bf657d35997c451d1b79b8dd2fd0f4fced460585438b8c1f11` |
+| (54,14,7,14) | 785 | 791 | sum: (25,14,7,7)=360 (ours, starting from V. Korol's design) + (29,14,7,8)=425 (ours) | yes | `276f74b2e032cc6a1a6615350ba41c3ef7b8a093d21aad079e84c0f5677d64ab` |
+| (54,15,8,16) | 1,083 | 1,087 | sum: (25,15,8,8)=453 (ours, starting from V. Korol's design) + (29,15,8,9)=630 (ours) | yes | `9999e127194cf4e33a8a2de4c1a5b58ae66779cb046b6875bd83262c38310534` |
+| (55,13,6,13) | 301 | 302 | sum: (23,13,6,6)=121 (ours, starting from V. Korol's design) + (32,13,6,8)=180 (ours) | yes | `2df087d083c30bb1f76cb87173759b2c7a3f776f5074d0d5da643d127bb0a34b` |
+| (55,14,7,14) | 880 | 918 | sum: (26,14,7,7)=455 (ours, starting from V. Korol's design) + (29,14,7,8)=425 (ours) | yes | `a2d15408cbdcedb621f257cba6f50fc2b07c47a472d84e4d3a162788a7837e61` |
+| (55,15,8,16) | 1,323 | 1,327 | sum: (25,15,8,8)=453 (ours, starting from V. Korol's design) + (30,15,8,9)=870 (ours) | yes | `72fd81422a81bef15020bb23746014731642522735481891f420fb8e0bbd5376` |
+| (56,14,6,11) | 534 | 536 | sum: (28,14,6,6)=267 (ours, starting from V. Korol's design) + (28,14,6,6)=267 (ours, starting from V. Korol's design) | yes | `a04e2dd687944cdfbeec699922c5e45a39808bd528bef0437681184b348c7007` |
+| (56,14,7,13) | 1,704 | 1,712 | sum: (28,14,7,7)=852 (ours, starting from V. Korol's design) + (28,14,7,7)=852 (ours, starting from V. Korol's design) | yes | `ce2ae02feec13c1113459dbc66da3d2e9802468b4e04dbe23880777418a25fc6` |
+| (56,14,7,14) | 1,025 | 1,063 | sum: (26,14,7,7)=455 (ours, starting from V. Korol's design) + (30,14,7,8)=570 (ours) | yes | `222ec961260fcf05c083d0eb34d2baae7d350d3bce7f9ac2c6147227f3763716` |
+| (57,13,6,13) | 393 | 394 | sum: (23,13,6,6)=121 (ours, starting from V. Korol's design) + (34,13,6,8)=272 (ours) | yes | `69c6247c9d5a9658d05fee3ba9d295dca00c06d4f4dcbba3a518d942fca07e6d` |
+| (57,14,7,13) | 2,247 | 2,253 | sum: (28,14,7,7)=852 (ours, starting from V. Korol's design) + (29,14,7,7)=1,395 (ours, built from two smaller designs) | yes | `5162ccba3483699ba9554a55542041946b96a5fda8d61d9fb51c866b04970ac0` |
+| (57,14,7,14) | 1,199 | 1,237 | sum: (26,14,7,7)=455 (ours, starting from V. Korol's design) + (31,14,7,8)=744 (ours) | yes | `f4c2bd5bf14655077e37fbf3d7eb1ee398a2e89eca8b0fe889fa02dab5a51213` |
+| (58,14,7,13) | 2,521 | 2,525 | sum: (28,14,7,7)=852 (ours, starting from V. Korol's design) + (30,14,7,7)=1,669 by V. Korol | yes | `6da9d77576b6a0992efe6242730b807f89fc916305dda666f49272184f132f41` |
+| (58,14,7,14) | 1,415 | 1,426 | sum: (26,14,7,7)=455 (ours, starting from V. Korol's design) + (32,14,7,8)=960 (ours) | yes | `5cb477a5b3546243aaf28ecc7032793f3acac7dc485ceeb83fbbb0321061f4ba` |
+| (58,14,7,15) | 765 | 793 | sum: (26,14,7,7)=455 (ours, starting from V. Korol's design) + (32,14,7,9)=310 (ours) | yes | `23f0b37f3a16a2b7e188be010e430c7595ccce2707341f59defbb4a0d00b02b5` |
+| (59,12,5,9) | 579 | 580 | sum: (29,12,5,5)=278 (ours, starting from V. Korol's design) + (30,12,5,5)=301 by V. Korol | yes | `dd4fffb9a6bbb98befdc01cf7382013b801b88e7bbd7e572533ea7184ec6770c` |
+| (59,14,7,13) | 3,007 | 3,009 | sum: (28,14,7,7)=852 (ours, starting from V. Korol's design) + (31,14,7,7)=2,155 by V. Korol | yes | `11f7568d626d1ce9d084df6d872a1f5916b8d7dc71655c0dcb3bd4e629a201e6` |
+| (59,14,7,14) | 1,596 | 1,600 | sum: (28,14,7,7)=852 (ours, starting from V. Korol's design) + (31,14,7,8)=744 (ours) | yes | `e091135cedbd231f85d4926fb339e5519e464e238b77433c5d727880d6ea8a57` |
+| (60,14,7,14) | 1,812 | 1,816 | sum: (28,14,7,7)=852 (ours, starting from V. Korol's design) + (32,14,7,8)=960 (ours) | yes | `5a25990cad9bb925978da35b570a7d82ea85a99ad342d158898385dfb05dc7e6` |
+| (61,14,7,14) | 2,106 | 2,110 | sum: (28,14,7,7)=852 (ours, starting from V. Korol's design) + (33,14,7,8)=1,254 (ours) | yes | `3b263fe7d82bfafe194fe726306895c627906c659a8d7006c1aea3e08b5ae319` |
+| (62,14,7,14) | 2,450 | 2,454 | sum: (28,14,7,7)=852 (ours, starting from V. Korol's design) + (34,14,7,8)=1,598 (ours) | yes | `60178651c36bdb9f3dc8f85e4d4d9c7d253af446c9d777fcf5233d19eb242048` |
+| (63,13,5,9) | 567 | 568 | sum: (31,13,5,5)=252 by V. Korol + (32,13,5,5)=315 (ours, starting from V. Korol's design) | yes | `11c0cf65e6e4a5067ebc7d6c6c07f476992c19398d88aa2e4a957f89f5964eec` |
+| (63,14,7,14) | 2,882 | 2,886 | sum: (28,14,7,7)=852 (ours, starting from V. Korol's design) + (35,14,7,8)=2,030 (ours) | yes | `62cdde80c0658ab6073eac8b5f732097e981876762390b085185c39c42a9b9fc` |
+| (64,10,5,9) | 2,624 | 2,638 | sum: (32,10,5,5)=1,312 (ours, starting from V. Korol's design) + (32,10,5,5)=1,312 (ours, starting from V. Korol's design) | yes | `6157c3ae27b32a410871f5bf70a05a9240432e32e7f22f339f37c3c017cc6d3f` |
+| (64,13,5,9) | 607 | 609 | sum: (31,13,5,5)=252 by V. Korol + (33,13,5,5)=355 (ours, starting from V. Korol's design) | yes | `d9e3d4200856978be038135d6b6a1dae09ec609cb79f2e486d737da73a3dd0bc` |
+| (65,10,4,7) | 545 | 546 | sum: (32,10,4,4)=268 by V. Korol + (33,10,4,4)=277 (ours, starting from V. Korol's design) | yes | `04d04fa4208a6a3362e9b86120c0c365963aa2d29c73eefb8999b990c70d615a` |
+| (65,13,5,9) | 652 | 654 | sum: (31,13,5,5)=252 by V. Korol + (34,13,5,5)=400 (ours, starting from V. Korol's design) | yes | `63acd806e7d1f92cda9b31ee2422455f4b65e70279e2cbd71c7f116caff7d20a` |
+| (66,10,4,7) | 554 | 556 | sum: (33,10,4,4)=277 (ours, starting from V. Korol's design) + (33,10,4,4)=277 (ours, starting from V. Korol's design) | yes | `44ff44ac179c7b1e348b8adf23e16fea5b323799b93cd3eb14d2251185584926` |
+| (66,13,5,9) | 710 | 714 | sum: (33,13,5,5)=355 (ours, starting from V. Korol's design) + (33,13,5,5)=355 (ours, starting from V. Korol's design) | yes | `876b8a2e37d357078ea62e07e7929a77a302efb511fa0578ec176f97e8686e2f` |
+| (67,10,4,7) | 587 | 588 | sum: (33,10,4,4)=277 (ours, starting from V. Korol's design) + (34,10,4,4)=310 by V. Korol | yes | `c92f2bb83375ff15dea5a6351d4fdfefb459a7401f84ac4d2515a9e14fa3337c` |
+| (67,13,5,9) | 755 | 759 | sum: (33,13,5,5)=355 (ours, starting from V. Korol's design) + (34,13,5,5)=400 (ours, starting from V. Korol's design) | yes | `62ffff7f931b2e1718883df8548822309726fd1ca0a878cc3dc61ec22368f4df` |
+| (67,15,6,11) | 1,170 | 1,171 | sum: (31,15,6,6)=313 by V. Korol + (36,15,6,6)=857 (ours, starting from V. Korol's design) | yes | `1758ff5517a80234e5a1052206eb2c751668223f3bbd39ee90a93377e04cc8c8` |
+| (68,13,5,9) | 800 | 804 | sum: (34,13,5,5)=400 (ours, starting from V. Korol's design) + (34,13,5,5)=400 (ours, starting from V. Korol's design) | yes | `ad0bb13be23af46c2ed5a5a47382b0222b506ef445efc8b36c45804dc59f4d14` |
+| (69,13,5,9) | 935 | 937 | sum: (34,13,5,5)=400 (ours, starting from V. Korol's design) + (35,13,5,5)=535 by V. Korol | yes | `c863fc17b71c950a5812c6d8efcc87a7df0d0a8bae6fbb3d564af45d372aaa39` |
+| (69,15,6,11) | 1,422 | 1,423 | sum: (33,15,6,6)=565 by V. Korol + (36,15,6,6)=857 (ours, starting from V. Korol's design) | yes | `a8de590c610c809ff44b31d798484f35b8f875fb6e96eabf17b286f0248e1c75` |
+| (70,13,5,9) | 1,024 | 1,035 | sum: (34,13,5,5)=400 (ours, starting from V. Korol's design) + (36,13,5,5)=624 by V. Korol | yes | `af76b7d34547f67721a028623a040946ef6af1d10a4fe1aac052ca22f6dbf811` |
+| (70,15,6,11) | 1,566 | 1,567 | sum: (34,15,6,6)=709 by V. Korol + (36,15,6,6)=857 (ours, starting from V. Korol's design) | yes | `bb8e0757d779062b09f43be939970f19985fe134a4c1e519a8144814d2eb674c` |
+| (72,15,6,11) | 1,714 | 1,716 | sum: (36,15,6,6)=857 (ours, starting from V. Korol's design) + (36,15,6,6)=857 (ours, starting from V. Korol's design) | yes | `85b2a65529b0eafaea44b9381a6e0a457e3a07e972a60846deb1c443c403287b` |
+| (73,13,5,9) | 1,315 | 1,317 | sum: (33,13,5,5)=355 (ours, starting from V. Korol's design) + (40,13,5,5)=960 by V. Korol | yes | `dcfe707e4695d419a2648dc3971eb8d42a28b649521e998fcfc485193b07ce2e` |
+| (73,13,5,10) | 868 | 870 | sum: (34,13,5,5)=400 (ours, starting from V. Korol's design) + (39,13,5,6)=468 (ours) | yes | `bf9ac2135a718bb73391647d7eb4fc55f39bba2804c97b1198c5f4f4cb469a04` |
+| (74,13,5,9) | 1,360 | 1,362 | sum: (34,13,5,5)=400 (ours, starting from V. Korol's design) + (40,13,5,5)=960 by V. Korol | yes | `fdb59ea30f23d5d15a3e2d68db748b67925083930d5043ca908634f6baf16b0b` |
+| (74,13,5,10) | 920 | 922 | sum: (34,13,5,5)=400 (ours, starting from V. Korol's design) + (40,13,5,6)=520 (ours) | yes | `6923b119c2789a7a444c115235b8d570b9ae435502ee3c1987e507d953769343` |
+| (75,13,5,9) | 1,481 | 1,483 | sum: (34,13,5,5)=400 (ours, starting from V. Korol's design) + (41,13,5,5)=1,081 by V. Korol | yes | `38c980b5268e9c9f73d22fa18daabc733e1b5f0b73d9f6594548ceff0abdf18b` |
+| (75,13,5,10) | 1,015 | 1,017 | sum: (34,13,5,5)=400 (ours, starting from V. Korol's design) + (41,13,5,6)=615 (ours) | yes | `17587307a5dc9410c524bb7701365a995feb3a49e5abb8fa2ced8fd66a6890ac` |
+| (76,13,5,10) | 1,114 | 1,116 | sum: (34,13,5,5)=400 (ours, starting from V. Korol's design) + (42,13,5,6)=714 (ours) | yes | `b27cf6ba3c6d101bb994bcf0d60486ee4f393d3ab3b76320e5956be4728e7c48` |
+| (77,13,5,10) | 1,214 | 1,216 | sum: (34,13,5,5)=400 (ours, starting from V. Korol's design) + (43,13,5,6)=814 (ours) | yes | `2b2dda8def2dcccd0ea6546fbf7950329e26c817a4a540271b90df9097bbe2f6` |
+| (80,13,6,18) | 514 | 516 | sum: (34,13,6,8)=272 (ours) + (46,13,6,11)=242 (ours, a sum in this table) | yes | `5cab6736ce98de102d0ef7e194f032e9812df186b168363da7677d00eefc7d04` |
+| (82,14,7,20) | 1,480 | 1,482 | sum: (30,14,7,8)=570 (ours) + (52,14,7,13)=910 (ours, a sum in this table) | yes | `223a6e6d48f9160c88edf78bd4c83478040ab7aa7a5d38ed6924a560818a336f` |
+| (84,12,6,11) | 25,488 | 25,570 | sum: (42,12,6,6)=12,744 (ours, starting from V. Korol's design) + (42,12,6,6)=12,744 (ours, starting from V. Korol's design) | yes | `ca87844c06755386b3f60fa48ea2dea0951b005e34078925ac532a999e6e1ade` |
+| (84,14,6,16) | 801 | 804 | sum: (56,14,6,11)=534 (ours, a sum in this table) + (28,14,6,6)=267 (ours, starting from V. Korol's design) | yes | `d087ba7f52ee7e5b7560b38304d394b23f6c3c2de52024a5af8c5f1b0f7b7825` |
+| (85,12,6,11) | 27,501 | 27,607 | sum: (42,12,6,6)=12,744 (ours, starting from V. Korol's design) + (43,12,6,6)=14,757 by V. Korol | yes | `974f237c953c8d940bb312657dfe3a26176d5bb2867dee892df125eba38c689c` |
+| (86,14,7,19) | 3,373 | 3,381 | sum: (30,14,7,7)=1,669 by V. Korol + (56,14,7,13)=1,704 (ours, a sum in this table) | yes | `4b44644ce286aba75ac4e00372a586b0fd56f6b6e92bab80c6511f059945beff` |
+| (87,14,7,19) | 3,859 | 3,865 | sum: (31,14,7,7)=2,155 by V. Korol + (56,14,7,13)=1,704 (ours, a sum in this table) | yes | `9d4511a7920f9e2a26e1fed5b3dc0dc6c0a16d5eefbcfe00193cad6630ad7ad0` |
+| (87,14,7,20) | 2,448 | 2,456 | sum: (31,14,7,8)=744 (ours) + (56,14,7,13)=1,704 (ours, a sum in this table) | yes | `e0e63de345082b86e80c394149d5de65fe48f32b7fe99012f3029c4e0c6bc123` |
+| (88,14,7,19) | 4,190 | 4,194 | sum: (30,14,7,7)=1,669 by V. Korol + (58,14,7,13)=2,521 (ours, a sum in this table) | yes | `e0ca3494246ab29dc95f769bc5365372972093142cfe7aa472b72bf839354fc5` |
+| (88,14,7,20) | 2,664 | 2,672 | sum: (32,14,7,8)=960 (ours) + (56,14,7,13)=1,704 (ours, a sum in this table) | yes | `b78769298dfb3fbdf64f5a12c3ad085ac8bc2b1112890faa8d00d72465396f3f` |
+| (89,12,5,13) | 880 | 881 | sum: (30,12,5,5)=301 by V. Korol + (59,12,5,9)=579 (ours, a sum in this table) | yes | `16cb34725534e41b2894bc5987c6d80648f3a5b7d339de2882cc6b8564f7b73f` |
+| (89,14,7,19) | 4,676 | 4,678 | sum: (30,14,7,7)=1,669 by V. Korol + (59,14,7,13)=3,007 (ours, a sum in this table) | yes | `00be62db61ea37461b8a7839bb99638a7aaee202729d9b6b0780bce9fadc0aab` |
+| (89,14,7,20) | 2,958 | 2,966 | sum: (33,14,7,8)=1,254 (ours) + (56,14,7,13)=1,704 (ours, a sum in this table) | yes | `f39872fb22d66ab00632a923699a8520c2a0e9bf634220954871bce838378296` |
+| (89,15,6,11) | 7,722 | 7,864 | sum: (43,15,6,6)=3,030 by V. Korol + (46,15,6,6)=4,692 (ours, starting from V. Korol's design) | yes | `5d3c2dc0a70bd49765aedf8c241a55ee1739050b95fb5c3b25179ebc656ed0e1` |
+| (90,14,7,20) | 3,302 | 3,310 | sum: (34,14,7,8)=1,598 (ours) + (56,14,7,13)=1,704 (ours, a sum in this table) | yes | `efbffa559f1e93322fdbd6dd5ed0a3c49ecdfdc5d480769ecd729848169e30ed` |
+
+**Files.** All 72 are included in full.
+
+**Checks.** Every part was checked in full, every m-set, or is itself a sum whose own parts were, so each sum is proved by construction. The sums themselves were not checked m-set by m-set.
