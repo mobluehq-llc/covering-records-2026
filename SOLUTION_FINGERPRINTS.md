@@ -2,9 +2,13 @@
 
 From 28 December 2026 we keep our full solutions private because they are part of our business. Solutions we published before that date stay public.
 
-On 27 December 2026, for 111 problems we hold a solution that is better than the best public one we knew of on that date. This is our own claim. We checked each solution with our own software, and nobody outside MOBLUEHQ has checked them. Some of them start from other people's published designs or plans, and we credit those authors when a solution is shown.
+On 27 December 2026, for 111 problems we hold a solution that is better than the best public one we knew of on that date. This is our own claim. We checked each solution with our own software, and nobody outside MOBLUEHQ has checked them. Most of them start from other people's published designs or plans, and we credit those authors when a solution is shown.
 
 We publish a SHA-256 fingerprint for each solution. Solutions that can be rebuilt from public parts share one combined fingerprint. A fingerprint shows that we had the exact file by the day it was published. It does not show that the solution is correct.
+
+If you build on a plan or design we have published, please credit Adam Faust and MOBLUEHQ, Inc., along with any earlier authors named with it.
+
+Corrected on 27 December 2026: 'some of them' is now 'most of them'; the request for credit is new.
 
 | No. | SHA-256 |
 |---|---|
