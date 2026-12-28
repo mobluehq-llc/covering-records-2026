@@ -2,13 +2,15 @@
 
 From 28 December 2026 we keep our full solutions private because they are part of our business. Solutions we published before that date stay public.
 
-On 27 December 2026, for 111 problems we hold a solution that is better than the best public one we knew of on that date. This is our own claim. We checked each solution with our own software, and nobody outside MOBLUEHQ has checked them. Most of them start from other people's published designs or plans, and we credit those authors when a solution is shown.
+On 27 December 2026, for 108 problems we hold a solution that is better than the best public one we knew of on that date. This is our own claim. We checked each solution with our own software, and nobody outside MOBLUEHQ has checked them. Most of them start from other people's published designs or plans, and we credit those authors when a solution is shown.
 
 We publish a SHA-256 fingerprint for each solution. Solutions that can be rebuilt from public parts share one combined fingerprint. A fingerprint shows that we had the exact file by the day it was published. It does not show that the solution is correct.
 
 If you build on a plan or design we have published, please credit Adam Faust and MOBLUEHQ, Inc., along with any earlier authors named with it.
 
 Corrected on 27 December 2026: 'some of them' is now 'most of them'; the request for credit is new.
+
+Corrected on 28 December 2026: the counts were 111 and 142. Three of our designs were not better than the public ones. Two have the same size as designs that numaro-tech had posted on GitHub on 21 December 2026, and the third can be built from public parts. All fingerprints stay on the lists.
 
 | No. | SHA-256 |
 |---|---|
@@ -126,7 +128,7 @@ Corrected on 27 December 2026: 'some of them' is now 'most of them'; the request
 
 ## Second list, 28 December 2026
 
-On 28 December 2026, for 142 problems we hold a solution that is better than the best public one we knew of on that date. This is our own claim. We checked each solution with our own software, and nobody outside MOBLUEHQ has checked them. Most of them start from other people's published designs or plans. For some hospital and home care problems, we show our value beside the public one on our records page. This list stands alone: its number is not added to the 111, and many problems are on both lists.
+On 28 December 2026, for 139 problems we hold a solution that is better than the best public one we knew of on that date. This is our own claim. We checked each solution with our own software, and nobody outside MOBLUEHQ has checked them. Most of them start from other people's published designs or plans. For some hospital and home care problems, we show our value beside the public one on our records page. This list stands alone: its number is not added to the 108, and many problems are on both lists.
 
 | No. | SHA-256 |
 |---|---|
