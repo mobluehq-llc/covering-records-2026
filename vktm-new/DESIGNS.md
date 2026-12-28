@@ -1,4 +1,4 @@
-# Nine hundred and one (v,k,t,m) designs (23 to 28 December 2026, UTC)
+# Nine hundred and twenty-one (v,k,t,m) designs (23 to 28 December 2026, UTC)
 
 ## Five designs added in version 1.19
 
@@ -1247,5 +1247,36 @@ Each design here has fewer blocks than the size listed on the Covering Repositor
 | (90,14,7,20) | 3,302 | 3,310 | sum: (34,14,7,8)=1,598 (ours) + (56,14,7,13)=1,704 (ours, a sum in this table) | yes | `efbffa559f1e93322fdbd6dd5ed0a3c49ecdfdc5d480769ecd729848169e30ed` |
 
 **Files.** All 72 are included in full.
+
+**Checks.** Every part was checked in full, every m-set, or is itself a sum whose own parts were, so each sum is proved by construction. The sums themselves were not checked m-set by m-set.
+
+## Twenty sums added in version 1.44
+
+Each design here has fewer blocks than the size listed on the Covering Repository on 28 December 2026 (UTC). Each is a sum of two smaller designs on separate points. The first part is on points 1..v1 and the second on v1+1..v1+v2, in the order written. At least one part of each is ours. V. Korol's designs are in doi:10.5281/zenodo.25654452 (CC BY 4.0); where a part of ours starts from one of them, we changed it to use fewer blocks. The search for these parts follows methods published by V. Korol, C. Pyo (doi:10.5281/zenodo.25678513), W. van Staden and Ryan Burgess (YourAverageJ0e). Nine of these replace larger designs of ours from version 1.43.
+
+| (v,k,t,m) | Blocks | Listed 28 Dec | How it is made | File here | SHA-256 of the block list |
+|---|---|---|---|---|---|
+| (51,14,7,13) | 813 | 814 | sum: (25,14,7,7)=360 (ours, starting from V. Korol's design) + (26,14,7,7)=453 (ours, starting from V. Korol's design) | yes | `7b5069a7548948f6ae259702ff5b5bc4459a8ddc79b8e02ba7301e9101bd3513` |
+| (52,14,7,13) | 906 | 908 | sum: (26,14,7,7)=453 (ours, starting from V. Korol's design) + (26,14,7,7)=453 (ours, starting from V. Korol's design) | yes | `7b0733b9b051baa2cc60ca80bbcedeb9ad74eada40f0e6e4d7515df2938b1096` |
+| (54,14,7,13) | 1,305 | 1,306 | sum: (26,14,7,7)=453 (ours, starting from V. Korol's design) + (28,14,7,7)=852 (ours, starting from V. Korol's design) | yes | `3addf5c83bf37ba6096a45463807fdd5a4c462722ecc50e3679fae08b9a1b0d2` |
+| (55,14,7,14) | 878 | 879 | sum: (26,14,7,7)=453 (ours, starting from V. Korol's design) + (29,14,7,8)=425 (ours) | yes | `d66b57b8f89f2929f4b2cd56752cc72939b18feafe47b193e5ce35a7dd9585d3` |
+| (56,14,7,14) | 1,023 | 1,024 | sum: (26,14,7,7)=453 (ours, starting from V. Korol's design) + (30,14,7,8)=570 (ours) | yes | `46caf91d3b9032a60293869aebbac36e3a8e8f3abd71bb448528d84ac6b33f12` |
+| (57,14,7,14) | 1,197 | 1,198 | sum: (26,14,7,7)=453 (ours, starting from V. Korol's design) + (31,14,7,8)=744 (ours) | yes | `4e0dad2f63a90057f5544a3b5eff9568cde280cea2a32f985da6987dd013e2cb` |
+| (58,14,7,14) | 1,413 | 1,414 | sum: (26,14,7,7)=453 (ours, starting from V. Korol's design) + (32,14,7,8)=960 (ours) | yes | `9ea77c87518e239ed1da1f8b78438a5b953adac118b642b0777b298c250213a6` |
+| (58,14,7,15) | 763 | 764 | sum: (26,14,7,7)=453 (ours, starting from V. Korol's design) + (32,14,7,9)=310 (ours) | yes | `97ebdf1b9873d2234bd96fc52d914443417943b64a7c1ea0934801a09643e7b0` |
+| (72,10,4,7) | 842 | 845 | sum: (34,10,4,4)=310 by V. Korol + (38,10,4,4)=532 (ours, starting from V. Korol's design) | yes | `4a62f301fdc0d45520c6d80f607b705af7509254b121a9b47ade1d9024cca30e` |
+| (75,10,4,7) | 1,017 | 1,020 | sum: (37,10,4,4)=485 by V. Korol + (38,10,4,4)=532 (ours, starting from V. Korol's design) | yes | `417603a8109bc86793cf289221d041239329842744a4e22edebd2bb66b7d646e` |
+| (76,10,4,7) | 1,064 | 1,070 | sum: (38,10,4,4)=532 (ours, starting from V. Korol's design) + (38,10,4,4)=532 (ours, starting from V. Korol's design) | yes | `3cddfb52c291cf94cc628d8992b1f39dbf4725921cb9d53668ebdbc315d4db72` |
+| (77,10,4,7) | 1,129 | 1,132 | sum: (38,10,4,4)=532 (ours, starting from V. Korol's design) + (39,10,4,4)=597 by V. Korol | yes | `6528a8cb5764f7c7f362004de3a19196d90f1b9d5ee0163c925e2f67a2bb90fb` |
+| (78,10,4,7) | 1,185 | 1,188 | sum: (38,10,4,4)=532 (ours, starting from V. Korol's design) + (40,10,4,4)=653 by V. Korol | yes | `f67de240944f16bee598fec4b6ff5092a8d505e9b394751ba5ffba3fef7856a0` |
+| (80,15,4,7) | 223 | 224 | sum: (39,15,4,4)=103 by V. Korol + (41,15,4,4)=120 (ours, starting from V. Korol's design) | yes | `3db679738c63947d9ba0de4434f6d01d97b5da852de473a3c7bd21d5fe0508e9` |
+| (82,14,7,20) | 1,476 | 1,478 | sum: (52,14,7,13)=906 (ours, a sum in this table) + (30,14,7,8)=570 (ours) | yes | `6d55cf49a3d6714e7f37253f1b1cf9ed8791402215e4f0ec5f7c2bd6af9b0454` |
+| (83,15,4,7) | 248 | 249 | sum: (41,15,4,4)=120 (ours, starting from V. Korol's design) + (42,15,4,4)=128 by V. Korol | yes | `f76802a3697d4e5a0d1a154c0f40b36841227616ee52733b06488d23e3cac599` |
+| (86,13,4,7) | 558 | 562 | sum: (43,13,4,4)=279 (ours, starting from V. Korol's design) + (43,13,4,4)=279 (ours, starting from V. Korol's design) | yes | `605784d460f234921091efe28ff2ec096b70d054cf16112d82f435c16f02e9a7` |
+| (87,13,4,7) | 576 | 578 | sum: (43,13,4,4)=279 (ours, starting from V. Korol's design) + (44,13,4,4)=297 by V. Korol | yes | `fd623b317a5d79ce7acfc2211b86f5908c48a08630ece51f4a2bd01e9f0e54d2` |
+| (89,13,4,7) | 616 | 618 | sum: (44,13,4,4)=297 by V. Korol + (45,13,4,4)=319 (ours, starting from V. Korol's design) | yes | `bd7b16e3511ced6186222a77e8b4a2cceae517f6b27126e24dee7648fcefc11b` |
+| (90,13,4,7) | 638 | 642 | sum: (45,13,4,4)=319 (ours, starting from V. Korol's design) + (45,13,4,4)=319 (ours, starting from V. Korol's design) | yes | `ec42d4c17b66656d1a9747dabff12287f4a7f312395de5072fe61df6ad60f01d` |
+
+**Files.** All 20 are included in full.
 
 **Checks.** Every part was checked in full, every m-set, or is itself a sum whose own parts were, so each sum is proved by construction. The sums themselves were not checked m-set by m-set.

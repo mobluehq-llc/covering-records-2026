@@ -191,6 +191,10 @@ Version 1.42 adds 39 standard sums and 2 point splits to `vktm-new/DESIGNS.md`, 
 
 Version 1.43 adds 72 standard sums to `vktm-new/DESIGNS.md`, each with fewer blocks than the Covering Repository listed on 28 December 2026 (UTC). For example, (52,14,7,13) has 910 blocks against 986 listed. At least one part of each is ours, and all 72 are included in full. Many of the parts are V. Korol's designs, or designs of ours that start from them (doi:10.5281/zenodo.25654452, CC BY 4.0). We still post some new covering designs in full; our other solutions stay private.
 
+## Twenty more (v,k,t,m) sums (28 December 2026, UTC)
+
+Version 1.44 adds 20 standard sums to `vktm-new/DESIGNS.md`, each with fewer blocks than the Covering Repository listed on 28 December 2026 (UTC). For example, (76,10,4,7) has 1,064 blocks against 1,070 listed. At least one part of each is ours, and all 20 are included in full. Many of the parts are V. Korol's designs, or designs of ours that start from them (doi:10.5281/zenodo.25654452, CC BY 4.0).
+
 ## Author and licence
 
 Adam Faust, MOBLUEHQ, Inc., an independent researcher without formal training in combinatorics. Corrections are welcome.
