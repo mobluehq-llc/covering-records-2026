@@ -195,6 +195,10 @@ Version 1.43 adds 72 standard sums to `vktm-new/DESIGNS.md`, each with fewer blo
 
 Version 1.44 adds 20 standard sums to `vktm-new/DESIGNS.md`, each with fewer blocks than the Covering Repository listed on 28 December 2026 (UTC). For example, (76,10,4,7) has 1,064 blocks against 1,070 listed. At least one part of each is ours, and all 20 are included in full. Many of the parts are V. Korol's designs, or designs of ours that start from them (doi:10.5281/zenodo.25654452, CC BY 4.0).
 
+## 453 combined (v,k,t,m) designs (29 December 2026, UTC)
+
+Version 1.45 adds `vktm-combined/COMBINED.md`: 453 (v,k,t,m) designs, each with fewer blocks than the Covering Repository listed on 29 December 2026 (UTC). For example, (62,11,8,16) has 80,324 blocks against 113,178 listed. We made each one from smaller designs, mostly by other people, and name their authors in each row. The list gives sizes, authors and SHA-256 fingerprints. The block lists are not included, because many of the smaller designs are not ours to republish. These are combinations of known designs, so we do not count them in our totals.
+
 ## Author and licence
 
 Adam Faust, MOBLUEHQ, Inc., an independent researcher without formal training in combinatorics. Corrections are welcome.
